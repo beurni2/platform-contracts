@@ -3,6 +3,32 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-11-29 · RETRAIT-JUILLET-1 — the E1 assembly harness's July evidence commands retired; the July record kept · coordinator · on the branch, NOT merged
+
+**Founder.** On the batch 10 report he answered the card « Retire the canon's July test commands, or freeze them on matching versions? » with « Retire them, keep the July record » (2026-11-29 04:55 UTC). The change comes back to him as its own pull request.
+
+**Read first.** `assembly/` is a standalone workspace with its own lock file, outside the root workspace and outside `ci.yml`. Its three evidence commands, `pnpm e1`, `pnpm e1:negative` and `pnpm e2:scenarios`, drove `src/world.ts` and `src/live-adapters.ts` (and, for the E2 run, `src/e2-monitors.ts`): the July app packages under Miniflare, with the flag worker. The install step (`scripts/build-consumed.mjs`, with `.pnpmfile.cjs`) compiled those packages. The staging-isolation gate uses only `src/env-profile.ts` and `config/`.
+
+**What changed.**
+- Removed: the three commands and their scripts, the three source files only they used, the flag worker and its bundler, the install step and its pnpm hook, and every dependency only they needed (the fifteen July app packages, the canon and certification packages, Miniflare, esbuild, the Workers types, and vitest, which nothing used already). The workspace file keeps only its package list; the lock file is regenerated and keeps zod 4.4.3, TypeScript 5.9.3 and the Node types 22.20.1 at the versions it had.
+- Kept as they were: `E1-EXIT.md`, `chain-report.html`, `E2-SCENARIOS.md`, `runbooks/`. They still name the retired commands; the README says so.
+- `assembly/README.md` rewritten: what the folder keeps, how to run the staging gate, and what was retired and why.
+- Not changed: the canon packages, their versions, any doc, any app repository. Four lines in the certification package (its README and three code comments) still say the live siblings run « at assembly », and the dated note in `docs/derivations/SUPPLY-DISPLAY-FIELDS.md` says the harness « will need the two fields when next run »: both are now moot and stay as written, since a canon doc or package change is out of this slice.
+
+**Evidence.**
+- Before, on main `ee3b918` in a fresh copy: the root installs and builds; `pnpm install --frozen-lockfile` in `assembly/` exits 1 (the July offer service no longer compiles against this repository's certification package: « missing the following properties … productName, assetRefs, category »); with no build, the staging gate exits 1.
+- After, in a fresh copy: `pnpm install --frozen-lockfile` exits 0, `pnpm build` and `pnpm typecheck` exit 0, `pnpm gate:staging` exits 0 (« staging-isolation OK »), and `pnpm gate:staging:negative` exits 1 on its two planted collisions. The gate that could not run since the July pins broke runs again.
+
+**Independent check (one fresh-context pass, handled once).** No blocker, no should-fix, five notes. Handled here: the vitest wording and the four moot certification lines (above). Journalled, not this slice: the staging gate imports its built module before its own error guard, so with no build its negative also exits 1 (by the crash, not by a collision); it should exit 2 when the build is missing (later slice). The commit trailer is the session's required attribution. The apps' release records are each in their own journal.
+
+---
+
+## 2026-11-29 · CANON 3.30.0 — MERGED
+
+**Founder.** On the batch 10 report he chose « Release all four » (04:55 UTC). PR #7 merged first, as a merge commit: main `ee3b918` (the branch shas kept). Nothing here deploys; the three apps pin `c911164`, now on main. Their services were released the same night, each speaking canon 3.30.0 by its own release check.
+
+---
+
 ## 2026-11-29 · CANON 3.30.0 — MESSAGES-PARTAGES-1: the messages between the apps get one shape each, checked at both ends · coordinator · on the branch, NOT merged
 
 **Founder.** Batch 10 « go » (2026-11-28 23:18 UTC, « you can start the next batch »), the plan he approved: « The messages between apps get one shared shape in the canon, checked at both ends. This is a canon change, so I show you the shapes first. » The shapes were shown to him in a document at 23:35 UTC. His two choices, 2026-11-28 23:57 UTC, decision cards: « Yes, as a bare number » (the supplier's reference number may ride the readiness message and `delivery.validated.v1`, and no other; never a name or a phone; never on a reseller or buyer screen) and « Shape them as they are » (the nine door messages get versioned strict shapes with today's exact fields; no event wrapper; nothing on the wire changes).
