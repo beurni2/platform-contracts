@@ -1,8 +1,10 @@
 import { z } from 'zod';
 import {
+  DeliveryValidatedPayloadSchema,
   FcfaSchema,
   IdSchema,
   PaymentLegStatusSchema,
+  ReadinessMessageV1Schema,
   SupplyProjectionSchema,
 } from '@platform/contracts';
 import type { CertifiableDomain } from './adapter.js';
@@ -24,7 +26,7 @@ import type { CertifiableDomain } from './adapter.js';
  * mock certified against it would hide the real contract (§3: "a green run
  * against an obedient mock is not evidence").
  */
-export const PaymentProviderEventPayloadSchema = z
+export const PaymentLegEventPayloadSchema = z
   .object({
     provider: z.string().min(1),
     payment_attempt_id: IdSchema,
@@ -33,9 +35,43 @@ export const PaymentProviderEventPayloadSchema = z
     fee: FcfaSchema,
     status: PaymentLegStatusSchema,
     order_id: IdSchema,
-    redelivery: z.number().int().min(0),
+    /**
+     * MESSAGES-PARTAGES-1 (canon v3.30.0, founder-approved 2026-11-28): yes or
+     * no, as the founder's sandbox test button sends it (`false`). It was a
+     * count here, which no real sender writes (only the apps' stand-ins did,
+     * and they move to yes or no with this version). No app reads it.
+     */
+    redelivery: z.boolean(),
   })
   .strict();
+
+/**
+ * MESSAGES-PARTAGES-1 — the provider's refund confirmation has its OWN shape,
+ * as the sandbox test button sends it: the refund's key and the provider's
+ * refund reference, the collection it came from, the amount asked. It never
+ * had one here. When the founder chooses the real provider, its messages are
+ * translated into these shapes at Shop+'s door, so that open decision stays
+ * open.
+ */
+export const PaymentRefundEventPayloadSchema = z
+  .object({
+    provider: z.string().min(1),
+    refund_key: z.string().min(1),
+    refundRef: z.string().min(1),
+    collectRef: z.string().min(1),
+    amount: FcfaSchema,
+    fee: FcfaSchema,
+    status: z.literal('refunded'),
+    order_id: IdSchema,
+    redelivery: z.boolean(),
+  })
+  .strict();
+
+/** The payment-provider domain's yardstick: a leg confirmation or a refund confirmation. */
+export const PaymentProviderEventPayloadSchema = z.union([
+  PaymentLegEventPayloadSchema,
+  PaymentRefundEventPayloadSchema,
+]);
 
 /**
  * E1-ASSEMBLY ALIGNMENT (flagged in JOURNAL.md, founder-reviewable):
@@ -44,16 +80,12 @@ export const PaymentProviderEventPayloadSchema = z
  * computes proceeds; commerce-core copies amounts from the Quote on its
  * side. The prior payload carried a SettlementObligation WITH an amount in a
  * Séra-produced event, which the live producer must never emit (Ten Laws #2).
+ *
+ * MESSAGES-PARTAGES-1 (canon v3.30.0): the yardstick IS the canon
+ * `delivery.validated.v1` payload, `supplier_ref` included, as the live
+ * producer sends it. A copy here had drifted one field short.
  */
-export const EligibilityEventPayloadSchema = z
-  .object({
-    order_id: IdSchema,
-    task_id: IdSchema,
-    validation_id: IdSchema,
-    result: z.literal('validated'),
-    settlement_eligibility: z.literal(true),
-  })
-  .strict();
+export const EligibilityEventPayloadSchema = DeliveryValidatedPayloadSchema;
 
 /**
  * Promoted to @platform/contracts at v0.4.0 (§2.2 single definition) —
@@ -61,14 +93,13 @@ export const EligibilityEventPayloadSchema = z
  */
 export const SupplyProjectionEventPayloadSchema = SupplyProjectionSchema;
 
-export const ReadinessEventPayloadSchema = z
-  .object({
-    orderId: IdSchema,
-    packageId: IdSchema,
-    readinessConfirmed: z.boolean(),
-    at: z.string().min(1),
-  })
-  .strict();
+/**
+ * MESSAGES-PARTAGES-1 (canon v3.30.0): the yardstick IS the canon readiness
+ * message Boutik+ sends Séra (`orderId`, `ready`, `asOf`, `supplierRef`). The
+ * drawing it replaces (`packageId`, `readinessConfirmed`, `at`) was sent by
+ * no app.
+ */
+export const ReadinessEventPayloadSchema = ReadinessMessageV1Schema;
 
 export const DOMAIN_PAYLOAD_SCHEMAS: Readonly<Record<CertifiableDomain, z.ZodType>> = {
   'payment-provider': PaymentProviderEventPayloadSchema,

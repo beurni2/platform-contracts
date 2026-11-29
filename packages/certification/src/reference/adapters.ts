@@ -22,12 +22,25 @@ export const referencePaymentProviderMock: MockAdapter = makeReferenceAdapter({
       fee: 0,
       status,
       order_id: `order_${seed}`,
-      redelivery: 0,
+      redelivery: false,
     });
+    // MESSAGES-PARTAGES-1 — the refund confirmation is its own shape.
+    const refund = {
+      provider: 'sandbox-provider',
+      refund_key: `refund_${seed}`,
+      refundRef: `refund-ref_${seed}`,
+      collectRef: `collect_${seed}`,
+      amount: 12_500,
+      fee: 0,
+      status: 'refunded' as const,
+      order_id: `order_${seed}`,
+      redelivery: false,
+    };
     return [
       { name: 'payment.checkout_leg_confirmed.v1', payload: payload(`collect_${seed}`, 12_500, 'held') },
       { name: 'payout.submitted.v1', payload: payload(`payout_${seed}`, 12_500, 'held') },
       { name: 'payout.paid.v1', payload: payload(`payout_${seed}`, 12_500, 'captured') },
+      { name: 'payment.refund_confirmed.v1', payload: refund },
     ];
   },
   projectionValue: (seed) => ({ orderId: `order_${seed}`, escrowStatus: 'held', legs: 1 }),
@@ -41,8 +54,8 @@ export const referencePaymentProviderMock: MockAdapter = makeReferenceAdapter({
 /**
  * Reference mock — eligibility. Payloads carry the LIVE producer's shape
  * (sera CustodySpine: amount-free SE-I09 signal; E1-assembly alignment, see
- * domain-schemas.ts). The sequence is the at-least-once world: the signal
- * for three seeded orders.
+ * domain-schemas.ts), `supplier_ref` included (canon v3.30.0). The sequence
+ * is the at-least-once world: the signal for three seeded orders.
  */
 export const referenceEligibilityMock: MockAdapter = makeReferenceAdapter({
   domain: 'eligibility',
@@ -54,6 +67,7 @@ export const referenceEligibilityMock: MockAdapter = makeReferenceAdapter({
       validation_id: `val_${seed}_${n}`,
       result: 'validated' as const,
       settlement_eligibility: true as const,
+      supplier_ref: `sup_${seed}`,
     });
     return [
       { name: 'delivery.validated.v1', payload: payload(1) },
@@ -102,21 +116,31 @@ export const referenceSupplyProjectionMock: MockAdapter = makeReferenceAdapter({
   },
 });
 
-/** Reference mock — readiness signal (accepted → challenge issued → ready). */
+/**
+ * Reference mock — readiness: the canon message Boutik+ sends Séra when a
+ * parcel is ready (canon v3.30.0), for three seeded orders. `ready` is
+ * always true on this wire; acceptance and the challenge never ride it.
+ *
+ * The event name is a LABEL the harness needs, not what travels: the
+ * readiness message goes to Séra's door with no event wrapper (the founder's
+ * « Shape them as they are »), and Shop+'s own `fulfillment.ready.v1` is a
+ * different message. So the supplier's reference, which may ride the
+ * readiness message only, is left out here, as Boutik+ leaves it out when it
+ * does not know the supplier; the yardstick test proves the shape takes it.
+ */
 export const referenceReadinessMock: MockAdapter = makeReferenceAdapter({
   domain: 'readiness',
   producerSchema: DOMAIN_PAYLOAD_SCHEMAS.readiness,
   sequence: (seed) => {
-    const payload = (readinessConfirmed: boolean) => ({
-      orderId: `order_${seed}`,
-      packageId: `pkg_${seed}`,
-      readinessConfirmed,
-      at: '2026-07-09T10:00:00.000Z',
+    const payload = (n: number) => ({
+      orderId: `order_${seed}_${n}`,
+      ready: true as const,
+      asOf: '2026-07-09T10:00:00.000Z',
     });
     return [
-      { name: 'fulfillment.accepted.v1', payload: payload(false) },
-      { name: 'seller.readiness_challenge_issued.v1', payload: payload(false) },
-      { name: 'fulfillment.ready.v1', payload: payload(true) },
+      { name: 'fulfillment.ready.v1', payload: payload(1) },
+      { name: 'fulfillment.ready.v1', payload: payload(2) },
+      { name: 'fulfillment.ready.v1', payload: payload(3) },
     ];
   },
   projectionValue: (seed) => ({ orderId: `order_${seed}`, ready: true }),

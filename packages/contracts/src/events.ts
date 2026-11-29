@@ -1,6 +1,11 @@
 import { z } from 'zod';
 import { FcfaSchema, IdSchema, IsoTimestampSchema, TrimmedNonEmptyString } from './shapes/common.js';
-import { PaymentModeSchema } from './enums.js';
+import {
+  DeliveryFailureReasonSchema,
+  DeliveryOutcomeFamilySchema,
+  FaultClassSchema,
+  PaymentModeSchema,
+} from './enums.js';
 import { ResellerAccessChangeSchema } from './shapes/commerce.js';
 import { OrderPackageSchema } from './shapes/package.js';
 
@@ -191,7 +196,10 @@ export type PlatformEvent = z.infer<typeof PlatformEventSchema>;
  *   · NO SUPPLIER ID. Boutik+ owns the product→supplier mapping and resolves
  *     it INTERNALLY from `productVersionId`; supplier identity never rides a
  *     cross-app wire, in either direction (the same discipline B4.2 imposes
- *     on the supply projection).
+ *     on the supply projection). ONE NARROW EXCEPTION, the founder's ruling of
+ *     2026-11-28 (« Yes, as a bare number »): the supplier's bare reference
+ *     number rides the readiness message to Séra and `delivery.validated.v1`
+ *     back from Séra, and no other message (shapes/door-messages.ts, below).
  *   · NO BUYER IDENTITY OR CONTACT. A supplier prepares a product for an
  *     order reference; Séra collects. Buyer contact is DISPATCH-surface data
  *     (the founder's operator console), never fulfillment data.
@@ -439,3 +447,118 @@ export const PackageLostEventSchema = z
   })
   .strict();
 export type PackageLostEvent = z.infer<typeof PackageLostEventSchema>;
+
+/**
+ * ═══════════════════════════════════════════════════════════════════════════
+ * MESSAGES-PARTAGES-1 (canon v3.30.0) — Séra's two delivery events, the two
+ * that move money, get their payloads, exactly as Séra's custody spine emits
+ * them today. Founder-approved 2026-11-28 (« Shape them as they are »).
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * Séra sends them to Shop+, which passes them to Boutik+ word for word. Each
+ * end read the fields one by one until now. Both are name-bound to their
+ * payload: Séra parses before send, every receiver on
+ * arrival. Neither carries an amount: SE-I09, Séra never computes proceeds;
+ * Shop+ copies the amounts from the frozen Quote on its own side.
+ */
+
+/**
+ * `delivery.validated.v1` — « delivered »: the buyer gave her code and the
+ * parcel is hers. The settlement-eligibility signal (§2.3 step 13); it is
+ * what makes the supplier and the reseller payable, once per order.
+ *
+ * `supplier_ref` — the founder's ruling of 2026-11-28 (« Yes, as a bare
+ * number »): the supplier's bare reference number, so Shop+ knows whom to
+ * pay. Never a name or a phone, never on a reseller or buyer screen. Shop+
+ * refuses the signal without it rather than record a payee of nobody.
+ */
+export const DeliveryValidatedPayloadSchema = z
+  .object({
+    order_id: IdSchema,
+    task_id: IdSchema,
+    validation_id: IdSchema,
+    result: z.literal('validated'),
+    settlement_eligibility: z.literal(true),
+    supplier_ref: IdSchema,
+  })
+  .strict();
+export type DeliveryValidatedPayload = z.infer<typeof DeliveryValidatedPayloadSchema>;
+
+export const DeliveryValidatedEventSchema = z
+  .object({
+    name: z.literal('delivery.validated.v1'),
+    envelope: EventEnvelopeSchema,
+    payload: DeliveryValidatedPayloadSchema,
+  })
+  .strict();
+export type DeliveryValidatedEvent = z.infer<typeof DeliveryValidatedEventSchema>;
+
+/**
+ * `delivery.refused.v1` — « refused »: the delivery did not happen. Its FOUR
+ * forms today, and nothing else. Which form arrives decides the buyer's
+ * refund and the supplier's restock, so a fifth form, or a form missing one
+ * of its fields, is refused. No form carries money, a person, or a code.
+ *
+ *   · the rider refused the parcel at pickup (it did not match): custody
+ *     never began, seller fault;
+ *   · the proof of delivery was rejected (`result: 'rejected'`, the
+ *     ValidationDecision's reasons);
+ *   · the rider refused at the door for a fault (`valid_rejection`);
+ *   · the buyer refused at the door: the ladder's family and reason code,
+ *     its fault class, and Séra's word on whether the delivery fee is kept.
+ */
+export const DeliveryRefusedAtPickupPayloadSchema = z
+  .object({
+    order_id: IdSchema,
+    task_id: IdSchema,
+    rejection: z.literal('pickup_refusal'),
+    fault_class: FaultClassSchema,
+    failed_checks: z.array(z.string().min(1)),
+  })
+  .strict();
+
+export const DeliveryProofRejectedPayloadSchema = z
+  .object({
+    order_id: IdSchema,
+    task_id: IdSchema,
+    result: z.literal('rejected'),
+    reasons: z.array(z.string().min(1)),
+  })
+  .strict();
+
+export const DeliveryRefusedForFaultPayloadSchema = z
+  .object({
+    order_id: IdSchema,
+    task_id: IdSchema,
+    rejection: z.literal('valid_rejection'),
+    fault_class: FaultClassSchema,
+  })
+  .strict();
+
+export const DeliveryRefusedByBuyerPayloadSchema = z
+  .object({
+    order_id: IdSchema,
+    task_id: IdSchema,
+    family: DeliveryOutcomeFamilySchema,
+    reason_code: DeliveryFailureReasonSchema,
+    fault_class: FaultClassSchema,
+    fee_retained: z.boolean(),
+  })
+  .strict();
+
+export const DeliveryRefusedPayloadSchema = z.union([
+  DeliveryRefusedAtPickupPayloadSchema,
+  DeliveryProofRejectedPayloadSchema,
+  DeliveryRefusedForFaultPayloadSchema,
+  DeliveryRefusedByBuyerPayloadSchema,
+]);
+export type DeliveryRefusedPayload = z.infer<typeof DeliveryRefusedPayloadSchema>;
+
+export const DeliveryRefusedEventSchema = z
+  .object({
+    name: z.literal('delivery.refused.v1'),
+    envelope: EventEnvelopeSchema,
+    payload: DeliveryRefusedPayloadSchema,
+  })
+  .strict();
+export type DeliveryRefusedEvent = z.infer<typeof DeliveryRefusedEventSchema>;

@@ -19,10 +19,27 @@ pnpm build                        # assembly sources + the flag worker bundle
 ## The evidence commands
 
 ```sh
-pnpm conformance   # §3 pairs — every mock AND its live sibling, 8/8 each
 pnpm e1            # the fifteen steps live (+ §7.2 kill-switch demo) → chain-report.html
 pnpm e1:negative   # validation_id dropped on live wiring — MUST exit 1
 ```
+
+RETIRED (canon v3.30.0, founder-approved 2026-11-28): `pnpm conformance`, the
+runner that certified each mock beside its live sibling at the July pins. It
+ran nowhere and measured the stand-ins against shapes the apps no longer sent.
+Its job is now done in each app repository, against the canon shapes: a test
+builds each real message with the sender's own code and parses it, and a
+negative adds one unknown field and must fail. `E1-EXIT.md` keeps the July
+record as it was.
+
+NOT RUNNABLE TODAY (found 2026-11-29, before this version and after it): the
+three evidence commands above no longer install at their July pins. The July
+app code takes one of its types from the certification package linked from
+this branch, and that package moved on with the canon (the supply message
+gained the product's name, photos and category at canon 2.0.0), so the
+consumed apps stop compiling during `pnpm install`. At 3.30.0 the package
+also needs two shapes the July canon does not have. Whether to retire these
+commands as well, or freeze them on a matching pair of pins, is the founder's
+to say; nothing here pretends they still run.
 
 Mechanism notes: the app packages ship no `prepare` and use `workspace:*`
 for intra-repo leaf deps — `.pnpmfile.cjs` pins those to the same repo+sha,
