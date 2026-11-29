@@ -1,26 +1,5 @@
-# Standalone workspace: the E1 assembly harness. Its own lockfile; the root
-# platform-contracts workspace is untouched. See JOURNAL.md (E1 assembly).
+# Standalone workspace: the E1 assembly record and its staging-isolation gate.
+# Its own lockfile; the root platform-contracts workspace is untouched. See
+# JOURNAL.md (E1 assembly; the July evidence commands retired 2026-11-29).
 packages:
   - '.'
-
-# pnpm 10 blocks dependency build scripts by default; the canon packages'
-# prepare builds need the allowlist (CONSUMING.md mechanism).
-onlyBuiltDependencies:
-  - "@platform/contracts"
-  - "@platform/kernel-types"
-  - "@platform/i18n"
-  - "@platform/ui-tokens"
-  - "@platform/certification"
-  - esbuild
-  - workerd
-
-# Canon at the pinned release sha 0ff6696 (v0.5.0) for EVERYTHING (assembly direct
-# deps AND the app git deps' transitives) — one contracts instance, §5
-# identity by construction. @platform/certification is deliberately NOT
-# overridden: it comes from this branch's worktree (file:) because the §3
-# registry alignments under review live there.
-overrides:
-  "@platform/contracts": "git+https://github.com/beurni2/platform-contracts.git#0ff6696a4d0d89bef24822711e452c9a0ff07f9f&path:packages/contracts"
-  "@platform/kernel-types": "git+https://github.com/beurni2/platform-contracts.git#0ff6696a4d0d89bef24822711e452c9a0ff07f9f&path:packages/kernel-types"
-  "@platform/ui-tokens": "git+https://github.com/beurni2/platform-contracts.git#0ff6696a4d0d89bef24822711e452c9a0ff07f9f&path:packages/ui-tokens"
-  "@platform/i18n": "git+https://github.com/beurni2/platform-contracts.git#0ff6696a4d0d89bef24822711e452c9a0ff07f9f&path:packages/i18n"

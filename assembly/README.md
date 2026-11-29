@@ -1,50 +1,49 @@
-# E1 assembly — the fifteen steps, live
+# E1 assembly — the July record
 
-The Contract §2.3 walking skeleton over the three app repos' REAL service
-code, consumed as pnpm git+path dependencies at the pinned mains recorded in
-`package.json`, plus canon at the pinned release sha. The payment provider is
-the certified sandbox mock — no real provider at E1.
+This folder keeps the record of the E1 walking skeleton as it ran in July,
+and one gate that still runs.
 
-## Bootstrap (order matters)
+- `E1-EXIT.md` — the Contract E1 exit record: the fifteen steps run live over
+  the three app repos' real service code at the mains pinned then, with the
+  certified sandbox payment mock. Kept as it was.
+- `chain-report.html` — the report that July run wrote. Kept as it was.
+- `E2-SCENARIOS.md` and `runbooks/` — the E2 failure scenarios as that harness
+  ran them, and the runbook for each alarm. Kept as they were.
+- `src/env-profile.ts`, `config/`, `scripts/gates/staging-isolation.mjs` and
+  `gates-fixtures/` — the staging-isolation gate: the default and staging
+  profiles never share a flag namespace or a storage prefix.
+
+The records name commands that no longer exist here (see Retired below).
+
+## The staging-isolation gate
 
 ```sh
-# 1. repo root — the file:-linked @platform/certification packs its dist
-pnpm install && pnpm build
-# 2. this directory
-cd assembly
-pnpm install --frozen-lockfile   # postinstall compiles the consumed app packages
-pnpm build                        # assembly sources + the flag worker bundle
+pnpm install --frozen-lockfile
+pnpm build
+pnpm gate:staging            # the committed profiles — must exit 0
+pnpm gate:staging:negative   # a planted collision — must exit 1
 ```
 
-## The evidence commands
+`tsconfig.json` extends `consumed-base-tsconfig.json`, a copy of the app
+repos' shared TypeScript base as it was in July.
 
-```sh
-pnpm e1            # the fifteen steps live (+ §7.2 kill-switch demo) → chain-report.html
-pnpm e1:negative   # validation_id dropped on live wiring — MUST exit 1
-```
+## Retired
 
-RETIRED (canon v3.30.0, founder-approved 2026-11-28): `pnpm conformance`, the
-runner that certified each mock beside its live sibling at the July pins. It
-ran nowhere and measured the stand-ins against shapes the apps no longer sent.
-Its job is now done in each app repository, against the canon shapes: a test
-builds each real message with the sender's own code and parses it, and a
-negative adds one unknown field and must fail. `E1-EXIT.md` keeps the July
-record as it was.
-
-NOT RUNNABLE TODAY (found 2026-11-29, before this version and after it): the
-three evidence commands above no longer install at their July pins. The July
-app code takes one of its types from the certification package linked from
-this branch, and that package moved on with the canon (the supply message
-gained the product's name, photos and category at canon 2.0.0), so the
-consumed apps stop compiling during `pnpm install`. At 3.30.0 the package
-also needs two shapes the July canon does not have. Whether to retire these
-commands as well, or freeze them on a matching pair of pins, is the founder's
-to say; nothing here pretends they still run.
-
-Mechanism notes: the app packages ship no `prepare` and use `workspace:*`
-for intra-repo leaf deps — `.pnpmfile.cjs` pins those to the same repo+sha,
-and `scripts/build-consumed.mjs` compiles each consumed package in the pnpm
-store against `consumed-base-tsconfig.json` (byte-identical to all three
-repos' `tsconfig.base.json` at the pinned shas — sha256-verified in the
-review packet logs). Their committed DO worker bundles (boutik stock, shop
-reservation) run under Miniflare/workerd, as do this harness's flag worker.
+- `pnpm conformance` (canon v3.30.0, founder-approved 2026-11-28): the runner
+  that certified each mock beside its live sibling at the July pins. It ran
+  nowhere and measured the stand-ins against shapes the apps no longer sent.
+  Its job is now done in each app repository, against the canon shapes: a test
+  builds each real message with the sender's own code and parses it, and a
+  negative adds one unknown field and must fail.
+- `pnpm e1`, `pnpm e1:negative`, `pnpm e2:scenarios` (founder-approved
+  2026-11-29, « Retire them, keep the July record »): the July evidence
+  commands. They no longer installed at their July pins. The July app code
+  takes one of its types from the certification package in this repository,
+  and that package moved on with the canon (canon 2.0.0, then 3.30.0), so the
+  consumed apps stopped compiling during `pnpm install`. The commands, the live
+  world they wired (the app packages at the July pins under Miniflare, and the
+  flag worker), and the install step that compiled those packages are removed.
+  Their job is done in each app repository today, on the apps' real services:
+  each app drives its own Workers, Boutik+ checks pickup and return codes on
+  Séra's real service, and Shop+ runs the four money and custody crossings on
+  Séra's and Boutik+'s real services.
