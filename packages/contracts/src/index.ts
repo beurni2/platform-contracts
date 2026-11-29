@@ -20,6 +20,7 @@ export * from './shapes/custody.js';
 export * from './shapes/settlement.js';
 export * from './shapes/moderation.js';
 export * from './shapes/package.js';
+export * from './shapes/door-messages.js';
 export * from './events.js';
 export * from './read-model.js';
 export * from './command-id.js';

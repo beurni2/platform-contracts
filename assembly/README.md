@@ -19,10 +19,17 @@ pnpm build                        # assembly sources + the flag worker bundle
 ## The evidence commands
 
 ```sh
-pnpm conformance   # §3 pairs — every mock AND its live sibling, 8/8 each
 pnpm e1            # the fifteen steps live (+ §7.2 kill-switch demo) → chain-report.html
 pnpm e1:negative   # validation_id dropped on live wiring — MUST exit 1
 ```
+
+RETIRED (canon v3.30.0, founder-approved 2026-11-28): `pnpm conformance`, the
+runner that certified each mock beside its live sibling at the July pins. It
+ran nowhere and measured the stand-ins against shapes the apps no longer sent.
+Its job is now done in each app repository, against the canon shapes: a test
+builds each real message with the sender's own code and parses it, and a
+negative adds one unknown field and must fail. `E1-EXIT.md` keeps the July
+record as it was.
 
 Mechanism notes: the app packages ship no `prepare` and use `workspace:*`
 for intra-repo leaf deps — `.pnpmfile.cjs` pins those to the same repo+sha,

@@ -3,6 +3,25 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-11-29 · CANON 3.30.0 — MESSAGES-PARTAGES-1: the messages between the apps get one shape each, checked at both ends · coordinator · on the branch, NOT merged
+
+**Founder.** Batch 10 « go » (2026-11-28 23:18 UTC, « you can start the next batch »), the plan he approved: « The messages between apps get one shared shape in the canon, checked at both ends. This is a canon change, so I show you the shapes first. » The shapes were shown to him in a document at 23:35 UTC. His two choices, 2026-11-28 23:57 UTC, decision cards: « Yes, as a bare number » (the supplier's reference number may ride the readiness message and `delivery.validated.v1`, and no other; never a name or a phone; never on a reseller or buyer screen) and « Shape them as they are » (the nine door messages get versioned strict shapes with today's exact fields; no event wrapper; nothing on the wire changes).
+
+**What changed.**
+- `packages/contracts/src/shapes/door-messages.ts` (new): nine strict shapes, a version in each name, the fields exactly as the senders compose them today: the funding fact (Shop+ to Séra), the readiness fact (Boutik+ to Séra, `supplierRef` optional), the transit marks (Séra to Shop+), the drop-code arm, the door reference and the door signal (Shop+ to Séra custody; the signal's `event` stays an open record so custody's spine keeps judging it), the stock hold and its release (Shop+ to Boutik+; the one release reason sent today), and the code check's ask and answer (Boutik+ to Séra, one shape for pickup and return). The two intake spellings no app sends (`unfunded`, `ready: false`, `stale`) are left out. No shape adds a number: receivers keep their own bounds and their own answers.
+- `packages/contracts/src/events.ts`: `delivery.validated.v1` and `delivery.refused.v1` get name-bound payloads, exactly as Séra's custody spine emits them. Validated carries `supplier_ref` (the founder's ruling) and no amount; refused is its four forms and nothing else. The order-confirmed comment now states the one narrow exception to « supplier identity never rides a cross-app wire ».
+- `packages/certification`: the yardstick the stand-ins are certified against is now the real messages. Payment provider: `redelivery` is yes or no, as the sandbox test button sends it, and a refund confirmation has its own shape. Eligibility is the canon validated payload, `supplier_ref` included. Readiness is the canon readiness message. The reference stand-ins move with it.
+- `assembly/`: the conformance runner pinned to the July code is retired (`scripts/run-conformance.mjs`, `src/live-certifiables.ts`, its package script). Each app repository takes its job, against the canon shapes. `E1-EXIT.md` keeps the July record.
+- Every package moves to 3.30.0 together; both docs manifests regenerated (version line only, no doc changed); the API snapshot gains 18 exports, none removed or changed.
+
+**What did not change.** Not one byte that travels; no money rule, amount or fee; no screen; no door's answer; no key; no stored record.
+
+**Evidence.** The new shape tests: 95, each real message parses, each with one unknown field is refused by name, each without one of its fields is refused, the supplier reference is refused on every other door message, no message takes money. The yardstick test, red first on the old drawings (5 of 5 red: the real messages were refused), green on the new one. contracts 306 tests, certification 25, typecheck clean. Full board: see the next line of this entry when it is run.
+
+**Next.** Each app moves its pin to this release and parses these shapes at both ends: every sender before it sends, every receiver on arrival, keeping its existing refusal answers; the stand-ins certified against the yardstick move to the real shapes. This merges first, as a merge commit, so the pins stay on main.
+
+---
+
 ## 2026-11-28 · CANON 3.29.0 — money that arrives for an order whose payment had already failed is refunded in full; the sandbox tool must be gone before real money · coordinator · on the branch, NOT merged
 
 **Founder.** Batch 8 « go » (2026-11-28 06:17 UTC, « you can start the next batch »), the plan he approved: « Money taken for a « failed » order gets its way back, using the option you choose » and « The test button that says « money received » gets its own key, and a check makes sure it is gone before real money ». His choice, 2026-11-28 06:28 UTC, decision card: « Refund it automatically ».
