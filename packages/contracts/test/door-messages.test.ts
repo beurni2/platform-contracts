@@ -227,7 +227,9 @@ describe('delivery.validated.v1 — « delivered », exactly as Séra emits it',
       { buyerPhone: '+226 70 00 00 00' },
       { buyerDropCode: '4821' },
     ]) {
-      expect(publicApi.DeliveryValidatedPayloadSchema.safeParse({ ...VALIDATED, ...extra }).success, Object.keys(extra)[0]).toBe(false);
+      const r = publicApi.DeliveryValidatedPayloadSchema.safeParse({ ...VALIDATED, ...extra });
+      expect(r.success, Object.keys(extra)[0]).toBe(false);
+      expect(JSON.stringify(r.error?.issues), 'the refusal names the field').toContain(Object.keys(extra)[0]!);
     }
   });
 
@@ -275,7 +277,9 @@ describe('delivery.refused.v1 — « refused », its four forms and nothing else
       { buyerPhone: '+226 70 00 00 00' },
       { buyerDropCode: '4821' },
     ]) {
-      expect(publicApi.DeliveryRefusedPayloadSchema.safeParse({ ...payload, ...extra }).success, Object.keys(extra)[0]).toBe(false);
+      const r = publicApi.DeliveryRefusedPayloadSchema.safeParse({ ...payload, ...extra });
+      expect(r.success, Object.keys(extra)[0]).toBe(false);
+      expect(JSON.stringify(r.error?.issues), 'the refusal names the field').toContain(Object.keys(extra)[0]!);
     }
   });
 

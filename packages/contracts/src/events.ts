@@ -457,7 +457,7 @@ export type PackageLostEvent = z.infer<typeof PackageLostEventSchema>;
  *
  * Séra sends them to Shop+, which passes them to Boutik+ word for word. Each
  * end read the fields one by one until now. Both are name-bound to their
- * payload (the M1 closure): Séra parses before send, every receiver on
+ * payload: Séra parses before send, every receiver on
  * arrival. Neither carries an amount: SE-I09, Séra never computes proceeds;
  * Shop+ copies the amounts from the frozen Quote on its own side.
  */

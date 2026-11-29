@@ -120,6 +120,13 @@ export const referenceSupplyProjectionMock: MockAdapter = makeReferenceAdapter({
  * Reference mock — readiness: the canon message Boutik+ sends Séra when a
  * parcel is ready (canon v3.30.0), for three seeded orders. `ready` is
  * always true on this wire; acceptance and the challenge never ride it.
+ *
+ * The event name is a LABEL the harness needs, not what travels: the
+ * readiness message goes to Séra's door with no event wrapper (the founder's
+ * « Shape them as they are »), and Shop+'s own `fulfillment.ready.v1` is a
+ * different message. So the supplier's reference, which may ride the
+ * readiness message only, is left out here, as Boutik+ leaves it out when it
+ * does not know the supplier; the yardstick test proves the shape takes it.
  */
 export const referenceReadinessMock: MockAdapter = makeReferenceAdapter({
   domain: 'readiness',
@@ -129,7 +136,6 @@ export const referenceReadinessMock: MockAdapter = makeReferenceAdapter({
       orderId: `order_${seed}_${n}`,
       ready: true as const,
       asOf: '2026-07-09T10:00:00.000Z',
-      supplierRef: `sup_${seed}`,
     });
     return [
       { name: 'fulfillment.ready.v1', payload: payload(1) },

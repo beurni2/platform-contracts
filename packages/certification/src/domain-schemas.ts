@@ -38,7 +38,8 @@ export const PaymentLegEventPayloadSchema = z
     /**
      * MESSAGES-PARTAGES-1 (canon v3.30.0, founder-approved 2026-11-28): yes or
      * no, as the founder's sandbox test button sends it (`false`). It was a
-     * count here, which no sender writes. No app reads it.
+     * count here, which no real sender writes (only the apps' stand-ins did,
+     * and they move to yes or no with this version). No app reads it.
      */
     redelivery: z.boolean(),
   })

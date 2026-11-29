@@ -27,9 +27,12 @@ import { OrderPackageSchema } from './package.js';
  * shapes do not name them: a door that parses these accepts exactly what is
  * sent.
  *
- * NO MONEY rides any of them (Law #2: no app computes or restates another
- * domain's amounts). The ONE supplier field is `supplierRef` on the
- * readiness message — see the founder's ruling on that field below.
+ * NO MONEY FIELD of their own on any of them (Law #2: no app computes or
+ * restates another domain's amounts). The ONE exception is what message 6
+ * carries inside: the provider's own door-payment confirmation, figures and
+ * all, unchanged, computed by no app and judged by custody's spine (see
+ * message 6 below). The ONE supplier field is `supplierRef` on the readiness
+ * message — see the founder's ruling on that field below.
  */
 
 /**
@@ -65,8 +68,10 @@ export type FundingMessageV1 = z.infer<typeof FundingMessageV1Schema>;
  * apps on TWO messages only — this one, so Séra sends the rider to the right
  * stall, and `delivery.validated.v1` (events.ts), so Shop+ knows whom to pay.
  * A bare reference, never a name or a phone, and never shown on a reseller or
- * a buyer screen (SP-I03). Every other cross-app message still refuses any
- * supplier field by construction. Present when Boutik+ knows the supplier.
+ * a buyer screen (SP-I03). Every other door message refuses a supplier field
+ * at its own level by construction (message 6's carried provider event is
+ * judged by custody's spine, as before). Present when Boutik+ knows the
+ * supplier.
  *
  * NO READINESS EVIDENCE rides it: no photo, no `sellerReadinessChallenge`,
  * and never the `buyerDropCode` (Ten Laws #3).

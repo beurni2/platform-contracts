@@ -31,6 +31,16 @@ builds each real message with the sender's own code and parses it, and a
 negative adds one unknown field and must fail. `E1-EXIT.md` keeps the July
 record as it was.
 
+NOT RUNNABLE TODAY (found 2026-11-29, before this version and after it): the
+three evidence commands above no longer install at their July pins. The July
+app code takes one of its types from the certification package linked from
+this branch, and that package moved on with the canon (the supply message
+gained the product's name, photos and category at canon 2.0.0), so the
+consumed apps stop compiling during `pnpm install`. At 3.30.0 the package
+also needs two shapes the July canon does not have. Whether to retire these
+commands as well, or freeze them on a matching pair of pins, is the founder's
+to say; nothing here pretends they still run.
+
 Mechanism notes: the app packages ship no `prepare` and use `workspace:*`
 for intra-repo leaf deps — `.pnpmfile.cjs` pins those to the same repo+sha,
 and `scripts/build-consumed.mjs` compiles each consumed package in the pnpm
