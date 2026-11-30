@@ -3,6 +3,18 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-11-30 · CI-EPINGLE-1 — the canon's board runs its three tools at exact versions, and reads only · coordinator · on the branch, NOT merged
+
+**Founder.** Batch 11 « go » (2026-11-30 16:13 UTC), on the plan shown to him, which lists this item.
+
+**What changed.** `.github/workflows/ci.yml` only: `actions/checkout`, `pnpm/action-setup` and `actions/setup-node` now run at the same commits the three app repositories' boards already run (v4.4.0, v4.3.0, v4.4.0), each named by its full commit, never by a tag that can move. A top-level `permissions: contents: read`, as in every app repository's board: the board reads the tree and nothing else.
+
+**What did not change.** No package, version, doc, shape, snapshot or gate.
+
+**Evidence.** The three commits are the ones in the four app-side `ci.yml` files today (each appears four times). The file parses. The branch's own CI run is the proof that the board still runs at these pins; it is recorded on release.
+
+---
+
 ## 2026-11-29 · RETRAIT-JUILLET-1 — the E1 assembly harness's July evidence commands retired; the July record kept · coordinator · on the branch, NOT merged
 
 **Founder.** On the batch 10 report he answered the card « Retire the canon's July test commands, or freeze them on matching versions? » with « Retire them, keep the July record » (2026-11-29 04:55 UTC). The change comes back to him as its own pull request.
@@ -51,6 +63,12 @@ Format per entry:
 - the delivery-event tests now also assert that a refusal names the field; one comment no longer says the old count was written by no sender (the apps' stand-ins wrote it); one old review-round label taken out of a new comment; this line replaces the placeholder that ended the evidence.
 
 **Next.** Each app moves its pin to this release and parses these shapes at both ends: every sender before it sends, every receiver on arrival, keeping its existing refusal answers; the stand-ins certified against the yardstick move to the real shapes. This merges first, as a merge commit, so the pins stay on main.
+
+---
+
+## 2026-11-28 · CANON 3.29.0 — MERGED (recorded 2026-11-30)
+
+**Founder.** On the batch 8 report he wrote « once you done with this batch, release all of them and automatically start working on the next batch » (2026-11-28 10:25 UTC). PR #6 merged at 10:53 UTC as a merge commit: main `a648a0d` (the branch commit `bfad55c` kept). Nothing here deploys; the apps pinned to 3.29.0 were released the same day, 19:03 to 19:24 UTC. This line was missing from the record and is added now.
 
 ---
 
