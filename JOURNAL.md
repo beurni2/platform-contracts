@@ -3,6 +3,14 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-11-30 · CI-EPINGLE-1 — MERGED
+
+**Founder.** On the batch 11 report he wrote « Go » (2026-11-30 18:26 UTC): push, open the pull requests, wait for green, then merge and release in the reported order. Every deploy waited for his approval in the `production` environment.
+
+**Merge.** PR #9 merged first, as a merge commit: main `4df9987` (the branch shas kept). On main: ci 185 green on its first attempt. Nothing here deploys; the canon version is unchanged (3.30.0), and every service released in this batch says so in its own release check.
+
+---
+
 ## 2026-11-30 · CI-EPINGLE-1 — the canon's board runs its three tools at exact versions, and reads only · coordinator · on the branch, NOT merged
 
 **Founder.** Batch 11 « go » (2026-11-30 16:13 UTC), on the plan shown to him, which lists this item.
