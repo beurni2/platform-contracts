@@ -3,6 +3,21 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-01 · canon 3.32.0 — a parcel lost on the road covers what the rider still holds (`c6fe587`), and Séra's record run (`ad51f87`) · coordinator · on the branch, NOT merged
+
+**Founder.** Batch 13 decision card « Choose what « Renvoyer » and « Colis perdu » do on a half-finished package », answered « Only the articles the rider holds » (2026-12-01 11:04 UTC): « Articles already delivered or already going home keep their road. The rest go home or are declared lost, and the rider's course can close. » This rules the safest default journalled under COLIS-PERDU-1 (« covers the whole parcel », to be confirmed by the founder).
+
+**What changed.**
+- `docs/Sera-Build-Spec.md` §6.5: the declaration covers the articles of the parcel the courier still holds; articles already delivered or already handed back to the seller keep their road, and an article on its way home that is still in the courier's bag is declared with the rest (custody stays with the courier until the supplier's two-key handoff, the same §6.5). The course closes, and the rider is freed, once every article it carries is delivered, back home or declared lost.
+- Every package moves to 3.32.0 together (the three workspace specifiers in the lock with them); both docs manifests regenerated; the API snapshot's package version only. No shape changed.
+- `packages/recorded-answers/src/enregistrements.ts` (`ad51f87`), written by sera `scripts/certifier-reponses.mjs --enregistrer` over a green run of its 491 workerd e2e tests on Séra's batch head (never by hand): POST /ops/assignment/take-back gains 409 `custody_begun` with `orderIds` (the take-back refused once Séra's parcel record says the rider has the parcel, batch 13 card « Séra refuses it »); GET /ops/board gains the 200 forms whose « à reprogrammer » rows carry `retourSeul`. Every earlier form unchanged; Shop+'s doors untouched (+128 −0).
+
+**Checked, nothing to change.** No canon line names the founder's custody-door acts or the take-back, so the batch 13 cards « Reading, unlock, lost only » and « Séra refuses it » ride the app journals. §6.5 still requires a road for a Séra-caused damage claim; the founder chose (2026-12-01 14:53 UTC, « Keep it closed, desk later ») that his custody key does not file one, and a desk on his console comes in a later batch.
+
+**Evidence.** Séra's recorded-answers check on its batch head: 38 files, 491 tests green, every recorded form given by the real Worker. The canon board on a fresh clone at `ad51f87` (install, build, docs manifest, snapshot companion, every gate with its negatives) ended « ALL GATES GREEN ».
+
+---
+
 ## 2026-12-01 · Séra's record run — the retire door's refusals and the take-back door (`b1d395a`) · coordinator · on the branch, NOT merged
 
 **Why.** Boutik+'s riders desk now stands in for Séra's take-back door and for the retire door's new paid-order refusal in its screen walks; a stand-in may answer only a recorded form.
