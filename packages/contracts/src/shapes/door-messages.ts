@@ -1,12 +1,14 @@
 import { z } from 'zod';
 import { PaymentModeSchema } from '../enums.js';
 import { IdSchema, IsoTimestampSchema } from './common.js';
+import { PACKAGE_ORDERS_MAX } from '../money/package-fee.js';
 import { OrderPackageSchema } from './package.js';
 
 /**
  * ═══════════════════════════════════════════════════════════════════════════
  * MESSAGES-PARTAGES-1 (canon v3.30.0) — the nine DOOR MESSAGES between the
- * apps, each with one strict, versioned shape.
+ * apps, each with one strict, versioned shape. A tenth since v3.31.0: the
+ * return check's own answer (message 10, at the end of this file).
  * ═══════════════════════════════════════════════════════════════════════════
  *
  * Founder-approved 2026-11-28 (decision card « Shape them as they are »): the
@@ -179,9 +181,10 @@ export type StockReleaseMessageV1 = z.infer<typeof StockReleaseMessageV1Schema>;
 /**
  * 9 · Boutik+ → Séra (`/intake/ramassage/verify` and `/intake/retour/verify`).
  * « Is this the rider's pickup code? » and « Is this the return code? » share
- * ONE ask and ONE answer. The code is the `pickupVerificationCode` (or the
- * return's), typed by the supplier; it is never the `buyerDropCode`. The
- * answer is Séra's verdict only — no rider, no custody state, no amount.
+ * ONE ask. The code is the `pickupVerificationCode` (or the return's), typed
+ * by the supplier; it is never the `buyerDropCode`. The pickup check's answer
+ * is `CodeCheckAnswerV1`: Séra's verdict only — no rider, no custody state,
+ * no amount. The return check answers with message 10 (since v3.31.0).
  */
 export const CodeCheckAskV1Schema = z
   .object({
@@ -199,3 +202,36 @@ export const CodeCheckAnswerV1Schema = z
   })
   .strict();
 export type CodeCheckAnswerV1 = z.infer<typeof CodeCheckAnswerV1Schema>;
+
+/**
+ * 10 · Séra → Boutik+ (the answer of `/intake/retour/verify` only), canon
+ * v3.31.0. Founder-approved 2026-12-01 (decision card « Yes, add the list »):
+ * the return check's answer names the articles the supplier's confirmation
+ * covers, so Boutik+ marks, and puts back on sale, exactly those.
+ *
+ * `orderIds` rides on `confirme` only: the order numbers of the bag this
+ * confirmation covers, each once, at most one package's worth. Nothing else —
+ * no rider, no custody state, no amount, no name, no code. `non_confirme`
+ * names nothing. The receiver still keeps only the listed orders that are its
+ * supplier's own. The pickup check keeps `CodeCheckAnswerV1`, unchanged.
+ */
+export const ReturnCheckAnswerV1Schema = z.discriminatedUnion('verdict', [
+  z
+    .object({
+      ok: z.literal(true),
+      verdict: z.literal('confirme'),
+      orderIds: z
+        .array(IdSchema)
+        .min(1)
+        .max(PACKAGE_ORDERS_MAX)
+        .refine((ids) => new Set(ids).size === ids.length, 'an order is listed once'),
+    })
+    .strict(),
+  z
+    .object({
+      ok: z.literal(true),
+      verdict: z.literal('non_confirme'),
+    })
+    .strict(),
+]);
+export type ReturnCheckAnswerV1 = z.infer<typeof ReturnCheckAnswerV1Schema>;

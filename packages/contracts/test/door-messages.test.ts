@@ -4,7 +4,8 @@ import type { z } from 'zod';
 
 /**
  * MESSAGES-PARTAGES-1 (canon v3.30.0) — the nine door messages and Séra's two
- * delivery events, each with one strict shape. Every positive below is the
+ * delivery events, each with one strict shape; since v3.31.0 a tenth message,
+ * the return check's answer. Every positive below is the
  * message EXACTLY as its sender composes it today (the composer named beside
  * it); the app repositories prove the same from their real code.
  */
@@ -69,15 +70,21 @@ const DOOR_MESSAGES: Case[] = [
     schema: publicApi.CodeCheckAskV1Schema,
     real: { command_id: `cmd-boutik-ramassage-${ORDER}-1`, orderId: ORDER, code: 'K7Q-4MZ' },
   },
-  // Séra logistics, the answer to both checks.
+  // Séra logistics, the answer to the pickup check.
   {
     name: 'CodeCheckAnswerV1',
     schema: publicApi.CodeCheckAnswerV1Schema,
     real: { ok: true, verdict: 'confirme' },
   },
+  // Séra logistics, the answer to the return check: the bag this confirmation covers.
+  {
+    name: 'ReturnCheckAnswerV1',
+    schema: publicApi.ReturnCheckAnswerV1Schema,
+    real: { ok: true, verdict: 'confirme', orderIds: [ORDER, `${ORDER}-2`] },
+  },
 ];
 
-describe('the nine door messages — exactly the fields they carry today', () => {
+describe('the door messages — exactly the fields they carry', () => {
   it.each(DOOR_MESSAGES.map((c) => [c.name, c] as const))('%s: the real message parses', (_n, c) => {
     expect(c.schema.safeParse(c.real).success).toBe(true);
   });
@@ -172,6 +179,25 @@ describe('the nine door messages — exactly the fields they carry today', () =>
     expect(S.safeParse({ ok: true, verdict: 'peut-etre' }).success).toBe(false);
     expect(S.safeParse({ ok: true, resultat: 'confirme' }).success).toBe(false);
     expect(S.safeParse({ ok: false, verdict: 'confirme' }).success).toBe(false);
+  });
+
+  it('the return answer: a list on « confirme » only, each order once, one package at most', () => {
+    const S = publicApi.ReturnCheckAnswerV1Schema;
+    expect(S.safeParse({ ok: true, verdict: 'confirme', orderIds: [ORDER] }).success, 'one article').toBe(true);
+    expect(S.safeParse({ ok: true, verdict: 'non_confirme' }).success).toBe(true);
+    // A refusal names nothing, and a confirmation always names what it covers.
+    expect(S.safeParse({ ok: true, verdict: 'non_confirme', orderIds: [ORDER] }).success).toBe(false);
+    expect(S.safeParse({ ok: true, verdict: 'confirme' }).success).toBe(false);
+    expect(S.safeParse({ ok: true, verdict: 'confirme', orderIds: [] }).success).toBe(false);
+    expect(S.safeParse({ ok: true, verdict: 'confirme', orderIds: [ORDER, ORDER] }).success).toBe(false);
+    expect(S.safeParse({ ok: true, verdict: 'confirme', orderIds: [''] }).success).toBe(false);
+    const dix = Array.from({ length: 10 }, (_, i) => `${ORDER}-${i}`);
+    expect(S.safeParse({ ok: true, verdict: 'confirme', orderIds: dix }).success).toBe(true);
+    expect(S.safeParse({ ok: true, verdict: 'confirme', orderIds: [...dix, `${ORDER}-10`] }).success).toBe(false);
+    expect(S.safeParse({ ok: false, verdict: 'confirme', orderIds: [ORDER] }).success).toBe(false);
+    expect(S.safeParse({ ok: true, verdict: 'peut-etre' }).success).toBe(false);
+    // The pickup check's answer is unchanged: it never carries a list.
+    expect(publicApi.CodeCheckAnswerV1Schema.safeParse({ ok: true, verdict: 'confirme', orderIds: [ORDER] }).success).toBe(false);
   });
 
   it('the transit stages are the two Séra sends', () => {

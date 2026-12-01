@@ -3,6 +3,39 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-01 · Séra's record run — the retire door's refusals and the take-back door (`b1d395a`) · coordinator · on the branch, NOT merged
+
+**Why.** Boutik+'s riders desk now stands in for Séra's take-back door and for the retire door's new paid-order refusal in its screen walks; a stand-in may answer only a recorded form.
+
+**What changed.** `packages/recorded-answers/src/enregistrements.ts` only, written by sera `scripts/certifier-reponses.mjs --enregistrer` over a green run of its 468 workerd e2e tests (never by hand), the take-back door added to the doors it watches. POST /ops/assignment/take-back: seven forms (200 taken back, 401, 404 `unknown_assignment`, 409 `pickup_verified_not_sealed`, 409 `not_active`, 428 `custody_bound_not_asserted`, 503 `custody_unverifiable`). POST /ops/order/retirer: three forms added (409 `commande_payee_en_cours`, 409 `pickup_verified_not_sealed`, 503 `custody_unverifiable`). POST /ops/task: 422 `order_cancelled` added. GET /ops/board: three 200 forms added (the locked drop codes). No form removed; Shop+'s doors untouched (+3799 −0).
+
+**Evidence.** recorded-answers typecheck and 19/19 tests; the canon board at `b1d395a` (fresh clone, install, build, every gate with its negatives) ended « ALL GATES GREEN ». Pinned in Séra logistics (`c9dd3b7`) and Boutik+ supplier-app (`151cc5e`): Séra's board on its final batch head certifies all seven doors as given by the real Worker; Boutik+'s walks answer only these forms.
+
+---
+
+## 2026-12-01 · RETOUR-LISTE-1 — canon 3.31.0: the return check's answer names the articles it covers · coordinator · on the branch, NOT merged
+
+**Founder.** Batch 12 decision card « Let Séra's return answer name the articles the supplier took back? », answered « Yes, add the list » (2026-12-01 05:55 UTC), on the exact shape shown to him first: `{ "ok": true, "verdict": "confirme", "orderIds": ["…", "…"] }`, the list only when he confirms.
+
+**What changed.**
+- `packages/contracts/src/shapes/door-messages.ts`: a tenth door message, `ReturnCheckAnswerV1Schema`, Séra's answer to `/intake/retour/verify` only. On `confirme` it carries `orderIds`: one to ten order ids (at most one package, `PACKAGE_ORDERS_MAX`), each once. On `non_confirme` it carries nothing more. Both forms are strict. The pickup check keeps `CodeCheckAnswerV1`, unchanged; message 9's comment now says which answer belongs to which check.
+- `packages/contracts/test/door-messages.test.ts`: the new message joins the shared cases (the real answer parses, an unnamed field is refused, each missing field is refused), plus one test for its own bounds.
+- Every package moves to 3.31.0 together (the three workspace specifiers in the lock with them); both docs manifests regenerated (no doc changed); the API snapshot gains one export and its schema; nothing else in it changed.
+
+**What did not change.** No other shape, doc, gate or money rule. Nothing on the wire changes until Séra sends the new answer, and Boutik+ must read it first (release order: Boutik+ before Séra).
+
+**Evidence.** Contracts tests 312/312 after the change. Mutations on the new shape, each anchor matched exactly once, each red, the file restored byte-identical (`cmp`): the upper bound removed (1 red), the each-once rule removed (1 red), the lower bound removed (1 red), a list allowed on `non_confirme` (1 red), the list optional on `confirme` (2 red). The canon board (install, build, docs manifest, snapshot companion, every gate with its negatives) ended « ALL GATES GREEN ».
+
+---
+
+## 2026-11-30 · CI-EPINGLE-1 — MERGED
+
+**Founder.** On the batch 11 report he wrote « Go » (2026-11-30 18:26 UTC): push, open the pull requests, wait for green, then merge and release in the reported order. Every deploy waited for his approval in the `production` environment.
+
+**Merge.** PR #9 merged first, as a merge commit: main `4df9987` (the branch shas kept). On main: ci 185 green on its first attempt. Nothing here deploys; the canon version is unchanged (3.30.0), and every service released in this batch says so in its own release check.
+
+---
+
 ## 2026-11-30 · CI-EPINGLE-1 — the canon's board runs its three tools at exact versions, and reads only · coordinator · on the branch, NOT merged
 
 **Founder.** Batch 11 « go » (2026-11-30 16:13 UTC), on the plan shown to him, which lists this item.
