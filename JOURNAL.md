@@ -3,6 +3,16 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-01 · Séra's record run — the retire door's refusals and the take-back door (`b1d395a`) · coordinator · on the branch, NOT merged
+
+**Why.** Boutik+'s riders desk now stands in for Séra's take-back door and for the retire door's new paid-order refusal in its screen walks; a stand-in may answer only a recorded form.
+
+**What changed.** `packages/recorded-answers/src/enregistrements.ts` only, written by sera `scripts/certifier-reponses.mjs --enregistrer` over a green run of its 468 workerd e2e tests (never by hand), the take-back door added to the doors it watches. POST /ops/assignment/take-back: seven forms (200 taken back, 401, 404 `unknown_assignment`, 409 `pickup_verified_not_sealed`, 409 `not_active`, 428 `custody_bound_not_asserted`, 503 `custody_unverifiable`). POST /ops/order/retirer: three forms added (409 `commande_payee_en_cours`, 409 `pickup_verified_not_sealed`, 503 `custody_unverifiable`). POST /ops/task: 422 `order_cancelled` added. GET /ops/board: three 200 forms added (the locked drop codes). No form removed; Shop+'s doors untouched (+3799 −0).
+
+**Evidence.** recorded-answers typecheck and 19/19 tests; the canon board at `b1d395a` (fresh clone, install, build, every gate with its negatives) ended « ALL GATES GREEN ». Pinned in Séra logistics (`c9dd3b7`) and Boutik+ supplier-app (`151cc5e`): Séra's board on its final batch head certifies all seven doors as given by the real Worker; Boutik+'s walks answer only these forms.
+
+---
+
 ## 2026-12-01 · RETOUR-LISTE-1 — canon 3.31.0: the return check's answer names the articles it covers · coordinator · on the branch, NOT merged
 
 **Founder.** Batch 12 decision card « Let Séra's return answer name the articles the supplier took back? », answered « Yes, add the list » (2026-12-01 05:55 UTC), on the exact shape shown to him first: `{ "ok": true, "verdict": "confirme", "orderIds": ["…", "…"] }`, the list only when he confirms.
