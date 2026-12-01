@@ -3,6 +3,21 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-01 · RETOUR-LISTE-1 — canon 3.31.0: the return check's answer names the articles it covers · coordinator · on the branch, NOT merged
+
+**Founder.** Batch 12 decision card « Let Séra's return answer name the articles the supplier took back? », answered « Yes, add the list » (2026-12-01 05:55 UTC), on the exact shape shown to him first: `{ "ok": true, "verdict": "confirme", "orderIds": ["…", "…"] }`, the list only when he confirms.
+
+**What changed.**
+- `packages/contracts/src/shapes/door-messages.ts`: a tenth door message, `ReturnCheckAnswerV1Schema`, Séra's answer to `/intake/retour/verify` only. On `confirme` it carries `orderIds`: one to ten order ids (at most one package, `PACKAGE_ORDERS_MAX`), each once. On `non_confirme` it carries nothing more. Both forms are strict. The pickup check keeps `CodeCheckAnswerV1`, unchanged; message 9's comment now says which answer belongs to which check.
+- `packages/contracts/test/door-messages.test.ts`: the new message joins the shared cases (the real answer parses, an unnamed field is refused, each missing field is refused), plus one test for its own bounds.
+- Every package moves to 3.31.0 together (the three workspace specifiers in the lock with them); both docs manifests regenerated (no doc changed); the API snapshot gains one export and its schema; nothing else in it changed.
+
+**What did not change.** No other shape, doc, gate or money rule. Nothing on the wire changes until Séra sends the new answer, and Boutik+ must read it first (release order: Boutik+ before Séra).
+
+**Evidence.** Contracts tests 312/312 after the change. Mutations on the new shape, each anchor matched exactly once, each red, the file restored byte-identical (`cmp`): the upper bound removed (1 red), the each-once rule removed (1 red), the lower bound removed (1 red), a list allowed on `non_confirme` (1 red), the list optional on `confirme` (2 red). The canon board (install, build, docs manifest, snapshot companion, every gate with its negatives) ended « ALL GATES GREEN ».
+
+---
+
 ## 2026-11-30 · CI-EPINGLE-1 — MERGED
 
 **Founder.** On the batch 11 report he wrote « Go » (2026-11-30 18:26 UTC): push, open the pull requests, wait for green, then merge and release in the reported order. Every deploy waited for his approval in the `production` environment.
