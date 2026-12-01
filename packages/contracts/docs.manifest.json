@@ -1,5 +1,5 @@
 {
-  "packageVersion": "3.31.0",
+  "packageVersion": "3.32.0",
   "files": {
     "Boutik-Plus-Build-Spec.md": "f1ed769272ce47c209812e30a865c463c9a8220d2e8527ed47502a667ffe19bf",
     "Boutik-Plus-Building-Plan.md": "307bdfd97d798ba45a9fad9c35ffe7654085d1c187e1b67f879df62f2a5a99c3",
@@ -9,7 +9,7 @@
     "Ecosystem-Engineering-Execution-Contract.md": "96e50fa04d1fe94b6e224e0a9ef207f8867b78cfda31ca9d6a027f46ff22608e",
     "GRAND-TEINT.md": "9e22a111276db6b7eaf7fcb181fa529c08adf12bdc3db028ec2b2e2f78a01369",
     "PERF-BUDGETS.md": "6a7858385ce41783ff0b413310ec36230468f929306030ec7ed2a5b182bdba19",
-    "Sera-Build-Spec.md": "b1124a307621ec978a07b153d89a379feed07659dd69dec55933bcbb24909fad",
+    "Sera-Build-Spec.md": "4e30b6bc4dc8f8ec7fc87a56e6aff550b369d468e1443fa674a60068a1c31b09",
     "Sera-Building-Plan.md": "97c5ad6579f61892b5cae5be674d30a631e7a4aa7f809e6bd7b42979ede22c4a",
     "Shop-Plus-Build-Spec.md": "6fb858041380e79208dacbca0fc3055837691c20b539d31bf3ed506bbd4d1778",
     "Shop-Plus-Building-Plan.md": "ad370b49393e680c97e04d409a4f6aed56a311a874c359926e8a63d353cd7583"
