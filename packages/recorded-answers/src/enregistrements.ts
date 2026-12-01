@@ -5078,6 +5078,32 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         "recordedAt": {
                           "t": "string"
                         },
+                        "retourSeul": {
+                          "t": "boolean"
+                        },
+                        "riderId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reasonCode": {
+                          "t": "string"
+                        },
+                        "recordedAt": {
+                          "t": "string"
+                        },
                         "riderId": {
                           "t": "string"
                         },
@@ -6261,6 +6287,32 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                 "aReprogrammer": {
                   "t": "liste",
                   "de": [
+                    {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reasonCode": {
+                          "t": "string"
+                        },
+                        "recordedAt": {
+                          "t": "string"
+                        },
+                        "retourSeul": {
+                          "t": "boolean"
+                        },
+                        "riderId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
                     {
                       "t": "objet",
                       "cles": {
@@ -7471,6 +7523,32 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         "recordedAt": {
                           "t": "string"
                         },
+                        "retourSeul": {
+                          "t": "boolean"
+                        },
+                        "riderId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reasonCode": {
+                          "t": "string"
+                        },
+                        "recordedAt": {
+                          "t": "string"
+                        },
                         "riderId": {
                           "t": "string"
                         },
@@ -8627,6 +8705,32 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                 "aReprogrammer": {
                   "t": "liste",
                   "de": [
+                    {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reasonCode": {
+                          "t": "string"
+                        },
+                        "recordedAt": {
+                          "t": "string"
+                        },
+                        "retourSeul": {
+                          "t": "boolean"
+                        },
+                        "riderId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
                     {
                       "t": "objet",
                       "cles": {
@@ -10629,6 +10733,30 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "reason": {
               "t": "mot",
               "v": "unknown_assignment"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "orderIds": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "string"
+                }
+              ]
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_begun"
             }
           }
         }
