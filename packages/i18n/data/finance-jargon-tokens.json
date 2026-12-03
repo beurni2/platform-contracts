@@ -1,5 +1,5 @@
 {
-  "description": "§10.5 condition (b): raw ledger/finance jargon forbidden in register:selling strings — the selling voice is a merchant's, not a bank's. Maintained data.",
+  "description": "§10.5 condition (b): raw ledger/finance jargon forbidden in register:selling strings — the selling voice is a merchant's, not a bank's. Maintained data. GARDE-MOTS-2: the match is whole-word, so the plurals, « grand-livre » with its hyphen, « créancier(s) », « solde(s) créditeur(s) » and « débit et crédit » are listed, measured against all 3 316 strings of the eight catalogs: zero new refusals.",
   "tokens": [
     "grand livre",
     "solde débiteur",
@@ -10,6 +10,22 @@
     "provisionnement",
     "décaissement",
     "actif net",
-    "passif"
+    "passif",
+    "grand-livre",
+    "grands livres",
+    "grands-livres",
+    "créances",
+    "créancier",
+    "créanciers",
+    "solde créditeur",
+    "soldes créditeurs",
+    "soldes débiteurs",
+    "débit et crédit",
+    "crédit et débit",
+    "passifs",
+    "décaissements",
+    "provisionnements",
+    "rapprochements bancaires",
+    "imputations comptables"
   ]
 }

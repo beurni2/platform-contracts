@@ -48,13 +48,34 @@ function tokenPattern(token: string): RegExp {
 }
 
 /**
+ * Cyrillic and Greek letters drawn like Latin ones. French copy never needs
+ * them, and « sеquestre » typed with a Cyrillic е looks like the banned word
+ * on every screen, so it is read as the banned word.
+ */
+const SOSIES: Readonly<Record<string, string>> = {
+  а: 'a', е: 'e', ё: 'e', о: 'o', р: 'p', с: 'c', у: 'y', х: 'x', і: 'i', ї: 'i', ј: 'j', ѕ: 's', һ: 'h', ԁ: 'd', ԛ: 'q', ԝ: 'w',
+  А: 'A', В: 'B', Е: 'E', Ё: 'E', К: 'K', М: 'M', Н: 'H', О: 'O', Р: 'P', С: 'C', Т: 'T', Х: 'X', У: 'Y', І: 'I', Ј: 'J', Ѕ: 'S',
+  α: 'a', ε: 'e', ι: 'i', κ: 'k', ν: 'v', ο: 'o', ρ: 'p', τ: 't', υ: 'u', χ: 'x',
+  Α: 'A', Β: 'B', Ε: 'E', Ζ: 'Z', Η: 'H', Ι: 'I', Κ: 'K', Μ: 'M', Ν: 'N', Ο: 'O', Ρ: 'P', Τ: 'T', Υ: 'Y', Χ: 'X',
+};
+
+/**
  * Both sides are compared FOLDED: invisible format characters (soft hyphen,
- * zero-width space and joiners) removed, then accents removed. A phone
- * keyboard's « sequestre », or « séquestre » with a soft hyphen hidden inside,
- * is still the banned word, and one list entry covers every way of typing it.
+ * zero-width space and joiners) removed, look-alike Cyrillic and Greek letters
+ * read as the Latin ones, the typographic apostrophe read as the straight
+ * one, then accents removed. A phone keyboard's
+ * « sequestre », or « séquestre » with a soft hyphen or a look-alike letter
+ * hidden inside, is still the banned word, and one list entry covers every
+ * way of typing it.
  */
 function plier(s: string): string {
-  return s.replace(/\p{Cf}/gu, '').normalize('NFD').replace(/\p{M}/gu, '').normalize('NFC');
+  return s
+    .replace(/\p{Cf}/gu, '')
+    .replace(/[\u2019\u02BC]/gu, "'")
+    .replace(/[\p{Script=Cyrillic}\p{Script=Greek}]/gu, (c) => SOSIES[c] ?? c)
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .normalize('NFC');
 }
 
 export function findToken(text: string, tokens: readonly string[]): string | undefined {

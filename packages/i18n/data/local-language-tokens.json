@@ -1,5 +1,5 @@
 {
-  "description": "§10.5 condition (d): Mooré/Dioula tokens — permitted only as a garnish in universal moments, NEVER in register:money or class:instruction strings. Maintained data.",
+  "description": "§10.5 condition (d): Mooré/Dioula tokens — permitted only as a garnish in universal moments, NEVER in register:money or class:instruction strings. Maintained data. GARDE-MOTS-2: the French-keyboard spellings of the Dioula greeting (« anitché », « i ni tché », « a ni tché », « aw ni tché ») joined beside « i ni ce », measured against all 3 316 strings of the eight catalogs: zero new refusals.",
   "tokens": [
     "barka",
     "wend na",
@@ -10,6 +10,10 @@
     "i ni sogoma",
     "an y taa",
     "k'an ben",
-    "amiina"
+    "amiina",
+    "anitché",
+    "a ni tché",
+    "i ni tché",
+    "aw ni tché"
   ]
 }
