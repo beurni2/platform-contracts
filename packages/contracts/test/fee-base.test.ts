@@ -3,34 +3,20 @@ import { describe, expect, it, vi } from 'vitest';
 /*
  * The fee BASES, held at a non-zero rate. Both rates are 0 by the founder's
  * order of 2026-08-25; the bases stand for the day he names a fee design.
- * Here the two fee functions run at the specs' target design (5 % of B, 20 %
- * of C + M, under the same floor), and the waterfall must hand them exactly
- * B, and exactly C and M — never D (§5.4: « Delivery is OUTSIDE both fee
- * bases »).
+ * Only the two RATES are replaced here, by the specs' target design (5 % of
+ * B, 20 % of C + M): the law's own fee functions and the waterfall run as
+ * shipped, so each base is the one the code builds — B, and C + M, never D
+ * (§5.4: « Delivery is OUTSIDE both fee bases »).
  */
-const calls = vi.hoisted(() => ({ seller: [] as number[][], reseller: [] as number[][] }));
-
-vi.mock('../src/money/rounding-law.js', async (importOriginal) => {
-  const real = await importOriginal<typeof import('../src/money/rounding-law.js')>();
-  return {
-    ...real,
-    sellerPlatformFee: (b: number) => {
-      calls.seller.push([b]);
-      return Math.floor((b * 5) / 100);
-    },
-    resellerPlatformFee: (c: number, m: number) => {
-      calls.reseller.push([c, m]);
-      return Math.floor(((c + m) * 20) / 100);
-    },
-  };
-});
+vi.mock('../src/money/fee-rates.js', () => ({
+  SELLER_PLATFORM_FEE: { numerator: 5, denominator: 100 },
+  RESELLER_PLATFORM_FEE: { numerator: 20, denominator: 100 },
+}));
 
 const { computeWaterfall, assertQuoteReconciles } = await import('../src/money/waterfall.js');
 
 describe('the fee bases at the target rates (5 % of B, 20 % of C + M)', () => {
   it('the worked baseline of §5.4 comes out to the franc, and D is in neither base', () => {
-    calls.seller.length = 0;
-    calls.reseller.length = 0;
     // §5.4 worked baseline: B 10,000 · C 1,000 · M 1,500 · D 1,000.
     const w = computeWaterfall({
       sellerBasePrice: 10_000,
@@ -39,8 +25,6 @@ describe('the fee bases at the target rates (5 % of B, 20 % of C + M)', () => {
       deliveryFee: 1_000,
       paymentMode: 'FULL_PREPAY',
     });
-    expect(calls.seller).toEqual([[10_000]]);
-    expect(calls.reseller).toEqual([[1_000, 1_500]]);
     expect(w.productSubtotal).toBe(11_500);
     expect(w.buyerTotal).toBe(12_500);
     expect(w.sellerPlatformFee).toBe(500);

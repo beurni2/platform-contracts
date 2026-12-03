@@ -399,6 +399,12 @@ describe('copy-lint — look-alike letters, inflections and the common phrases',
     ['bad.admin.prie', 'Vous êtes prié de vous munir de votre code.'],
     ['bad.admin.delais', 'Toute réclamation doit être adressée dans les meilleurs délais.'],
     ['bad.admin.irrecevable', 'Contestation irrecevable.'],
+    // An accented look-alike, a wide letter, and the rarer look-alikes.
+    ['bad.sosie.grec_accent', 'Votre argent est en s\u03ADquestre.'],
+    ['bad.sosie.cyrillique_accent', 'Argent en s\u0450questre.'],
+    ['bad.sosie.large', 'Argent en \uFF53\u00E9questre.'],
+    ['bad.sosie.palochka', 'Nous répondrons dans les meilleurs dé\u04CFais.'],
+    ['bad.sosie.i_sans_point', 'Contestation \u0131rrecevable.'],
   ])('%s is refused (banned register)', async (key, fr) => {
     const data = await loadLintData();
     const report = lintCatalog([entry(key, fr)], data);
@@ -414,6 +420,10 @@ describe('copy-lint — look-alike letters, inflections and the common phrases',
     ['bad.money.profite', 'Profite du prix maintenant.'],
     ['bad.money.pieces', 'Dernières pièces : payez 3 000 FCFA.'],
     ['bad.money.sosie', 'Prоfitez, payez.'],
+    ['bad.money.sosie_accent', 'Pr\u03CCfitez, payez.'],
+    ['bad.money.sosie_armenien', 'Pr\u0585fitez, payez.'],
+    ['bad.money.apostrophe_ouvrante', 'Payez aujourd\u2018hui seulement !'],
+    ['bad.money.accent_aigu', 'Payez aujourd\u00B4hui seulement !'],
   ])('%s is refused in a money string (urgency)', async (key, fr) => {
     const data = await loadLintData();
     const report = lintCatalog([entry(key, fr, 'money')], data);
@@ -447,6 +457,7 @@ describe('copy-lint — look-alike letters, inflections and the common phrases',
     ['ok.mots2.profit', 'Votre bénéfice arrive sous 24 h.', 'money'],
     ['ok.mots2.credit_seul', 'Rien n’est débité.', 'money'],
     ['ok.mots2.prix', 'Le prix est affiché en FCFA.', 'selling'],
+    ['ok.mots2.urgence', 'En cas d’urgence, appelez le livreur.', 'money'],
   ])('%s stays LEGAL — shipped copy, or a near word', async (key, fr, register) => {
     const data = await loadLintData();
     const report = lintCatalog([entry(key, fr, register)], data);
