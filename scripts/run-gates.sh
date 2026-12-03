@@ -201,6 +201,16 @@ for rel in design-reference/x.jsx docs/Sera-Build-Spec.md; do probe_scope pass "
 cleanup_scope
 trap - EXIT
 
+# ── STAGING ISOLATION (the E0 deferral, the assembly's own config) ──────────
+# `assembly/` is a standalone workspace, so the root install never builds it.
+# It runs here, both ways, so it can never again sit unrunnable unnoticed.
+log "gate: staging-isolation — the assembly workspace installed (frozen) and built"
+capture staging-isolation-build pass bash -c 'pnpm -C assembly install --frozen-lockfile && pnpm -C assembly build'
+log "gate: staging-isolation — the committed default and staging profiles (must pass)"
+capture staging-isolation-positive pass node assembly/scripts/gates/staging-isolation.mjs
+log "gate: staging-isolation — NEGATIVE FIXTURE (a shared flag namespace and a prefix collision, must fail)"
+capture staging-isolation-negative fail node assembly/scripts/gates/staging-isolation.mjs assembly/gates-fixtures/negative-staging-config
+
 if [ $FAILED -ne 0 ]; then
   echo ""
   echo "ONE OR MORE GATES DID NOT BEHAVE AS REQUIRED"
