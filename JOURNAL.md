@@ -3,6 +3,21 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-03 · recorded answers — Shop+'s record run for batch 18 (`218b72d`) · coordinator · on the branch, NOT merged
+
+**Why.** Boutik+'s console gains « Renvoyer à Séra », which calls Shop+'s new door `POST /checkout/dispatch/:orderId/resend-sera`. Its screen walk may only answer what the real door was recorded answering, so the door is recorded before that walk is added.
+
+**What changed.** Shop+'s own workerd suites were run with the recorder on, on Shop+'s batch 18 integration (the rewind trace and the resend act, the 30-day erase), with Séra and Boutik+ beside it: 86 files, 1033/1033 green.
+- NEW `POST /checkout/dispatch/:orderId/resend-sera`, 8 forms: 202 queued; 400 malformed and unknown_field; 401; 404 not_found; 409 already_pending, nothing_delivered, and delivery_ended with its ending.
+- `GET /checkout/dispatch` and `GET /checkout/gains` gain the forms with the next page's cursor and the rows as they now read; `POST /checkout/dispatch/:orderId/refusal` gains its 404 for an unknown order. Every form recorded before is still given (checked with the package's own comparison).
+- The six other Shop+ doors and the seven Séra doors are byte-identical. No version change: recordings are test data.
+
+**Evidence.** Round trip of the recordings file byte-identical before the replacement; package build, typecheck and 19/19 tests; canon board on `218b72d`: install frozen, build, typecheck, every package's tests, « ALL GATES GREEN ».
+
+**Still to do.** Each app moves its pins to this branch's head with its batch 18 pin; Boutik+ adds the walk of the console's answers. Ships with batch 18, after his « go ».
+
+---
+
 ## 2026-12-03 · canon 3.33.0 — the rule book says what the founder already ruled (`95dbf4c`), and the rules file's two notes (`1d0e02e`) · coordinator · on the branch, NOT merged
 
 **Founder.** « Ok » (2026-12-03 12:06 UTC) on the batch 18 rule-book edits, which asked « OK for all of it, or name a number to leave out ». Every edit records a ruling he had already made; none changes a shape, an amount, a screen or code.
