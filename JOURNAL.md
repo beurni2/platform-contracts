@@ -3,6 +3,25 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-03 · canon 3.33.0 — the rule book says what the founder already ruled (`95dbf4c`), and the rules file's two notes (`1d0e02e`) · coordinator · on the branch, NOT merged
+
+**Founder.** « Ok » (2026-12-03 12:06 UTC) on the batch 18 rule-book edits, which asked « OK for all of it, or name a number to leave out ». Every edit records a ruling he had already made; none changes a shape, an amount, a screen or code.
+
+**What changed.**
+- Door payment open to all (his override 2026-08-12, « for pay at the door I do not want any gate at all, make it open to any product from any supplier »): Boutik+ spec §5.5 now defers to the Shop+ spec §6.1, and the Verified tier's and the repeated seller-fault line's door parts are marked suspended. The Master Reference's Option B conditions (two places), its tier notes, its two « Indisponible » examples and worked-example step 8 say the same, and so does Shop+ plan SP3.3. One consequence is stated plainly to him: a seller who keeps failing still gets door orders, as he ruled; restoring a seller rule would be a separate build.
+- Fees at 0 (his order 2026-08-25): a note under §5.4 of the three specs (worked example 9 000 / 2 500 / 0; 5 % and 20 % stay the recorded target) and on the Shop+ spec §12 line.
+- Rounding law v1 (confirmed 2026-07-09) under §5.4 of the three specs: whole francs, fees rounded down, shares by subtraction, the fraction with the participant.
+- Section 5 of the three specs is titled as each app's view, with the shared package as the one truth (his card 2026-12-03 « Say what is true »). Nothing inside the sections changes.
+- Keep-time (his card 2026-12-03 « 30 days after it ends »): Master Reference Part 15's personal-data and record-retention rows, the Shop+ plan's retention and tax rows, and the Boutik+ plan's retention row. The rider's own data row in the Séra plan is untouched.
+- Every package moves to 3.33.0 together (the three workspace specifiers in the lock with them); both docs manifests regenerated; the API snapshot's package version only.
+- Rules file (CLAUDE.md and AGENTS.md, identical): Law 1 notes the rates at 0 and keeps the formulas; part 2 calls section 5 each app's view. The four app repositories take the same two lines with their batch 18 pin.
+
+**Evidence.** In the coordinator's worktree at `95dbf4c`: `pnpm install --frozen-lockfile` exit 0; build 7/7, typecheck 10/10 and test 14/14 tasks successful; `pnpm gates` « ALL GATES GREEN ». The gates again green after `1d0e02e`.
+
+**Still to do.** Each app copies the new documents and moves its pin on its batch 18 branch; the platform repository moves from its July pin to 3.33.0 and proves it on its full board. Ships with batch 18, after his « go ».
+
+---
+
 ## 2026-12-01 · canon 3.32.0 — a parcel lost on the road covers what the rider still holds (`c6fe587`), and Séra's record run (`ad51f87`) · coordinator · on the branch, NOT merged
 
 **Founder.** Batch 13 decision card « Choose what « Renvoyer » and « Colis perdu » do on a half-finished package », answered « Only the articles the rider holds » (2026-12-01 11:04 UTC): « Articles already delivered or already going home keep their road. The rest go home or are declared lost, and the rider's course can close. » This rules the safest default journalled under COLIS-PERDU-1 (« covers the whole parcel », to be confirmed by the founder).
