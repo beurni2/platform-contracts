@@ -211,6 +211,22 @@ capture staging-isolation-positive pass node assembly/scripts/gates/staging-isol
 log "gate: staging-isolation — NEGATIVE FIXTURE (a shared flag namespace and a prefix collision, must fail)"
 capture staging-isolation-negative fail node assembly/scripts/gates/staging-isolation.mjs assembly/gates-fixtures/negative-staging-config
 
+# LIBRARY WARNINGS (founder's card 2026-12-03, « What runs on the servers ») —
+# the shared packages' own libraries carry no published security warning. It
+# asks the registry live, and fails closed when no report comes back.
+LW=gates/fixtures/library-warnings
+log "gate: library warnings — the shared packages' libraries, asked live (must pass)"
+capture library-warnings-positive pass node scripts/gates/library-warnings.mjs --scope . --scope packages/
+log "gate: library warnings — NEGATIVE, live: a workspace holding a release with published warnings (must fail)"
+capture library-warnings-negative-live fail node scripts/gates/library-warnings.mjs --dir "$LW/atelier" --scope .
+log "gate: library warnings — NEGATIVE, saved reports: a warning under a package, under the root (must fail)"
+capture library-warnings-negative-package fail node scripts/gates/library-warnings.mjs --report "$LW/dans-le-perimetre.json" --scope . --scope packages/
+capture library-warnings-negative-root fail node scripts/gates/library-warnings.mjs --report "$LW/racine.json" --scope . --scope packages/
+log "gate: library warnings — NEGATIVE: an answer that is not a report is a red, never « nothing found » (must fail)"
+capture library-warnings-negative-no-report fail node scripts/gates/library-warnings.mjs --report "$LW/pas-un-rapport.json" --scope . --scope packages/
+log "gate: library warnings — CONTROL: a warning only under an app's build tools is out of scope (must pass)"
+capture library-warnings-out-of-scope pass node scripts/gates/library-warnings.mjs --report "$LW/hors-perimetre.json" --scope . --scope packages/
+
 if [ $FAILED -ne 0 ]; then
   echo ""
   echo "ONE OR MORE GATES DID NOT BEHAVE AS REQUIRED"
