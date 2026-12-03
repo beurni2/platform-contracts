@@ -1,17 +1,17 @@
 {
-  "packageVersion": "3.33.0",
+  "packageVersion": "3.34.0",
   "files": {
-    "Boutik-Plus-Build-Spec.md": "d856a4b77a6ce6920e54ac880acb422b4875a61e953448a06e597039103b7726",
-    "Boutik-Plus-Building-Plan.md": "74da5ad1c10a6cc2b3cfbd1fd568394d14e4cc627c2cb6ff89a696637e9920ab",
+    "Boutik-Plus-Build-Spec.md": "28aeef72d7957b44099b24cbd80763930365eefcaddc189a79083d9a2418e537",
+    "Boutik-Plus-Building-Plan.md": "a30f0d5b770d99d2c44065692bf97ba21f0a267ab4b7d7ff965c573c180b2e22",
     "Boutik-Plus-Web-North-Star.md": "2b6427c0fabbe7d81d1ab67c73f49dc05034a331b36f8099761bdd6d5b4b19ae",
     "DESIGN-LANGUAGE.md": "ffc33937ca10c3c04cb675fdc9bde26c958432f98e32f7898787bcb9dcbd1bb0",
     "ECOSYSTEM-MASTER-REFERENCE.md": "9eb64defe40c02c6ce5c71592332371ac13e218947893fe810c9ad70008d3715",
-    "Ecosystem-Engineering-Execution-Contract.md": "96e50fa04d1fe94b6e224e0a9ef207f8867b78cfda31ca9d6a027f46ff22608e",
+    "Ecosystem-Engineering-Execution-Contract.md": "40fcde8b2c4fc235bbc5d75694e6e7585fc906df23e93c600042d88d5822139e",
     "GRAND-TEINT.md": "9e22a111276db6b7eaf7fcb181fa529c08adf12bdc3db028ec2b2e2f78a01369",
     "PERF-BUDGETS.md": "6a7858385ce41783ff0b413310ec36230468f929306030ec7ed2a5b182bdba19",
-    "Sera-Build-Spec.md": "89afdc3c9cccf4566c88c07a7d67ac361c1a14c54580283bb5cc6e21c7303dad",
-    "Sera-Building-Plan.md": "97c5ad6579f61892b5cae5be674d30a631e7a4aa7f809e6bd7b42979ede22c4a",
-    "Shop-Plus-Build-Spec.md": "44c337fc17451be17b3510e775104f2e09a02c6cbf59b7fcd13809296a3f8ad2",
-    "Shop-Plus-Building-Plan.md": "f1c75ded2f8ed2308a2907ee94aaf15bf8e54b240d26fe92259b272575a066b8"
+    "Sera-Build-Spec.md": "3967fde7c5b44076550c34350e9f2ef7d0ddd93c9f9916dafdfbf1b0ef065b5c",
+    "Sera-Building-Plan.md": "89288c6595cc874dc31e70af1276b18ff205b7bf8ebf6216f457adbd7134a813",
+    "Shop-Plus-Build-Spec.md": "1205515f4b0de5655bce5035283472dd5a4a386bbec4abc0705d167aff7fb7ec",
+    "Shop-Plus-Building-Plan.md": "8ecae1ff1134ce5882294500bf8768d76f4e3c7cb4401731abab113afbff04b1"
   }
 }
