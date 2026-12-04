@@ -1,5 +1,5 @@
 {
-  "description": "§10.5 condition (b): marketing/urgency tokens forbidden in register:money strings — money moments are calm, precise, zero cleverness. Maintained data.",
+  "description": "§10.5 condition (b): marketing/urgency tokens forbidden in register:money strings — money moments are calm, precise, zero cleverness. Maintained data. GARDE-MOTS-2: the match is whole-word, so the near forms « promos », « profite », « profiter », « profitez-en » and the common pressure phrases are listed, measured against all 3 316 strings of the eight catalogs: zero new refusals. « promotion » was measured and LEFT OUT: the reseller app says « 0 FCFA = promotion seule, sans argent engagé. » honestly, in a money string. « urgence » alone was LEFT OUT too: « En cas d'urgence, appelez le livreur. » is a calm safety line a money screen may carry; the pressure phrase « il n'en reste que » is what refuses « Urgence : il n'en reste que 2. ».",
   "tokens": [
     "profitez",
     "dépêchez",
@@ -13,6 +13,16 @@
     "incroyable",
     "urgent",
     "stock limité",
-    "à ne pas rater"
+    "à ne pas rater",
+    "promos",
+    "profite",
+    "profiter",
+    "profitez-en",
+    "dernière pièce",
+    "dernières pièces",
+    "il n'en reste que",
+    "offre exceptionnelle",
+    "aujourd'hui seulement",
+    "seulement aujourd'hui"
   ]
 }

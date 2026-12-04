@@ -3,6 +3,35 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-04 · canon 3.33.0 — MERGED
+
+**Founder.** « Go for batch 18 » (2026-12-03 23:12 UTC): push, open the pull requests and release in the report's order, the canon first.
+
+**Merge.** PR #12 merged first, as a merge commit: main `132e9e3` (the branch shas kept) at 23:17 UTC. On main: ci 193 green. Nothing here deploys; each service released in batch 18 says canon 3.33.0 in its own release check. Batch 19's branch takes main in (`Merge main into the batch 19 branch`; its files are unchanged by it).
+
+---
+
+## 2026-12-03 · canon 3.34.0 — batch 19: the founder's rulings in the rule book, checks that see more, zod 4.6.7, a library check (`f066d89`..`52b3159`) · coordinator · on a LOCAL branch, NOT pushed, NOT merged
+
+**Founder.** Card 2026-12-03 18:39:05 UTC « Yes, all of them » on the batch 19 doc: the rule-book edits and the eight choices as recommended. Card 18:56:57 UTC « What runs on the servers »: the library check covers what runs on a server (here the root and `packages/`); an app's build tools and the test tools are out of scope and get their own upgrade later.
+
+**What changed.**
+- Rule book: the founder's rulings written where the books still said otherwise — the pickup photo only when a pickup check answers « non » (Séra spec and plan SE4.3, Boutik+ spec B+7); a note under the open evidence-bundle decision (the decision stays open); no cross-reseller discovery in the Shop+ spec and plan (SP-I05 as amended 2026-09-17, plan lines 13, 20, 33, 107, 108); each Boutik+ « 5 % » line names the operating rate 0 since 2026-08-25; two open-decision lines in Boutik+ §12; the Execution Contract §8 gains item 13 (the carried items for the Real-Money Gate); Séra spec §13 keeps closed courses and erases the buyer's contact details 30 days after the order ends. No open decision closed, no number invented. Both docs manifests regenerated.
+- Retired-names gate (the same file in every repository): the two words are refused across a real line break, an escaped line break or tab (as `\n`, `\r`, `\t` or `\u` codes), a numbered HTML space, a JSX space, a label closed and continued, or a tag between them, the whole text read at once. One negative fixture per form, each run alone on the board; the ordinary-French fixture carries the same forms with a small b, « shopping » and « mon Shop+ ». New pinned sha256 `c9c69f7a…`.
+- Money tests: the fee rates sit in their own module (still 0); the fee-base test sets only the rates to 5 % and 20 %, so the real formulas are checked at the target rates and a wrong base cannot hide behind 0.
+- Copy-lint: format characters removed, every keyboard apostrophe read as the straight one, wide letters read as plain ones, accents removed, and only then Cyrillic, Greek and Armenian look-alikes (and the dotless ı) read as Latin. The urgency, administrative and finance lists gain their near forms and common phrases; the bare « urgence » stays out (« En cas d'urgence, appelez le livreur. » is a calm line).
+- The staging-isolation gate runs on every canon board, both ways.
+- zod ^4.6.7 in the four packages and the assembly record (integrity `sha512-g8W2D2kU6a8u…`). Every package at 3.34.0.
+- Library check (`scripts/gates/library-warnings.mjs`): reads `pnpm audit --prod --json --audit-level low` (live, or a saved report), counts every warning on a path that starts at an importer in scope and every warning that names no path, prints the out-of-scope count; exit 1 on a warning, exit 2 when it cannot run. The board pins the exact codes (its `capture` takes a number).
+
+**The one verifier pass (handled once, never re-run).** 0 blocker · 2 major · 9 minor · 6 notes, board green on its own copy. Fixed: the fee test replaced the formulas it checks (rates moved, test sets only the rates); three Shop+ plan lines; the escaped tab and six more wrapped forms (a fixture each); the library check's exit codes, audit level and path-less warnings; the fold order for accented look-alikes and the rarer look-alikes and apostrophes; the bare « urgence »; the assembly's zod. Kept as approved: the wording of item 13 (put to the founder again before this branch is pushed) and the door-photo note (word for word from the approved doc). Notes recorded: two older audit labels in a list description (not added here); the Boutik+ imaging wording beside the new open photo decision (for when it closes); one line of the master reference still giving a fee as real from launch (to batch 20, shown to the founder first).
+
+**Evidence.** Coordinator's worktree at `52b3159`: full board `ALL GATES GREEN` (80 evidence files), tests 498 (contracts 314, i18n 111, certification 25, recorded answers 19, ui-tokens 19, kernel-types 6, taxonomy 4). Mutations, each anchor matched before reading the result and the file restored: 7 retired-names separators (each fixture passes without its own form), 5 library-check rules, 6 copy-lint folds and the « urgence » removal, the fee base without the margin. The widened gate finds nothing in the canon, Séra, Shop+, Boutik+ and platform checkouts. The new lint gives the same verdict as before on all 3 316 entries of the eight shipped catalogs.
+
+**Still to do.** Push, PR and release wait for batch 18's release (the designated branch is frozen at `fc6214d` for it); then Séra moves its pin from 3.33.0 and drops its scoped zod overrides. Shop+, Boutik+ and platform take the gate file and the library check in batch 20. The build- and test-tool upgrade is its own work.
+
+---
+
 ## 2026-12-03 · recorded answers — Shop+'s record run for batch 18 (`218b72d`) · coordinator · on the branch, NOT merged
 
 **Why.** Boutik+'s console gains « Renvoyer à Séra », which calls Shop+'s new door `POST /checkout/dispatch/:orderId/resend-sera`. Its screen walk may only answer what the real door was recorded answering, so the door is recorded before that walk is added.

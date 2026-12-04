@@ -374,3 +374,93 @@ describe('copy-lint — the banned words without their accents or with invisible
     expect(report.violations.filter((v) => v.condition === 'banned_register_token'), fr).toEqual([]);
   });
 });
+
+/**
+ * GARDE-MOTS-2 — ONE WORD, EVERY WAY OF WRITING IT.
+ *
+ * The match is whole-word, so each list carries the inflections and near
+ * forms of its words, and the common administrative, pressure, ledger and
+ * greeting phrases. A Cyrillic or Greek letter drawn like a Latin one is read
+ * as the Latin one, and the typographic apostrophe as the straight one. Every
+ * addition was measured against all 3 316 strings of the eight shipped
+ * catalogs first: zero new refusals. Two candidates stay out because shipped
+ * copy uses them honestly (the last cases below).
+ */
+describe('copy-lint — look-alike letters, inflections and the common phrases', () => {
+  const entry = (key: string, fr: string, register = 'neutral') =>
+    ({ key, fr, register, screenClass: 'status' }) as never;
+
+  it.each([
+    ['bad.sosie.cyrillique', 'Votre argent est en sеquestre.'],
+    ['bad.sosie.grec', 'Argent en sequestrε'],
+    ['bad.sosie.escrow', 'Payment in еscrow.'],
+    ['bad.admin.informons', 'Nous vous informons que votre demande a été prise en compte.'],
+    ['bad.admin.requete', 'Votre requête est en attente.'],
+    ['bad.admin.prie', 'Vous êtes prié de vous munir de votre code.'],
+    ['bad.admin.delais', 'Toute réclamation doit être adressée dans les meilleurs délais.'],
+    ['bad.admin.irrecevable', 'Contestation irrecevable.'],
+    // An accented look-alike, a wide letter, and the rarer look-alikes.
+    ['bad.sosie.grec_accent', 'Votre argent est en s\u03ADquestre.'],
+    ['bad.sosie.cyrillique_accent', 'Argent en s\u0450questre.'],
+    ['bad.sosie.large', 'Argent en \uFF53\u00E9questre.'],
+    ['bad.sosie.palochka', 'Nous répondrons dans les meilleurs dé\u04CFais.'],
+    ['bad.sosie.i_sans_point', 'Contestation \u0131rrecevable.'],
+  ])('%s is refused (banned register)', async (key, fr) => {
+    const data = await loadLintData();
+    const report = lintCatalog([entry(key, fr)], data);
+    expect(report.violations.map((v) => v.condition), fr).toContain('banned_register_token');
+  });
+
+  it.each([
+    ['bad.money.promos', 'Promos : payez 5 000 FCFA.'],
+    ['bad.money.aujourdhui', 'Payez aujourd’hui seulement !'],
+    ['bad.money.aujourdhui_droit', "Payez aujourd'hui seulement !"],
+    ['bad.money.urgence', 'Urgence : il n’en reste que 2.'],
+    ['bad.money.exceptionnelle', 'Offre exceptionnelle sur votre paiement.'],
+    ['bad.money.profite', 'Profite du prix maintenant.'],
+    ['bad.money.pieces', 'Dernières pièces : payez 3 000 FCFA.'],
+    ['bad.money.sosie', 'Prоfitez, payez.'],
+    ['bad.money.sosie_accent', 'Pr\u03CCfitez, payez.'],
+    ['bad.money.sosie_armenien', 'Pr\u0585fitez, payez.'],
+    ['bad.money.apostrophe_ouvrante', 'Payez aujourd\u2018hui seulement !'],
+    ['bad.money.accent_aigu', 'Payez aujourd\u00B4hui seulement !'],
+  ])('%s is refused in a money string (urgency)', async (key, fr) => {
+    const data = await loadLintData();
+    const report = lintCatalog([entry(key, fr, 'money')], data);
+    expect(report.violations.map((v) => v.condition), fr).toContain('register_mismatch');
+  });
+
+  it.each([
+    ['bad.selling.creances', 'Vos créances sont à jour.'],
+    ['bad.selling.grand_livre', 'Votre grand-livre est prêt.'],
+    ['bad.selling.crediteur', 'Solde créditeur : 2 000 FCFA.'],
+    ['bad.selling.debit_credit', 'Débit et crédit de la semaine.'],
+  ])('%s is refused in a selling string (finance jargon)', async (key, fr) => {
+    const data = await loadLintData();
+    const report = lintCatalog([entry(key, fr, 'selling')], data);
+    expect(report.violations.map((v) => v.condition), fr).toContain('register_mismatch');
+  });
+
+  it.each([
+    ['bad.local.anitche', 'Anitché, vous avez payé 5 000 FCFA.'],
+    ['bad.local.i_ni_tche', 'I ni tché ! Votre paiement est arrivé.'],
+  ])('%s is refused in a money string (local language)', async (key, fr) => {
+    const data = await loadLintData();
+    const report = lintCatalog([entry(key, fr, 'money')], data);
+    expect(report.violations.map((v) => v.condition), fr).toContain('local_language_in_money_or_instruction');
+  });
+
+  it.each([
+    ['ok.mots2.promotion', '0 FCFA = promotion seule, sans argent engagé.', 'money'],
+    ['ok.mots2.non_abouties', 'de courses non abouties', 'neutral'],
+    ['ok.mots2.compte', 'Votre compte est prêt.', 'neutral'],
+    ['ok.mots2.profit', 'Votre bénéfice arrive sous 24 h.', 'money'],
+    ['ok.mots2.credit_seul', 'Rien n’est débité.', 'money'],
+    ['ok.mots2.prix', 'Le prix est affiché en FCFA.', 'selling'],
+    ['ok.mots2.urgence', 'En cas d’urgence, appelez le livreur.', 'money'],
+  ])('%s stays LEGAL — shipped copy, or a near word', async (key, fr, register) => {
+    const data = await loadLintData();
+    const report = lintCatalog([entry(key, fr, register)], data);
+    expect(report.violations.filter((v) => v.condition !== 'reading_level'), fr).toEqual([]);
+  });
+});

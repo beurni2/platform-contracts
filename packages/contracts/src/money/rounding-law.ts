@@ -29,10 +29,11 @@
  * remain his recorded target design; this is the operational override,
  * journalled in every repo.
  */
+import { RESELLER_PLATFORM_FEE, SELLER_PLATFORM_FEE } from './fee-rates.js';
+
 export const ROUNDING_LAW_VERSION = 'v1' as const;
 
-export const SELLER_PLATFORM_FEE = { numerator: 0, denominator: 100 } as const; // FRAIS-ZERO (was 5% of B)
-export const RESELLER_PLATFORM_FEE = { numerator: 0, denominator: 100 } as const; // FRAIS-ZERO (was 20% of (C + M))
+export { RESELLER_PLATFORM_FEE, SELLER_PLATFORM_FEE };
 
 export function assertIntegerFcfa(value: number, field: string): void {
   if (!Number.isSafeInteger(value)) {

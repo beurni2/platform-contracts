@@ -48,13 +48,37 @@ function tokenPattern(token: string): RegExp {
 }
 
 /**
+ * Cyrillic, Greek and Armenian letters drawn like Latin ones, and the dotless
+ * ı. French copy never needs them, and « sеquestre » typed with a Cyrillic е
+ * looks like the banned word on every screen, so it is read as the banned word.
+ */
+const SOSIES: Readonly<Record<string, string>> = {
+  а: 'a', е: 'e', о: 'o', р: 'p', с: 'c', у: 'y', х: 'x', і: 'i', ј: 'j', ѕ: 's', һ: 'h', ԁ: 'd', ԛ: 'q', ԝ: 'w',
+  А: 'A', В: 'B', Е: 'E', К: 'K', М: 'M', Н: 'H', О: 'O', Р: 'P', С: 'C', Т: 'T', Х: 'X', У: 'Y', І: 'I', Ј: 'J', Ѕ: 'S',
+  α: 'a', ε: 'e', ι: 'i', κ: 'k', ν: 'v', ο: 'o', ρ: 'p', τ: 't', υ: 'u', χ: 'x',
+  Α: 'A', Β: 'B', Ε: 'E', Ζ: 'Z', Η: 'H', Ι: 'I', Κ: 'K', Μ: 'M', Ν: 'N', Ο: 'O', Ρ: 'P', Τ: 'T', Υ: 'Y', Χ: 'X',
+  ӏ: 'l', Ӏ: 'I', օ: 'o', ı: 'i',
+};
+
+/**
  * Both sides are compared FOLDED: invisible format characters (soft hyphen,
- * zero-width space and joiners) removed, then accents removed. A phone
- * keyboard's « sequestre », or « séquestre » with a soft hyphen hidden inside,
- * is still the banned word, and one list entry covers every way of typing it.
+ * zero-width space and joiners) removed, every apostrophe a keyboard offers
+ * (’ ‘ ʼ ´) read as the straight one, wide letters read as the plain ones,
+ * accents removed, and only THEN look-alike letters read as the Latin ones —
+ * an accented look-alike (Greek έ for é) has lost its accent by then, so it
+ * is found. A phone keyboard's « sequestre », or « séquestre » with a soft
+ * hyphen or a look-alike letter hidden inside, is still the banned word, and
+ * one list entry covers every way of typing it.
  */
 function plier(s: string): string {
-  return s.replace(/\p{Cf}/gu, '').normalize('NFD').replace(/\p{M}/gu, '').normalize('NFC');
+  return s
+    .replace(/\p{Cf}/gu, '')
+    .replace(/[\u2018\u2019\u02BC\u00B4]/gu, "'")
+    .normalize('NFKC')
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .replace(/[\p{Script=Cyrillic}\p{Script=Greek}\p{Script=Armenian}\u0131]/gu, (c) => SOSIES[c] ?? c)
+    .normalize('NFC');
 }
 
 export function findToken(text: string, tokens: readonly string[]): string | undefined {
