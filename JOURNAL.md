@@ -3,6 +3,14 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-04 · canon 3.33.0 — MERGED
+
+**Founder.** « Go for batch 18 » (2026-12-03 23:12 UTC): push, open the pull requests and release in the report's order, the canon first.
+
+**Merge.** PR #12 merged first, as a merge commit: main `132e9e3` (the branch shas kept) at 23:17 UTC. On main: ci 193 green. Nothing here deploys; each service released in batch 18 says canon 3.33.0 in its own release check. Batch 19's branch takes main in (`Merge main into the batch 19 branch`; its files are unchanged by it).
+
+---
+
 ## 2026-12-03 · canon 3.34.0 — batch 19: the founder's rulings in the rule book, checks that see more, zod 4.6.7, a library check (`f066d89`..`52b3159`) · coordinator · on a LOCAL branch, NOT pushed, NOT merged
 
 **Founder.** Card 2026-12-03 18:39:05 UTC « Yes, all of them » on the batch 19 doc: the rule-book edits and the eight choices as recommended. Card 18:56:57 UTC « What runs on the servers »: the library check covers what runs on a server (here the root and `packages/`); an app's build tools and the test tools are out of scope and get their own upgrade later.
