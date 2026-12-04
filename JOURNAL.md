@@ -3,6 +3,14 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-04 · canon 3.34.0 — MERGED
+
+**Founder.** « go and release it » (2026-12-04 04:33 UTC), on batch 19: the rule book first, then Séra.
+
+**Merge.** PR #13 merged as a merge commit at 04:39 UTC: main `12ef54d`, with `8e5b0fe` (the commit Séra pins) kept on main. On main: ci 195 green. Nothing here deploys. Séra moves every canon package to `8e5b0fe` in batch 19; Shop+, Boutik+ and platform keep 3.33.0 until batch 20.
+
+---
+
 ## 2026-12-04 · canon 3.33.0 — MERGED
 
 **Founder.** « Go for batch 18 » (2026-12-03 23:12 UTC): push, open the pull requests and release in the report's order, the canon first.
