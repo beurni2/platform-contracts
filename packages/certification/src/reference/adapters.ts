@@ -67,7 +67,8 @@ export const referenceEligibilityMock: MockAdapter = makeReferenceAdapter({
       validation_id: `val_${seed}_${n}`,
       result: 'validated' as const,
       settlement_eligibility: true as const,
-      supplier_ref: `sup_${seed}`,
+      // The founder's supplier-number shape (2026-12-06): no underscore.
+      supplier_ref: `sup-${seed}`,
     });
     return [
       { name: 'delivery.validated.v1', payload: payload(1) },

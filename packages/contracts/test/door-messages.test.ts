@@ -327,3 +327,44 @@ describe('delivery.refused.v1 — « refused », its four forms and nothing else
     expect(publicApi.DeliveryRefusedPayloadSchema.safeParse({ ...buyer, fee_retained: 'yes' }).success).toBe(false);
   });
 });
+
+/**
+ * The supplier number's shape — the founder's ruling of 2026-12-06 (batch 20
+ * choices card, after he checked his live numbers: « numbers are all like
+ * F-0012 »): letters without accents, digits and dashes, no space, 1 to 256
+ * characters. The same rule on both messages that carry it.
+ */
+describe('the supplier number: letters without accents, digits and dashes, no space, 1 to 256', () => {
+  const FITS = ['F-0012', 'supplier-founder-001', 'sup-0001', 'A', '7', 'F'.repeat(256)];
+  const REFUSED = [
+    '', 'Awa Traoré', 'F 0012', ' F-0012', 'F-0012 ', 'F_0012', "O'Brien", 'Fournisseur-é', 'F.0012', 'F/0012', 'F\t0012', 'F'.repeat(257),
+  ];
+  const readiness = (supplierRef: string) => ({ orderId: ORDER, ready: true, asOf: AT, supplierRef });
+  const validated = (supplier_ref: string) => ({ ...VALIDATED, supplier_ref });
+
+  it('every number shaped like his parses on both messages, unchanged', () => {
+    for (const ref of FITS) {
+      const r = publicApi.ReadinessMessageV1Schema.safeParse(readiness(ref));
+      expect(r.success, `readiness ${ref}`).toBe(true);
+      expect(r.success && r.data.supplierRef, `readiness keeps ${ref} as written`).toBe(ref);
+      const v = publicApi.DeliveryValidatedPayloadSchema.safeParse(validated(ref));
+      expect(v.success, `validated ${ref}`).toBe(true);
+      expect(v.success && v.data.supplier_ref, `validated keeps ${ref} as written`).toBe(ref);
+    }
+  });
+
+  it('a name, a space, an accent, an apostrophe, any other sign, or a 257th character is refused on both', () => {
+    for (const ref of REFUSED) {
+      const r = publicApi.ReadinessMessageV1Schema.safeParse(readiness(ref));
+      expect(r.success, `readiness ${JSON.stringify(ref)}`).toBe(false);
+      expect(r.success ? [] : [...new Set(r.error.issues.map((i) => i.path.join('.')))], `readiness ${JSON.stringify(ref)} refused on its own field`).toEqual(['supplierRef']);
+      const v = publicApi.DeliveryValidatedPayloadSchema.safeParse(validated(ref));
+      expect(v.success, `validated ${JSON.stringify(ref)}`).toBe(false);
+      expect(v.success ? [] : [...new Set(v.error.issues.map((i) => i.path.join('.')))], `validated ${JSON.stringify(ref)} refused on its own field`).toEqual(['supplier_ref']);
+    }
+  });
+
+  it('readiness may still leave the number out when Boutik+ does not know the supplier', () => {
+    expect(publicApi.ReadinessMessageV1Schema.safeParse({ orderId: ORDER, ready: true, asOf: AT }).success).toBe(true);
+  });
+});
