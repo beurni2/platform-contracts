@@ -3,6 +3,20 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-06 · recorded-answers — Séra's four new desk doors, recorded by Séra (`806efdf`) · data only, no version bump · coordinator · on the designated branch, NOT merged
+
+**Why.** Batch 20 gives the founder's desks four doors on Séra's dispatch service: « Le coursier ne revient pas » (cancel a pickup check that was never sealed), assign, and giving or taking back a rider code. Boutik+'s screen walks may stand in for a Séra door only with a form Séra's real Worker gave, so each door needs its recording before Boutik+'s console can be walked.
+
+**What changed.** `packages/recorded-answers/src/enregistrements.ts` gains four Séra doors (17 → 21 doors), appended after the others: `POST /ops/course/coursier-absent` 9 forms, `POST /ops/assign` 8, `POST /ops/rider-code/mint` 6, `POST /ops/rider-code/revoke` 5. Every earlier door and form is unchanged (+590 / −0). No version bump, no shape, no schema.
+
+**How it was recorded (never by hand).** In Séra (`b0f1d67`) the watcher of the service's own workerd suites now also watches the doors the certifier names with `--portes`, so a door's first recording comes from the real Worker too. `node scripts/certifier-reponses.mjs --portes <the four doors> --enregistrer <file>` ran Séra's whole logistics e2e suite, 638/638 green, and wrote the forms; they were appended exactly as written (checked by parsing the file back: the last four doors equal the recording).
+
+**Evidence.** recorded-answers typecheck, build, 19/19 tests (the data test: no door twice, no form twice, every form stored merged). Canon board at `806efdf`: ALL GATES GREEN (contracts 317, i18n 111, certification 25, recorded-answers 19).
+
+**Still to do.** Séra, Boutik+, Shop+ and platform re-pin to `806efdf`; Boutik+'s console walks use these forms. PRs and release wait for the founder's release go.
+
+---
+
 ## 2026-12-06 · canon 3.35.0 — batch 20: the founder's rulings in the rule book, the shared delivery-fee words, the supplier number's shape, the board three times a day (`e17ac5d` onward) · coordinator · on the designated branch, NOT merged
 
 **Founder.** Card 2026-12-06 17:58:35 UTC « Yes, all of them » on the batch 20 choices doc: the rule-book edits and his six choices as recommended. Batch 19 card 2026-12-03: the board's daily run becomes three runs a day (05:00, 11:00, 17:00 UTC). His sixth choice, the supplier number's shape, came in once he had checked his live numbers (2026-12-06 18:41 UTC: « numbers are all like F-0012 »).
