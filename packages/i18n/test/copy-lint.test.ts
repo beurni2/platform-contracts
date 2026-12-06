@@ -33,7 +33,10 @@ describe('copy-lint — seed catalog (canonical Shop+ §6.1 checkout strings)', 
     expect(byKey.get('checkout.replay_line')?.fr).toBe(
       "Vous payez {X} FCFA maintenant et {Y} FCFA à la livraison — d'accord ?",
     );
-    expect(byKey.get('checkout.option_b.fee_warning')?.fr).toContain('non remboursables');
+    // The founder's 2026-12-06 words: the fee is kept on a refusal of a conforming article, not on absence.
+    expect(byKey.get('checkout.option_b.fee_warning')?.fr).toBe(
+      'Frais de livraison non remboursables si vous refusez à la porte un article conforme.',
+    );
     for (const entry of seedCatalog) {
       expect(entry.register).toBe('money');
       expect(entry.screenClass).toBe('checkout');
