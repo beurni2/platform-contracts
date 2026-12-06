@@ -3,6 +3,33 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-06 · canon 3.35.0 — batch 20: the founder's rulings in the rule book, the shared delivery-fee words, the board three times a day (`e17ac5d`..`cf1290c`) · coordinator · on the designated branch, NOT merged
+
+**Founder.** Card 2026-12-06 17:58:35 UTC « Yes, all of them » on the batch 20 choices doc: the rule-book edits and his six choices as recommended. Batch 19 card 2026-12-03: the board's daily run becomes three runs a day (05:00, 11:00, 17:00 UTC). The supplier-number shape (his sixth choice) is NOT in this version: it waits for his answer about his live supplier numbers.
+
+**What changed.**
+- `ci.yml`: the board runs at `0 5,11,17 * * *`, and on push and pull request as before.
+- Rule book:
+  - the 20 % reseller fee line keeps its words and says the rate is 0 since 2026-08-25 until the founder names a fee design (master reference, Shop+ SP8, Shop+ plan SP6.1);
+  - plain packaging is promised by the supplier when he says the parcel is ready, and the rider checks only the three things he is asked (Boutik+ B+I-20, B+3, plan B2.2);
+  - Séra §6.2: a check at the supplier may be cancelled from the founder's desk when the rider leaves before sealing; custody never began, a new pickup code is made, another rider does the pickup;
+  - Shop+ §6.1 and the shared catalog (`checkout.option_b.fee_warning`): « Frais de livraison non remboursables si vous refusez à la porte un article conforme. »; the note says the 2026-09-17 rule (an absent buyer whose course goes back gets the fee back; Séra §6.4's cannot-pay case still keeps it), and the master reference's three no-show rows say the same;
+  - Boutik+ B+I-01: the founder's publish is the approval, the variant may be a free note, and a product with no photo is not on sale until one is added;
+  - Boutik+ plan B6.1 and a note under B+I-13: no supplier answer clock; the founder cancels the order and refunds the buyer by hand, helped by the « À relancer maintenant » list;
+  - Shop+ SP-I09, SP2.1, SP5 and the master reference's arrival step: signed share links are not built yet, and the code stops calling the link signed; the Real-Money Gate's item 13 gains « the reseller's share link is signed »;
+  - Shop+ §6.5: on a purchase through her own shop only the commission is to be held (and kept on fraud), her markup going back to her; not built yet (today her whole earning on such a sale is held and nothing moves, payouts not being built); it needs the shared money shape and comes in a later batch.
+  No open decision closed, no number invented. Both docs manifests regenerated.
+- The i18n copy-lint test pins the delivery-fee words exactly.
+- Every package at 3.35.0 (lock specifiers, manifests, the API snapshot's package version only). Frozen install clean.
+
+**The one verifier pass (handled once, never re-run).** 0 blocker · 1 major · 5 minor · 6 notes; its own board green, 498 tests. Fixed: the master reference still made a no-show buyer lose the delivery fee (three rows); the « only » in the §6.1 note left out Séra §6.4's cannot-pay case; the Shop+ plan's SP6.1 line lacked the fee-rate sentence; the own-shop note read as if the markup already went back; the B+I-13 note's grammar named the supplier as the one refunded; the test checked only « non remboursables » (the old words came back green — now red); « does not call it signed » became « stops calling it signed »; SP5 and the arrival step gained « not built yet ». Kept, for the founder: B+I-01 still lists two approved images while his rule says « one photo », and a free-note variant sits beside B+I-03's inventory pool (his own words, named in the batch report); the master reference's 2 000 FCFA example stays (« Kept » per ruling); the no-show row's « who pays » column is left as written (who bears a returned fee is not ruled).
+
+**Evidence.** Coordinator's worktree: full board `ALL GATES GREEN` at `985bce0` and again, uncached, at `cf1290c`; i18n 111/111; mutation (the old fee words back in the catalog, anchor matched once) → the pinned test red, file restored with no diff. Drift check OK at 3.35.0 in Séra, Shop+, Boutik+ and platform after their pin moves (local).
+
+**Still to do.** The supplier-number shape when the founder answers (one more commit and re-pin). Push of the app pins, PRs and release wait for his release go.
+
+---
+
 ## 2026-12-04 · canon 3.34.0 — MERGED
 
 **Founder.** « go and release it » (2026-12-04 04:33 UTC), on batch 19: the rule book first, then Séra.
