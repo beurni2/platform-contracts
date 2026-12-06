@@ -3,9 +3,9 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
-## 2026-12-06 · canon 3.35.0 — batch 20: the founder's rulings in the rule book, the shared delivery-fee words, the board three times a day (`e17ac5d`..`cf1290c`) · coordinator · on the designated branch, NOT merged
+## 2026-12-06 · canon 3.35.0 — batch 20: the founder's rulings in the rule book, the shared delivery-fee words, the supplier number's shape, the board three times a day (`e17ac5d`..`57b6007`) · coordinator · on the designated branch, NOT merged
 
-**Founder.** Card 2026-12-06 17:58:35 UTC « Yes, all of them » on the batch 20 choices doc: the rule-book edits and his six choices as recommended. Batch 19 card 2026-12-03: the board's daily run becomes three runs a day (05:00, 11:00, 17:00 UTC). The supplier-number shape (his sixth choice) is NOT in this version: it waits for his answer about his live supplier numbers.
+**Founder.** Card 2026-12-06 17:58:35 UTC « Yes, all of them » on the batch 20 choices doc: the rule-book edits and his six choices as recommended. Batch 19 card 2026-12-03: the board's daily run becomes three runs a day (05:00, 11:00, 17:00 UTC). His sixth choice, the supplier number's shape, came in once he had checked his live numbers (2026-12-06 18:41 UTC: « numbers are all like F-0012 »).
 
 **What changed.**
 - `ci.yml`: the board runs at `0 5,11,17 * * *`, and on push and pull request as before.
@@ -20,13 +20,14 @@ Format per entry:
   - Shop+ §6.5: on a purchase through her own shop only the commission is to be held (and kept on fraud), her markup going back to her; not built yet (today her whole earning on such a sale is held and nothing moves, payouts not being built); it needs the shared money shape and comes in a later batch.
   No open decision closed, no number invented. Both docs manifests regenerated.
 - The i18n copy-lint test pins the delivery-fee words exactly.
+- Shared shapes (`57b6007`): one `SupplierRefSchema`, letters without accents, digits and dashes, no space, 1 to 256 characters, nothing trimmed, on the readiness message and on `delivery.validated.v1`. The certification reference mock's number loses its underscore. API snapshot: one new export and the two fields' pattern, nothing else.
 - Every package at 3.35.0 (lock specifiers, manifests, the API snapshot's package version only). Frozen install clean.
 
 **The one verifier pass (handled once, never re-run).** 0 blocker · 1 major · 5 minor · 6 notes; its own board green, 498 tests. Fixed: the master reference still made a no-show buyer lose the delivery fee (three rows); the « only » in the §6.1 note left out Séra §6.4's cannot-pay case; the Shop+ plan's SP6.1 line lacked the fee-rate sentence; the own-shop note read as if the markup already went back; the B+I-13 note's grammar named the supplier as the one refunded; the test checked only « non remboursables » (the old words came back green — now red); « does not call it signed » became « stops calling it signed »; SP5 and the arrival step gained « not built yet ». Kept, for the founder: B+I-01 still lists two approved images while his rule says « one photo », and a free-note variant sits beside B+I-03's inventory pool (his own words, named in the batch report); the master reference's 2 000 FCFA example stays (« Kept » per ruling); the no-show row's « who pays » column is left as written (who bears a returned fee is not ruled).
 
-**Evidence.** Coordinator's worktree: full board `ALL GATES GREEN` at `985bce0` and again, uncached, at `cf1290c`; i18n 111/111; mutation (the old fee words back in the catalog, anchor matched once) → the pinned test red, file restored with no diff. Drift check OK at 3.35.0 in Séra, Shop+, Boutik+ and platform after their pin moves (local).
+**Evidence.** Coordinator's worktree: full board `ALL GATES GREEN` at `985bce0` and again, uncached, at `cf1290c`; i18n 111/111; mutation (the old fee words back in the catalog, anchor matched once) → the pinned test red, file restored with no diff. Drift check OK at 3.35.0 in Séra, Shop+, Boutik+ and platform after their pin moves (local). Supplier number: red first (« Awa Traoré » parsed), then the contracts package 317/317; four mutations (a space, an underscore, a 257th character, accented letters allowed), each anchor matched once, each red, file restored with no diff; the certification gate went red on the reference mock's underscore (3/3 payload failures) until its number was fixed, 25/25 after; full board `ALL GATES GREEN` at `57b6007`.
 
-**Still to do.** The supplier-number shape when the founder answers (one more commit and re-pin). Push of the app pins, PRs and release wait for his release go.
+**Still to do.** The four apps re-pin to this commit; Séra and Boutik+ follow the supplier number's shape in their own code and tests in this batch. Push of the app pins, PRs and release wait for his release go.
 
 ---
 
