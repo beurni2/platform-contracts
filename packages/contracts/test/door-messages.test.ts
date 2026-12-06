@@ -338,6 +338,10 @@ describe('the supplier number: letters without accents, digits and dashes, no sp
   const FITS = ['F-0012', 'supplier-founder-001', 'sup-0001', 'A', '7', 'F'.repeat(256)];
   const REFUSED = [
     '', 'Awa Traoré', 'F 0012', ' F-0012', 'F-0012 ', 'F_0012', "O'Brien", 'Fournisseur-é', 'F.0012', 'F/0012', 'F\t0012', 'F'.repeat(257),
+    // A line break anywhere, so a flag added later (multiline) cannot let a
+    // second line ride behind a good first one; letters that only match
+    // A-Z under a case-insensitive Unicode flag (long s, Kelvin sign).
+    'F-0012\n', '\nF-0012', 'F-0012\r\n', 'F-0012\nAwa Traoré', '\u017F', '\u212A-0012',
   ];
   const readiness = (supplierRef: string) => ({ orderId: ORDER, ready: true, asOf: AT, supplierRef });
   const validated = (supplier_ref: string) => ({ ...VALIDATED, supplier_ref });

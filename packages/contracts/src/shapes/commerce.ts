@@ -503,8 +503,10 @@ export type Order = z.infer<typeof OrderSchema>;
  *
  * WHERE THE RULE IS ENFORCED: at the producer's out-guard, NOT here. Canon cannot
  * value-enforce this: `SupplyProjection` deliberately never carries `supplierId`,
- * and `supplierId` is an unformatted `IdSchema` (no canon supplier-id pattern to
- * match) — so a value refine here would have to INVENT a pattern. The producer
+ * and `supplierId` is an unformatted `IdSchema` (the canon's `supplierId` fields
+ * carry no pattern; only the supplier number on the wire has one since
+ * 2026-12-06, `SupplierRefSchema`) — so a value refine here would have to
+ * INVENT a pattern. The producer
  * holds `supplierId` and must reject any assetRef that contains it (the key-based
  * `sweepIdentityKeys` cannot see identity embedded in a value). This type is the
  * canonical home of the rule; the check lives where the identity is known.

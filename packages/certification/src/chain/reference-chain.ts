@@ -44,7 +44,7 @@ export function makeReferenceChainAdapters(): ChainAdapters {
   return {
     async createSupplier(ctx): Promise<ChainStepResult> {
       return {
-        ids: { supplier_id: `sup_${ctx.seed}` },
+        ids: { supplier_id: `sup-${ctx.seed}` },
         events: [localEvent(ctx, 1, 1, 'supplier.verification_approved.v1')],
       };
     },
@@ -136,7 +136,7 @@ export function makeReferenceChainAdapters(): ChainAdapters {
         id: `order_${ctx.seed}`,
         quoteId: ctx.ids['quote_id'] ?? `quote_${ctx.seed}`,
         productVersionId: ctx.ids['product_version_id'] ?? `pv_${ctx.seed}`,
-        supplierId: ctx.ids['supplier_id'] ?? `sup_${ctx.seed}`,
+        supplierId: ctx.ids['supplier_id'] ?? `sup-${ctx.seed}`,
         resellerId: `rs_${ctx.seed}`,
         buyerPhoneRef: `by_${ctx.seed}`,
         dropoff: {
