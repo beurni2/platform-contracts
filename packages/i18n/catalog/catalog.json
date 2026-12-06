@@ -39,7 +39,7 @@
   },
   {
     "key": "checkout.option_b.fee_warning",
-    "fr": "Frais de livraison non remboursables si vous annulez ou êtes absent(e).",
+    "fr": "Frais de livraison non remboursables si vous refusez à la porte un article conforme.",
     "register": "money",
     "screenClass": "checkout"
   },

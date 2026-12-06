@@ -104,7 +104,7 @@ platformRevenue = (0.05 × B) + (0.20 × (C + M))
 
 ## 2.4 What the reseller sees — **net, always** (SP-I04, SP-I12)
 
-She sees **2 000 FCFA**, never "2 500 FCFA gross (minus fees)". Gross-first display is *prohibited*. The 20% fee is real from launch and shown honestly. **Rationale:** a reseller who discovers a fee after the sale never trusts the platform again.
+She sees **2 000 FCFA**, never "2 500 FCFA gross (minus fees)". Gross-first display is *prohibited*. The 20% fee is real from launch and shown honestly. The rate has been 0 since 2026-08-25 by the founder's order, until he names a fee design; the formula stands. **Rationale:** a reseller who discovers a fee after the sale never trusts the platform again.
 
 ## 2.5 The two payment options (this is the buyer's real choice)
 

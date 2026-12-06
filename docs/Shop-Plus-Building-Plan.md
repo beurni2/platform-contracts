@@ -45,7 +45,7 @@ Every mock (Boutik+ projection, Séra delivery/handoff, provider) passes the **m
 | **SP1.3 Listing + markup (net preview) + storefront** ⚠ | L | Markup within cap (**≤~15–20% of B launch**); preview **customer price + `resellerNet`**; price change → new listing version; auto-hide on out-of-stock/blocked/expired; canonical assets enforced. |
 
 ### M2 — Marketing studio + attribution tokens
-| **SP2.1 Signed attribution tokens** ⚠ | M | Signed; tamper fails closed; rotatable keys. |
+| **SP2.1 Signed attribution tokens** ⚠ | M | Signed; tamper fails closed; rotatable keys. **Not built yet** (founder, 2026-12-06; Real-Money Gate, Execution Contract §8 item 13). |
 | **SP2.2 Deterministic studio** | M | Compose from price-free canonical assets; **customer card renders reseller price + CTA, no commission**; card **price-validity hint**; signed link/QR → one reseller. |
 | **SP2.3 Lazy slideshow + fallback** | S | Queued, cancellable, static fallback. |
 
