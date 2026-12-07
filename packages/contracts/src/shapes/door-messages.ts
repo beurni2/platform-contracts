@@ -137,7 +137,8 @@ export type DoorReferenceMessageV1 = z.infer<typeof DoorReferenceMessageV1Schema
 /**
  * 6 · Shop+ → Séra custody (`/produce-shop/door-signal`). The provider
  * confirmed the door payment: `event` is the provider's own
- * `payment.door_leg_confirmed.v1`, carried inside unchanged. Its shape stays
+ * `payment.door_leg_confirmed.v1`, carried inside unchanged; its envelope's
+ * `serverTime` is the provider's own payment instant (see EventEnvelopeSchema). Its shape stays
  * an open record HERE on purpose: Shop+ parses it as a platform event before
  * it stores it, and custody's spine judges it and answers by name. Binding it
  * here would move that judgement to the shape and change custody's answer.
