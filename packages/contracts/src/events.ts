@@ -13,6 +13,13 @@ import { OrderPackageSchema } from './shapes/package.js';
  * Versioned event envelope (Execution Contract §3): every event carries
  * `command_id`, `correlation_id`, aggregate version, actor, server time.
  * Field names follow WO-0 §B2 verbatim.
+ *
+ * `serverTime` should carry an ISO-8601 instant; the shape checks only that
+ * it is not empty. On `payment.door_leg_confirmed.v1` it is the
+ * provider's own instant of the confirmed payment, not the time Shop+ or Séra
+ * received the news: it is the time that decides whether a door payment was
+ * made inside its window (founder, 2026-12-07; Séra §6.4). The shape is
+ * unchanged.
  */
 export const EventEnvelopeSchema = z
   .object({
