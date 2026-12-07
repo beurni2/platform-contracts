@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { FcfaSchema, IdSchema, IsoTimestampSchema, TrimmedNonEmptyString } from './shapes/common.js';
+import { FcfaSchema, IdSchema, IsoTimestampSchema, SupplierRefSchema, TrimmedNonEmptyString } from './shapes/common.js';
 import {
   DeliveryFailureReasonSchema,
   DeliveryOutcomeFamilySchema,
@@ -470,7 +470,8 @@ export type PackageLostEvent = z.infer<typeof PackageLostEventSchema>;
  * `supplier_ref` — the founder's ruling of 2026-11-28 (« Yes, as a bare
  * number »): the supplier's bare reference number, so Shop+ knows whom to
  * pay. Never a name or a phone, never on a reseller or buyer screen. Shop+
- * refuses the signal without it rather than record a payee of nobody.
+ * refuses the signal without it rather than record a payee of nobody. Its
+ * shape is `SupplierRefSchema` (founder 2026-12-06).
  */
 export const DeliveryValidatedPayloadSchema = z
   .object({
@@ -479,7 +480,7 @@ export const DeliveryValidatedPayloadSchema = z
     validation_id: IdSchema,
     result: z.literal('validated'),
     settlement_eligibility: z.literal(true),
-    supplier_ref: IdSchema,
+    supplier_ref: SupplierRefSchema,
   })
   .strict();
 export type DeliveryValidatedPayload = z.infer<typeof DeliveryValidatedPayloadSchema>;

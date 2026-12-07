@@ -23,3 +23,12 @@ export { TrimmedNonEmptyString };
 
 /** Id-class: a trimmed, non-empty identifier string. */
 export const IdSchema = TrimmedNonEmptyString;
+
+/**
+ * The supplier's number as it travels between the apps (readiness to Séra,
+ * `delivery.validated.v1` to Shop+). The founder's ruling of 2026-12-06, after
+ * he checked his live numbers (« numbers are all like F-0012 »): letters without
+ * accents, digits and dashes, no space, 1 to 256 characters (the length Séra
+ * already accepts). Nothing is trimmed: a space anywhere is refused.
+ */
+export const SupplierRefSchema = z.string().regex(/^[A-Za-z0-9-]{1,256}$/);

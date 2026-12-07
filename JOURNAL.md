@@ -3,6 +3,58 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-06 · recorded-answers — Séra's four new desk doors, recorded by Séra (`806efdf`) · data only, no version bump · coordinator · on the designated branch, NOT merged
+
+**Why.** Batch 20 gives the founder's desks four doors on Séra's dispatch service: « Le coursier ne revient pas » (cancel a pickup check that was never sealed), assign, and giving or taking back a rider code. Boutik+'s screen walks may stand in for a Séra door only with a form Séra's real Worker gave, so each door needs its recording before Boutik+'s console can be walked.
+
+**What changed.** `packages/recorded-answers/src/enregistrements.ts` gains four Séra doors (17 → 21 doors), appended after the others: `POST /ops/course/coursier-absent` 9 forms, `POST /ops/assign` 8, `POST /ops/rider-code/mint` 6, `POST /ops/rider-code/revoke` 5. Every earlier door and form is unchanged (+590 / −0). No version bump, no shape, no schema.
+
+**How it was recorded (never by hand).** In Séra (`b0f1d67`) the watcher of the service's own workerd suites now also watches the doors the certifier names with `--portes`, so a door's first recording comes from the real Worker too. `node scripts/certifier-reponses.mjs --portes <the four doors> --enregistrer <file>` ran Séra's whole logistics e2e suite, 638/638 green, and wrote the forms; they were appended exactly as written (checked by parsing the file back: the last four doors equal the recording).
+
+**Evidence.** recorded-answers typecheck, build, 19/19 tests (the data test: no door twice, no form twice, every form stored merged). Canon board at `806efdf`: ALL GATES GREEN (contracts 317, i18n 111, certification 25, recorded-answers 19).
+
+**Still to do.** Séra, Boutik+, Shop+ and platform re-pin to `806efdf`; Boutik+'s console walks use these forms. PRs and release wait for the founder's release go.
+
+---
+
+## 2026-12-06 · canon 3.35.0 — batch 20: the founder's rulings in the rule book, the shared delivery-fee words, the supplier number's shape, the board three times a day (`e17ac5d` onward) · coordinator · on the designated branch, NOT merged
+
+**Founder.** Card 2026-12-06 17:58:35 UTC « Yes, all of them » on the batch 20 choices doc: the rule-book edits and his six choices as recommended. Batch 19 card 2026-12-03: the board's daily run becomes three runs a day (05:00, 11:00, 17:00 UTC). His sixth choice, the supplier number's shape, came in once he had checked his live numbers (2026-12-06 18:41 UTC: « numbers are all like F-0012 »).
+
+**What changed.**
+- `ci.yml`: the board runs at `0 5,11,17 * * *`, and on push and pull request as before.
+- Rule book:
+  - the 20 % reseller fee line keeps its words and says the rate is 0 since 2026-08-25 until the founder names a fee design (master reference, Shop+ SP8, Shop+ plan SP6.1);
+  - plain packaging is promised by the supplier when he says the parcel is ready, and the rider checks only the three things he is asked (Boutik+ B+I-20, B+3, plan B2.2);
+  - Séra §6.2: a check at the supplier may be cancelled from the founder's desk when the rider leaves before sealing; custody never began, a new pickup code is made, another rider does the pickup;
+  - Shop+ §6.1 and the shared catalog (`checkout.option_b.fee_warning`): « Frais de livraison non remboursables si vous refusez à la porte un article conforme. »; the note says the 2026-09-17 rule (an absent buyer whose course goes back gets the fee back; Séra §6.4's cannot-pay case still keeps it), and the master reference's three no-show rows say the same;
+  - Boutik+ B+I-01: the founder's publish is the approval, the variant may be a free note, and a product with no photo is not on sale until one is added;
+  - Boutik+ plan B6.1 and a note under B+I-13: no supplier answer clock; the founder cancels the order and refunds the buyer by hand, helped by the « À relancer maintenant » list;
+  - Shop+ SP-I09, SP2.1, SP5 and the master reference's arrival step: signed share links are not built yet, and the code stops calling the link signed; the Real-Money Gate's item 13 gains « the reseller's share link is signed »;
+  - Shop+ §6.5: on a purchase through her own shop only the commission is to be held (and kept on fraud), her markup going back to her; not built yet (today her whole earning on such a sale is held and nothing moves, payouts not being built); it needs the shared money shape and comes in a later batch.
+  No open decision closed, no number invented. Both docs manifests regenerated.
+- The i18n copy-lint test pins the delivery-fee words exactly.
+- Shared shapes (`57b6007`): one `SupplierRefSchema`, letters without accents, digits and dashes, no space, 1 to 256 characters, nothing trimmed, on the readiness message and on `delivery.validated.v1`. The certification reference mock's number, and the reference chain's supplier, lose their underscore. API snapshot: the new export and its schema entry, and on the two fields the new pattern in place of the old non-blank pattern and its minimum length (inside `DeliveryValidatedEventSchema` too); nothing else.
+- Every package at 3.35.0 (lock specifiers, manifests, the API snapshot's package version only). Frozen install clean.
+
+**The one verifier pass (handled once, never re-run).** 0 blocker · 1 major · 5 minor · 6 notes; its own board green, 498 tests. Fixed: the master reference still made a no-show buyer lose the delivery fee (three rows); the « only » in the §6.1 note left out Séra §6.4's cannot-pay case; the Shop+ plan's SP6.1 line lacked the fee-rate sentence; the own-shop note read as if the markup already went back; the B+I-13 note's grammar named the supplier as the one refunded; the test checked only « non remboursables » (the old words came back green — now red); « does not call it signed » became « stops calling it signed »; SP5 and the arrival step gained « not built yet ». Kept, for the founder: B+I-01 still lists two approved images while his rule says « one photo », and a free-note variant sits beside B+I-03's inventory pool (his own words, named in the batch report); the master reference's 2 000 FCFA example stays (« Kept » per ruling); the no-show row's « who pays » column is left as written (who bears a returned fee is not ruled).
+
+**The one verifier pass on the supplier number's shape (handled once, never re-run).** 0 blocker · 0 major · 3 minor · 6 notes; contracts 317/317, certification 25/25 on its copy; every edge it probed is refused or accepted as ruled. Fixed: the tests did not catch a regex flag added later (a line break anywhere, the long s and the Kelvin sign now refused, and a multiline flag or a case-insensitive Unicode flag each turns them red); a contracts comment still said the canon has no supplier pattern; the reference chain's supplier kept its underscore; this entry's snapshot wording. Handed to the apps' own work in this batch: Boutik+ must check a new supplier's number where it is set (otherwise its readiness row would wait for ever), and Séra's eligibility stand-in carries an underscore. Kept, for the report: values stored before the rule are not re-checked at Séra's custody door or in Shop+'s relay (every live number fits, the founder says); « - » alone fits the letter of the ruling.
+
+**Evidence.** Coordinator's worktree: full board `ALL GATES GREEN` at `985bce0` and again, uncached, at `cf1290c`; i18n 111/111; mutation (the old fee words back in the catalog, anchor matched once) → the pinned test red, file restored with no diff. Drift check OK at 3.35.0 in Séra, Shop+, Boutik+ and platform after their pin moves (local). Supplier number: red first (« Awa Traoré » parsed), then the contracts package 317/317; four mutations (a space, an underscore, a 257th character, accented letters allowed), each anchor matched once, each red, file restored with no diff; the certification gate went red on the reference mock's underscore (3/3 payload failures) until its number was fixed, 25/25 after; full board `ALL GATES GREEN` at `57b6007`, and again with the verifier's fixes (contracts 317/317, certification 25/25, tests run afresh).
+
+**Still to do.** The four apps re-pin to this commit; Séra and Boutik+ follow the supplier number's shape in their own code and tests in this batch. Push of the app pins, PRs and release wait for his release go.
+
+---
+
+## 2026-12-04 · canon 3.34.0 — MERGED
+
+**Founder.** « go and release it » (2026-12-04 04:33 UTC), on batch 19: the rule book first, then Séra.
+
+**Merge.** PR #13 merged as a merge commit at 04:39 UTC: main `12ef54d`, with `8e5b0fe` (the commit Séra pins) kept on main. On main: ci 195 green. Nothing here deploys. Séra moves every canon package to `8e5b0fe` in batch 19; Shop+, Boutik+ and platform keep 3.33.0 until batch 20.
+
+---
+
 ## 2026-12-04 · canon 3.33.0 — MERGED
 
 **Founder.** « Go for batch 18 » (2026-12-03 23:12 UTC): push, open the pull requests and release in the report's order, the canon first.

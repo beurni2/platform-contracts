@@ -12358,5 +12358,595 @@ export const ENREGISTREMENTS: readonly Porte[] = [
         }
       }
     ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/ops/course/coursier-absent",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderIds": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "string"
+                }
+              ]
+            },
+            "status": {
+              "t": "mot",
+              "v": "annule"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderIds": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "string"
+                }
+              ]
+            },
+            "status": {
+              "t": "mot",
+              "v": "annule"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "orderIds": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "string"
+                }
+              ]
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_begun"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "pickup_not_verified"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_non_relie"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_unreachable"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_unverifiable"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/ops/assign",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "assignment": {
+              "t": "objet",
+              "cles": {
+                "ackDeadline": {
+                  "t": "string"
+                },
+                "assignedAt": {
+                  "t": "string"
+                },
+                "assignmentId": {
+                  "t": "string"
+                },
+                "correlationId": {
+                  "t": "string"
+                },
+                "dispatcherId": {
+                  "t": "string"
+                },
+                "lease": {
+                  "t": "objet",
+                  "cles": {
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "status": {
+                  "t": "mot",
+                  "v": "active_unacknowledged"
+                },
+                "taskId": {
+                  "t": "string"
+                }
+              }
+            },
+            "duplicate": {
+              "t": "boolean"
+            },
+            "lease": {
+              "t": "objet",
+              "cles": {
+                "correlationId": {
+                  "t": "string"
+                },
+                "eligibilityCheckedAt": {
+                  "t": "string"
+                },
+                "expiresAt": {
+                  "t": "string"
+                },
+                "grantedAt": {
+                  "t": "string"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "status": {
+                  "t": "mot",
+                  "v": "active"
+                },
+                "taskId": {
+                  "t": "string"
+                },
+                "version": {
+                  "t": "number"
+                }
+              }
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "orderIds": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "string"
+                }
+              ]
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_begun"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "orderIds": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "string"
+                }
+              ]
+            },
+            "reason": {
+              "t": "mot",
+              "v": "pickup_verified_not_sealed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "eligibility_not_attested"
+            },
+            "stage": {
+              "t": "string"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_already_has_active_assignment"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_already_leased"
+            },
+            "stage": {
+              "t": "string"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/ops/rider-code/mint",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "code": {
+              "t": "string"
+            },
+            "mintedAt": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "riderId": {
+              "t": "string"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 404,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "unknown_rider"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_carrying"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_unverifiable"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/ops/rider-code/revoke",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "revoked"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_carrying"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_unverifiable"
+            }
+          }
+        }
+      }
+    ]
   }
 ];

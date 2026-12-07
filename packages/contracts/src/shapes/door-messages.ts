@@ -1,6 +1,6 @@
 import { z } from 'zod';
 import { PaymentModeSchema } from '../enums.js';
-import { IdSchema, IsoTimestampSchema } from './common.js';
+import { IdSchema, IsoTimestampSchema, SupplierRefSchema } from './common.js';
 import { PACKAGE_ORDERS_MAX } from '../money/package-fee.js';
 import { OrderPackageSchema } from './package.js';
 
@@ -73,7 +73,8 @@ export type FundingMessageV1 = z.infer<typeof FundingMessageV1Schema>;
  * a buyer screen (SP-I03). Every other door message refuses a supplier field
  * at its own level by construction (message 6's carried provider event is
  * judged by custody's spine, as before). Present when Boutik+ knows the
- * supplier.
+ * supplier. Its shape is `SupplierRefSchema` (letters without accents, digits
+ * and dashes, no space, 1 to 256; founder 2026-12-06).
  *
  * NO READINESS EVIDENCE rides it: no photo, no `sellerReadinessChallenge`,
  * and never the `buyerDropCode` (Ten Laws #3).
@@ -83,7 +84,7 @@ export const ReadinessMessageV1Schema = z
     orderId: IdSchema,
     ready: z.literal(true),
     asOf: IsoTimestampSchema,
-    supplierRef: IdSchema.optional(),
+    supplierRef: SupplierRefSchema.optional(),
   })
   .strict();
 export type ReadinessMessageV1 = z.infer<typeof ReadinessMessageV1Schema>;
