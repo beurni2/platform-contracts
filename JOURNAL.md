@@ -3,6 +3,14 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-07 · canon 3.35.0 — MERGED
+
+**Founder.** « Go » (2026-12-07 12:00 UTC), on batch 20: open the pull requests, merge and release in the report's order, the rule book first.
+
+**Merge.** PR #14 merged as a merge commit at 12:05 UTC: main `5896955`, with `806efdf` (the commit Séra, platform, Boutik+ and Shop+ pin) kept on main. On main: ci 200 green. Nothing here deploys. All four apps now speak canon 3.35.0.
+
+---
+
 ## 2026-12-06 · recorded-answers — Séra's four new desk doors, recorded by Séra (`806efdf`) · data only, no version bump · coordinator · on the designated branch, NOT merged
 
 **Why.** Batch 20 gives the founder's desks four doors on Séra's dispatch service: « Le coursier ne revient pas » (cancel a pickup check that was never sealed), assign, and giving or taking back a rider code. Boutik+'s screen walks may stand in for a Séra door only with a form Séra's real Worker gave, so each door needs its recording before Boutik+'s console can be walked.
