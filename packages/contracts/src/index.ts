@@ -23,6 +23,7 @@ export * from './shapes/package.js';
 export * from './shapes/door-messages.js';
 export * from './events.js';
 export * from './read-model.js';
+export * from './contact-number.js';
 export * from './command-id.js';
 export * from './gates/no-gated-shapes.js';
 export * from './gates/api-surface.js';
