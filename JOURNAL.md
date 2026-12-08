@@ -3,6 +3,36 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-08 · canon 3.37.0 — batch 22: a written rollback floor per service, and one shared « looks like a phone number » check (`dc12dcb`, `ef6ae72`, `4410edc`, `18a0941`) · coordinator · on the designated branch, NOT merged
+
+**Founder.** « go » to build batch 22 (2026-12-08 01:01 UTC), on his choice 11 of 2026-12-07 (a written « never roll back before this » floor per service, checked before the rollback runs; an empty version refused; stored records change in two releases, the reader first) and his cards of 02:57 UTC (the floors raised; the new words).
+
+**What changed.**
+- *Rule book (Execution Contract §7.1).* Each service has a written rollback floor: the oldest release that reads everything the service may have stored without misreading it; a record that release does not know is left untouched until the service moves forward again. The rollback checks the floor before it runs, refuses a version below it and an empty or unknown version (« unknown »: not in the list of versions the platform returns); raising a floor is the founder's decision. `4410edc` replaced `ef6ae72`'s first wording (« knows every record ») with « without misreading »; the apps pin `4410edc`. `ef6ae72` is not a release of its own.
+- *`looksLikeContactNumber` (contracts).* One check, shared by Shop+'s supply reader and Boutik+'s supplier warning, that a free-text value holds a Burkina phone number. Its pattern is byte for byte the one Shop+ already used, so what Shop+ refuses does not change.
+- Version 3.37.0 across the packages, the lock file, the public-surface snapshot (two new exports) and the docs manifest.
+- *Recorded answers (`18a0941`).* Shop+'s record run at its batch 22 head: the refusal door's four 200 answers come with one field fewer in the record; every other door of Shop+ and Séra is unchanged. Recordings only: no shape, version or document changes.
+
+**The ONE verifier pass (fresh context, given the founder's choice, the diff and this definition of done).** Verdict: no blocker, no major, one minor, six notes; every part of the definition of done met (the pattern agrees with Shop+'s on 65 chosen cases and 200 000 random strings; all 12 manifest hashes recomputed and matching; the tests fail under each pattern change tried). Handled once, nothing re-inspected (NO-LOOP), and all kept for the next canon release rather than moving three app pins now, since none changes behaviour:
+- The check's comment states its limits more narrowly than they are (some ordinary product names, such as a season « 2025-2026 » or a size run, also read as a phone number). Same behaviour as before this release; the comment, a bound test and the test title are corrected in the next release; whether to change the pattern is the founder's call.
+- A behaviour test for a number starting with 6 is added then.
+- The rule book will say, in words the founder approves, that a release which first writes a new stored form ships with the floor raised to its reader release (this batch did so for the photo service), and the credit on the floor sentence will name his choice and the coordinator's definition separately.
+- Boutik+'s photo-frame text keeps its own older phone pattern (out of this slice).
+
+**Evidence.** Coordinator, before the verifier: build and typecheck green; tests 507; `ALL GATES GREEN`; docs manifest regenerated. Verifier's own runs: the contact-number test 6/6, the shape-freeze test 3/3. Shop+ and Boutik+ on their batch 22 branches pin `18a0941` (the producer and the reader of the re-recorded door); Séra pins `4410edc`, which differs only in recordings Séra neither gives nor reads. Each copied Execution Contract hashes to the canon's. After `18a0941`: the recordings package builds, typechecks and passes 19/19; `ALL GATES GREEN`.
+
+**Merge note.** A merge commit keeps `4410edc` (the pinned commit) on main, as batch 21 did.
+
+---
+
+## 2026-12-07 · canon 3.36.0 — MERGED
+
+**Founder.** « go » (2026-12-07 23:31 UTC), on batch 21: open the pull requests, merge and release in the report's order, the rule book first.
+
+**Merge.** PR #15 merged as a merge commit at 23:34 UTC: main `23210fc`, with `bf688eb` (the commit Séra, Shop+ and Boutik+ pin) kept on main. On main: ci 202 green. Nothing here deploys. Séra, Shop+ and Boutik+ now speak canon 3.36.0; platform was not part of batch 21 and still pins 3.35.0 (`806efdf`), which is safe: 3.36.0 changes no shape.
+
+---
+
 ## 2026-12-07 · canon 3.36.0 — batch 21: the founder's rulings in the rule book (`b0c90b4`, `7650b31`, and the verifier's fixes) · coordinator · on the designated branch, NOT merged
 
 **What changed.** The rule book now states the founder's 2026-12-07 rulings for batch 21: one open order at a time for a new supplier, checked when a buyer's stock is held (each article counts as one order; the check ships switched off and is switched on only after every supplier already checked is marked verified; the value limit stays open ⏳ with no number); the supplier number Boutik+ gives itself, never given twice; « Annuler et rembourser » after « prêt » until a rider seals the parcel, and Séra refusing a pickup check once it hears of the cancel; a door payment made in time counts even when the news comes late; card B's promise on a pay-at-door order; a refusal that changes nothing is counted, not stored again; and a change to stored records ships in two releases, the reader first. On `payment.door_leg_confirmed.v1`, `envelope.serverTime` is the provider's own instant of the confirmed payment. No shape, event, schema or money change: the API snapshot moves only in its version string.

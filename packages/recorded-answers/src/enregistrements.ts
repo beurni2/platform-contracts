@@ -4648,9 +4648,6 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "record": {
               "t": "objet",
               "cles": {
-                "buyerRef": {
-                  "t": "string"
-                },
                 "buyerRefusalCount": {
                   "t": "number"
                 },
@@ -4695,9 +4692,6 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "record": {
               "t": "objet",
               "cles": {
-                "buyerRef": {
-                  "t": "string"
-                },
                 "buyerRefusalCount": {
                   "t": "number"
                 },
@@ -4742,9 +4736,6 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "record": {
               "t": "objet",
               "cles": {
-                "buyerRef": {
-                  "t": "string"
-                },
                 "buyerRefusalCount": {
                   "t": "number"
                 },
@@ -4789,9 +4780,6 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "record": {
               "t": "objet",
               "cles": {
-                "buyerRef": {
-                  "t": "string"
-                },
                 "buyerRefusalCount": {
                   "t": "number"
                 },
