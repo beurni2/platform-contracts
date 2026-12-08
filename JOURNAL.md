@@ -3,6 +3,38 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-08 · canon 3.38.0 — batch 23: the rule book's lines for the lost parcel, the never-carries list and one fault per doorstep; the phone-shape check widened (`0a0c746`…`040cd0c`, verifier fixes `f7b7bea`) · coordinator · on the designated branch, NOT merged
+
+**Founder.** « After the merge you can start the next batch, I will do the taps later » (2026-12-08 10:30 UTC) = go to build batch 23. His card « Yes, all of them » (11:13 UTC): the new words, « En attente de paiement », the Shop+ floor, and the sentence « When a release starts saving something new, its rollback floor goes up in that same release, to the first release that can read it ». His card « No, keep rollback possible » (15:18 UTC): Séra's floors stay where they are and batch 23's own new records simply wait after a rollback.
+
+**What changed.**
+- *Rule book.* Boutik+, Séra, Shop+ and the Execution Contract carry the batch's rulings: a lost parcel reaches the supplier's own list (first fact wins); the founder's « this rider never carries for this supplier » list, read from the supplier number on the order's readiness; a buyer fault only after a refusal at her door, one fault per doorstep, and the founder's take-back; the floor sentence above, with the founder's choice and the meaning of « floor » credited separately.
+- *`looksLikeContactNumber` (contracts).* Widened, never narrowed: it now also sees a number written after a bare 226 or a leading 0 (3.38.0's first commit), and after +226 / 00226 / 226 followed by a 0 (« +226 0 70 12 34 56 », the verifier fix) — the spellings Shop+ already counts as one person. Its stated bound names what else it now refuses (some dates, a reference starting 226).
+- *Recorded answers.* Séra's never-carries door and its assign refusal; Shop+'s dispatch rows always with the doorstep fields, the refusal door's answers and the take-back door. Recorded by each producer's own suites.
+- Version 3.38.0 across the packages, the lock file, the public-surface snapshot (pattern source only) and both docs manifests.
+
+**The ONE verifier pass (fresh context, given the founder's choices, the diff 91b4a5c..040cd0c and the definition of done).** Verdict: no blocker, one major, two minor, six notes; its own board green; five narrowing mutations each caught by the property test alone. Handled once, never re-inspected:
+- Major: Boutik+'s screen walks built dispatch rows without the three doorstep fields, which the recorded answers now require. Fixed in Boutik+'s tests (its own entry), never by re-recording the old forms here.
+- Minor: the check now also sees +226 / 00226 / 226 followed by a 0 (one optional 0 after the country code); tests for six spellings; the property test now also holds the 3.38.0-first pattern as a « never narrower » reference, with the prefixes 226, 0, +226 0 and 2260 generated.
+- Minor: the Shop+ ladder line now quotes « Déjà noté pour ce colis » and « Annuler ce signalement ».
+- Note: the never-carries line now says a parcel he already carries stays with him (Séra's code exempts it, keeping one custodian).
+- Note: the check's comment names its bound precisely; tests pin « Livraison le 06/07/2025 9h », « Réf 226-2024-0001 » (refused) and « Lot 012345678 » (let through).
+- Note: the floor paragraph says the founder makes the floor decision when he approves the release, and may keep the floor where it is, the new records then waiting untouched after a rollback (his 15:18 card).
+- For the founder's report: an absent buyer also gets the by-buyer refusal form, so « Signaler » shows on a no-show order (absence never escalates); and between the Boutik+ and Shop+ releases, a product newly read as a phone number is labelled hidden on the supplier's list while Shop+ still sells it (the safe side).
+- Kept as written: Shop+'s CI gate against supplier contact details is a third caller; it is CI-only and combined with a broader check, so the widening only adds hits there.
+
+**Evidence.** Red first: « +226 0 76 10 20 30 » expected true, got false; then only the pin test red until updated on purpose. After: the contact-number test 7/7 (250 000 generated strings, both earlier patterns), shape-freeze 3/3 (snapshot changed in the pattern source only), both manifests regenerated. Board (coordinator, at `f7b7bea`, CI=true, nothing cached): build 10 of 10, tests 14 of 14 tasks (508 tests: contracts 324, i18n 111, certification 25, recorded answers 19, ui tokens 19, kernel types 6, taxonomy 4), `ALL GATES GREEN`, every negative fixture failing as required.
+
+---
+
+## 2026-12-08 · canon 3.37.0 — MERGED
+
+**Founder.** His card « Yes, release batch 22 » (2026-12-08 10:16 UTC): release batch 22 with the safe money rule.
+
+**Merge.** PR #16 merged as a merge commit at 10:19 UTC: main `91b4a5c`, with `18a0941` (the commit Shop+ and Boutik+ pin) and `4410edc` (the commit Séra pins) kept on main. On main: ci 205 green. Nothing here deploys. The notes the 3.37.0 verifier left for the next canon release (the check's stated limits, a test for a number starting with 6, the floor sentence in the founder's words) are carried by 3.38.0 below; Boutik+'s photo-frame text still keeps its own older phone pattern.
+
+---
+
 ## 2026-12-08 · canon 3.37.0 — batch 22: a written rollback floor per service, and one shared « looks like a phone number » check (`dc12dcb`, `ef6ae72`, `4410edc`, `18a0941`) · coordinator · on the designated branch, NOT merged
 
 **Founder.** « go » to build batch 22 (2026-12-08 01:01 UTC), on his choice 11 of 2026-12-07 (a written « never roll back before this » floor per service, checked before the rollback runs; an empty version refused; stored records change in two releases, the reader first) and his cards of 02:57 UTC (the floors raised; the new words).
