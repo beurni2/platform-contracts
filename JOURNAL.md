@@ -3,6 +3,14 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-07 · canon 3.36.0 — MERGED
+
+**Founder.** « go » (2026-12-07 23:31 UTC), on batch 21: open the pull requests, merge and release in the report's order, the rule book first.
+
+**Merge.** PR #15 merged as a merge commit at 23:34 UTC: main `23210fc`, with `bf688eb` (the commit Séra, Shop+ and Boutik+ pin) kept on main. On main: ci 202 green. Nothing here deploys. Séra, Shop+ and Boutik+ now speak canon 3.36.0; platform was not part of batch 21 and still pins 3.35.0 (`806efdf`), which is safe: 3.36.0 changes no shape.
+
+---
+
 ## 2026-12-07 · canon 3.36.0 — batch 21: the founder's rulings in the rule book (`b0c90b4`, `7650b31`, and the verifier's fixes) · coordinator · on the designated branch, NOT merged
 
 **What changed.** The rule book now states the founder's 2026-12-07 rulings for batch 21: one open order at a time for a new supplier, checked when a buyer's stock is held (each article counts as one order; the check ships switched off and is switched on only after every supplier already checked is marked verified; the value limit stays open ⏳ with no number); the supplier number Boutik+ gives itself, never given twice; « Annuler et rembourser » after « prêt » until a rider seals the parcel, and Séra refusing a pickup check once it hears of the cancel; a door payment made in time counts even when the news comes late; card B's promise on a pay-at-door order; a refusal that changes nothing is counted, not stored again; and a change to stored records ships in two releases, the reader first. On `payment.door_leg_confirmed.v1`, `envelope.serverTime` is the provider's own instant of the confirmed payment. No shape, event, schema or money change: the API snapshot moves only in its version string.
