@@ -3,6 +3,8 @@ import { CONTACT_NUMBER_PATTERN_SOURCE, looksLikeContactNumber } from '../src/in
 
 // The literal Shop+ shipped in packages/supply-consumer/src/consumer.ts before the move (canon 3.37.0).
 const SHOP_PLUS_FIRST = /(?<!\d[\s.\-/]?)(?:(?:\+|00)\s?226[\s.\-/]?)?[2567](?:[\s.\-/]?\d){7}(?![\s.\-/]?\d)/;
+// The pattern canon 3.38.0 first shipped (bare 226 and a leading 0); a later widening must never drop what it caught.
+const CANON_3_38_FIRST = /(?<!\d[\s.\-/]?)(?:(?:(?:\+|00)\s?)?226[\s.\-/]?|0[\s.\-/]?)?[2567](?:[\s.\-/]?\d){7}(?![\s.\-/]?\d)/;
 
 /** Small deterministic generator (no Math.random), so a failure names a seed that replays. */
 function suite(seed: number): () => number {
@@ -19,14 +21,15 @@ function suite(seed: number): () => number {
 describe('« looks like a phone number » — the one shared check', () => {
   it('is pinned: a change to the pattern is a canon release, never a silent edit', () => {
     expect(CONTACT_NUMBER_PATTERN_SOURCE).toBe(
-      /(?<!\d[\s.\-/]?)(?:(?:(?:\+|00)\s?)?226[\s.\-/]?|0[\s.\-/]?)?[2567](?:[\s.\-/]?\d){7}(?![\s.\-/]?\d)/.source,
+      /(?<!\d[\s.\-/]?)(?:(?:(?:\+|00)\s?)?226[\s.\-/]?(?:0[\s.\-/]?)?|0[\s.\-/]?)?[2567](?:[\s.\-/]?\d){7}(?![\s.\-/]?\d)/.source,
     );
   });
 
-  it('is never narrower than the pattern Shop+ first shipped (250 000 generated strings)', () => {
+  it('is never narrower than the patterns shipped before it (250 000 generated strings)', () => {
     const next = suite(20261208);
     const alphabet = '0123456789000222555666777 .-/+()aR';
     let firstMatched = 0;
+    let earlierMatched = 0;
     for (let i = 0; i < 200_000; i += 1) {
       const n = 6 + Math.floor(next() * 14);
       let text = '';
@@ -35,9 +38,13 @@ describe('« looks like a phone number » — the one shared check', () => {
         firstMatched += 1;
         expect(looksLikeContactNumber(text), text).toBe(true);
       }
+      if (CANON_3_38_FIRST.test(text)) {
+        earlierMatched += 1;
+        expect(looksLikeContactNumber(text), text).toBe(true);
+      }
     }
     // Phone-shaped strings too, so every prefix and separator the first pattern knew is exercised.
-    const prefixes = ['', '+226', '+ 226', '00226', '00 226', '(+226)', 'tel ', 'Réf 1'];
+    const prefixes = ['', '+226', '+ 226', '00226', '00 226', '(+226)', 'tel ', 'Réf 1', '226', '0', '+226 0', '2260'];
     const seps = ['', ' ', '.', '-', '/', '  ', '--'];
     for (let i = 0; i < 50_000; i += 1) {
       let text = prefixes[Math.floor(next() * prefixes.length)]! + seps[Math.floor(next() * seps.length)]!;
@@ -49,9 +56,14 @@ describe('« looks like a phone number » — the one shared check', () => {
         firstMatched += 1;
         expect(looksLikeContactNumber(text), text).toBe(true);
       }
+      if (CANON_3_38_FIRST.test(text)) {
+        earlierMatched += 1;
+        expect(looksLikeContactNumber(text), text).toBe(true);
+      }
     }
     // The property must have been exercised, not passed on an empty set.
     expect(firstMatched).toBeGreaterThan(5_000);
+    expect(earlierMatched).toBeGreaterThan(firstMatched);
   });
 
   it('catches every shape a Burkina number takes', () => {
@@ -75,6 +87,13 @@ describe('« looks like a phone number » — the one shared check', () => {
       '226-76-10-20-30',
       '+ 226 70 12 34 56',
       '00 226 70123456',
+      '+226 0 76 10 20 30',
+      '+2260 76 10 20 30',
+      '00226 0 76102030',
+      '226 0 76 10 20 30',
+      '226076102030',
+      'Bazin +226 0 70 12 34 56',
+      '+226 (0) 76 10 20 30',
     ]) {
       expect(looksLikeContactNumber(leak), leak).toBe(true);
     }
@@ -88,6 +107,7 @@ describe('« looks like a phone number » — the one shared check', () => {
       'Série 2024-7012-3456',
       'Coque téléphone Samsung A12',
       'Pagne 6 yards',
+      'Lot 012345678',
       '',
     ]) {
       expect(looksLikeContactNumber(name), name).toBe(false);
@@ -95,7 +115,7 @@ describe('« looks like a phone number » — the one shared check', () => {
   });
 
   it('STATED BOUND: text in a phone’s shape is matched even when it is not one (errs on the side of refusing)', () => {
-    for (const shape of ['Lot 2026-09-12', 'Collection 2025-2026', 'Tailles 56 57 58 59', 'Lot 050123456']) {
+    for (const shape of ['Lot 2026-09-12', 'Collection 2025-2026', 'Tailles 56 57 58 59', 'Lot 050123456', 'Livraison le 06/07/2025 9h', 'Réf 226-2024-0001']) {
       expect(looksLikeContactNumber(shape), shape).toBe(true);
     }
   });
