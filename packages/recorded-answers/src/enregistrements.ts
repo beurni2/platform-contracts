@@ -34,6 +34,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -56,7 +59,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -74,6 +83,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -96,12 +108,82 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
                         "etat": {
                           "t": "mot",
                           "v": "fait"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "refunded"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "null"
+                    },
+                    "contactMasque": {
+                      "t": "boolean"
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "fait"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "objet",
+                      "cles": {
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reason": {
+                          "t": "mot",
+                          "v": "change_of_mind"
                         }
                       }
                     },
@@ -120,6 +202,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -142,6 +227,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
@@ -151,6 +239,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "confirmed"
@@ -164,6 +255,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "null"
                     },
                     "contact": {
@@ -185,7 +279,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -201,6 +301,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "null"
                     },
                     "contact": {
@@ -222,7 +325,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -238,6 +347,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "null"
                     },
                     "contact": {
@@ -273,7 +385,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -289,6 +407,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "null"
                     },
                     "contact": {
@@ -324,7 +445,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -340,6 +467,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "null"
                     },
                     "contact": {
@@ -386,7 +516,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -404,6 +540,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -448,7 +587,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -466,6 +611,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -509,6 +657,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -519,6 +670,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "confirmed"
@@ -532,6 +686,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "null"
                     },
                     "contact": {
@@ -575,7 +732,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -593,6 +756,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -623,7 +789,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -641,6 +813,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -671,7 +846,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -689,6 +870,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -719,7 +903,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -737,6 +927,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -767,12 +960,156 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
+                      "t": "objet",
+                      "cles": {
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reason": {
+                          "t": "mot",
+                          "v": "change_of_mind"
+                        }
+                      }
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "payment_pending"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
                         "etat": {
                           "t": "mot",
                           "v": "en_cours"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "en_cours"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "objet",
+                      "cles": {
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reason": {
+                          "t": "mot",
+                          "v": "change_of_mind"
                         }
                       }
                     },
@@ -791,6 +1128,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -820,6 +1160,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -830,6 +1173,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "confirmed"
@@ -843,34 +1189,40 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "objet",
                       "cles": {
-                        "coupees": {
-                          "t": "number"
-                        },
-                        "elements": {
+                        "orderIds": {
                           "t": "liste",
                           "de": [
                             {
-                              "t": "objet",
-                              "cles": {
-                                "classe": {
-                                  "t": "string"
-                                },
-                                "le": {
-                                  "t": "string"
-                                }
-                              }
+                              "t": "string"
                             }
                           ]
+                        },
+                        "packageId": {
+                          "t": "string"
                         }
                       }
                     },
                     "contact": {
-                      "t": "null"
-                    },
-                    "contactMasque": {
-                      "t": "boolean"
+                      "t": "objet",
+                      "cles": {
+                        "audioRef": {
+                          "t": "string"
+                        },
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
                     },
                     "createdAt": {
                       "t": "string"
@@ -887,13 +1239,19 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "null"
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
-                      "v": "confirmed"
+                      "v": "payment_pending"
                     },
                     "zoneTo": {
                       "t": "string"
@@ -904,34 +1262,37 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "objet",
                       "cles": {
-                        "coupees": {
-                          "t": "number"
-                        },
-                        "elements": {
+                        "orderIds": {
                           "t": "liste",
                           "de": [
                             {
-                              "t": "objet",
-                              "cles": {
-                                "classe": {
-                                  "t": "string"
-                                },
-                                "le": {
-                                  "t": "string"
-                                }
-                              }
+                              "t": "string"
                             }
                           ]
+                        },
+                        "packageId": {
+                          "t": "string"
                         }
                       }
                     },
                     "contact": {
-                      "t": "null"
-                    },
-                    "contactMasque": {
-                      "t": "boolean"
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
                     },
                     "createdAt": {
                       "t": "string"
@@ -948,6 +1309,149 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -958,6 +1462,401 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "en_cours"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "objet",
+                      "cles": {
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reason": {
+                          "t": "mot",
+                          "v": "change_of_mind"
+                        }
+                      }
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "en_cours"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "objet",
+                      "cles": {
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reason": {
+                          "t": "mot",
+                          "v": "insufficient_balance"
+                        }
+                      }
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "rien"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "objet",
+                      "cles": {
+                        "coupees": {
+                          "t": "number"
+                        },
+                        "elements": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "classe": {
+                                  "t": "string"
+                                },
+                                "le": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "null"
+                    },
+                    "contactMasque": {
+                      "t": "boolean"
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "objet",
+                      "cles": {
+                        "coupees": {
+                          "t": "number"
+                        },
+                        "elements": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "classe": {
+                                  "t": "string"
+                                },
+                                "le": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "null"
+                    },
+                    "contactMasque": {
+                      "t": "boolean"
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "en_cours"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "payment_failed"
@@ -994,6 +1893,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -1013,7 +1915,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -1052,6 +1960,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -1071,7 +1982,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -1110,6 +2027,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -1128,6 +2048,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -1142,6 +2065,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "confirmed"
@@ -1178,6 +2104,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -1196,6 +2125,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -1210,6 +2142,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "payment_failed"
@@ -1246,6 +2181,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -1264,6 +2202,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -1274,6 +2215,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "payment_failed"
@@ -1310,6 +2254,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -1329,6 +2276,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
@@ -1337,6 +2287,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                           "v": "fait"
                         }
                       }
+                    },
+                    "signalement": {
+                      "t": "null"
                     },
                     "state": {
                       "t": "mot",
@@ -1374,6 +2327,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -1418,7 +2374,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -1457,6 +2419,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -1501,6 +2466,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
@@ -1513,6 +2481,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                           "v": "sans_confirmation"
                         }
                       }
+                    },
+                    "signalement": {
+                      "t": "null"
                     },
                     "state": {
                       "t": "mot",
@@ -1550,6 +2521,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -1594,6 +2568,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
@@ -1606,6 +2583,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                           "v": "sans_confirmation"
                         }
                       }
+                    },
+                    "signalement": {
+                      "t": "null"
                     },
                     "state": {
                       "t": "mot",
@@ -1643,6 +2623,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -1686,6 +2669,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -1696,6 +2682,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "payment_failed"
@@ -1732,6 +2721,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -1762,7 +2754,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -1801,6 +2799,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -1831,7 +2832,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -1870,6 +2877,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -1900,7 +2910,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -1939,6 +2955,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -1968,6 +2987,467 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "bloque"
+                        },
+                        "raison": {
+                          "t": "mot",
+                          "v": "sans_confirmation"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "objet",
+                      "cles": {
+                        "coupees": {
+                          "t": "number"
+                        },
+                        "elements": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "classe": {
+                                  "t": "string"
+                                },
+                                "le": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "rien"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "objet",
+                      "cles": {
+                        "coupees": {
+                          "t": "number"
+                        },
+                        "elements": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "classe": {
+                                  "t": "string"
+                                },
+                                "le": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "objet",
+                      "cles": {
+                        "coupees": {
+                          "t": "number"
+                        },
+                        "elements": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "classe": {
+                                  "t": "string"
+                                },
+                                "le": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "objet",
+                      "cles": {
+                        "coupees": {
+                          "t": "number"
+                        },
+                        "elements": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "classe": {
+                                  "t": "string"
+                                },
+                                "le": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "payment_pending"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "objet",
+                      "cles": {
+                        "coupees": {
+                          "t": "number"
+                        },
+                        "elements": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "classe": {
+                                  "t": "string"
+                                },
+                                "le": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -1982,84 +3462,8 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
-                    "state": {
-                      "t": "mot",
-                      "v": "confirmed"
-                    },
-                    "zoneTo": {
-                      "t": "string"
-                    }
-                  }
-                },
-                {
-                  "t": "objet",
-                  "cles": {
-                    "aVerifier": {
-                      "t": "objet",
-                      "cles": {
-                        "coupees": {
-                          "t": "number"
-                        },
-                        "elements": {
-                          "t": "liste",
-                          "de": [
-                            {
-                              "t": "objet",
-                              "cles": {
-                                "classe": {
-                                  "t": "string"
-                                },
-                                "le": {
-                                  "t": "string"
-                                }
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    },
-                    "contact": {
-                      "t": "objet",
-                      "cles": {
-                        "phone": {
-                          "t": "string"
-                        },
-                        "quartier": {
-                          "t": "string"
-                        },
-                        "repere": {
-                          "t": "string"
-                        }
-                      }
-                    },
-                    "createdAt": {
-                      "t": "string"
-                    },
-                    "exists": {
-                      "t": "boolean"
-                    },
-                    "ok": {
-                      "t": "mot",
-                      "v": true
-                    },
-                    "orderId": {
-                      "t": "string"
-                    },
-                    "productVersionId": {
-                      "t": "string"
-                    },
-                    "remboursement": {
-                      "t": "objet",
-                      "cles": {
-                        "etat": {
-                          "t": "mot",
-                          "v": "bloque"
-                        },
-                        "raison": {
-                          "t": "mot",
-                          "v": "sans_confirmation"
-                        }
-                      }
+                    "signalement": {
+                      "t": "null"
                     },
                     "state": {
                       "t": "mot",
@@ -2097,6 +3501,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -2127,6 +3547,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
@@ -2139,6 +3562,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                           "v": "sans_confirmation"
                         }
                       }
+                    },
+                    "signalement": {
+                      "t": "null"
                     },
                     "state": {
                       "t": "mot",
@@ -2176,6 +3602,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -2205,6 +3647,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -2215,6 +3660,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "refunded"
@@ -2251,6 +3699,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -2281,6 +3745,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
@@ -2289,6 +3756,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                           "v": "rien"
                         }
                       }
+                    },
+                    "signalement": {
+                      "t": "null"
                     },
                     "state": {
                       "t": "mot",
@@ -2322,6 +3792,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -2344,7 +3817,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -2362,6 +3841,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -2384,12 +3866,82 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
                         "etat": {
                           "t": "mot",
                           "v": "fait"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "refunded"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "null"
+                    },
+                    "contactMasque": {
+                      "t": "boolean"
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "fait"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "objet",
+                      "cles": {
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reason": {
+                          "t": "mot",
+                          "v": "change_of_mind"
                         }
                       }
                     },
@@ -2408,6 +3960,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -2430,6 +3985,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
@@ -2439,6 +3997,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "confirmed"
@@ -2452,6 +4013,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "null"
                     },
                     "contact": {
@@ -2473,7 +4037,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -2489,6 +4059,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "null"
                     },
                     "contact": {
@@ -2510,7 +4083,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -2526,6 +4105,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "null"
                     },
                     "contact": {
@@ -2561,7 +4143,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -2577,6 +4165,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "null"
                     },
                     "contact": {
@@ -2612,7 +4203,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -2628,6 +4225,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "null"
                     },
                     "contact": {
@@ -2674,7 +4274,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -2692,6 +4298,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -2736,7 +4345,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -2754,6 +4369,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -2797,6 +4415,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -2807,6 +4428,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "confirmed"
@@ -2820,6 +4444,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "null"
                     },
                     "contact": {
@@ -2863,7 +4490,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -2881,6 +4514,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -2911,7 +4547,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -2929,6 +4571,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -2959,7 +4604,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -2977,6 +4628,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -3007,7 +4661,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -3025,6 +4685,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -3055,12 +4718,156 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
+                      "t": "objet",
+                      "cles": {
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reason": {
+                          "t": "mot",
+                          "v": "change_of_mind"
+                        }
+                      }
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "payment_pending"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
                         "etat": {
                           "t": "mot",
                           "v": "en_cours"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "en_cours"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "objet",
+                      "cles": {
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reason": {
+                          "t": "mot",
+                          "v": "change_of_mind"
                         }
                       }
                     },
@@ -3079,6 +4886,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "aVerifier": {
                       "t": "null"
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -3108,6 +4918,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -3118,6 +4931,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "confirmed"
@@ -3131,34 +4947,40 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "objet",
                       "cles": {
-                        "coupees": {
-                          "t": "number"
-                        },
-                        "elements": {
+                        "orderIds": {
                           "t": "liste",
                           "de": [
                             {
-                              "t": "objet",
-                              "cles": {
-                                "classe": {
-                                  "t": "string"
-                                },
-                                "le": {
-                                  "t": "string"
-                                }
-                              }
+                              "t": "string"
                             }
                           ]
+                        },
+                        "packageId": {
+                          "t": "string"
                         }
                       }
                     },
                     "contact": {
-                      "t": "null"
-                    },
-                    "contactMasque": {
-                      "t": "boolean"
+                      "t": "objet",
+                      "cles": {
+                        "audioRef": {
+                          "t": "string"
+                        },
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
                     },
                     "createdAt": {
                       "t": "string"
@@ -3175,13 +4997,19 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "null"
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
-                      "v": "confirmed"
+                      "v": "payment_pending"
                     },
                     "zoneTo": {
                       "t": "string"
@@ -3192,34 +5020,37 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                   "t": "objet",
                   "cles": {
                     "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
                       "t": "objet",
                       "cles": {
-                        "coupees": {
-                          "t": "number"
-                        },
-                        "elements": {
+                        "orderIds": {
                           "t": "liste",
                           "de": [
                             {
-                              "t": "objet",
-                              "cles": {
-                                "classe": {
-                                  "t": "string"
-                                },
-                                "le": {
-                                  "t": "string"
-                                }
-                              }
+                              "t": "string"
                             }
                           ]
+                        },
+                        "packageId": {
+                          "t": "string"
                         }
                       }
                     },
                     "contact": {
-                      "t": "null"
-                    },
-                    "contactMasque": {
-                      "t": "boolean"
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
                     },
                     "createdAt": {
                       "t": "string"
@@ -3236,6 +5067,149 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -3246,6 +5220,401 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "en_cours"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "objet",
+                      "cles": {
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reason": {
+                          "t": "mot",
+                          "v": "change_of_mind"
+                        }
+                      }
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "en_cours"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "objet",
+                      "cles": {
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reason": {
+                          "t": "mot",
+                          "v": "insufficient_balance"
+                        }
+                      }
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "rien"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "objet",
+                      "cles": {
+                        "coupees": {
+                          "t": "number"
+                        },
+                        "elements": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "classe": {
+                                  "t": "string"
+                                },
+                                "le": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "null"
+                    },
+                    "contactMasque": {
+                      "t": "boolean"
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "objet",
+                      "cles": {
+                        "coupees": {
+                          "t": "number"
+                        },
+                        "elements": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "classe": {
+                                  "t": "string"
+                                },
+                                "le": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "null"
+                    },
+                    "contactMasque": {
+                      "t": "boolean"
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "en_cours"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "payment_failed"
@@ -3282,6 +5651,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -3301,7 +5673,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -3340,6 +5718,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -3359,7 +5740,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -3398,6 +5785,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -3416,6 +5806,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -3430,6 +5823,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "confirmed"
@@ -3466,6 +5862,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -3484,6 +5883,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -3498,6 +5900,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "payment_failed"
@@ -3534,6 +5939,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -3552,6 +5960,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -3562,6 +5973,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "payment_failed"
@@ -3598,6 +6012,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "null"
                     },
@@ -3617,6 +6034,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
@@ -3625,6 +6045,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                           "v": "fait"
                         }
                       }
+                    },
+                    "signalement": {
+                      "t": "null"
                     },
                     "state": {
                       "t": "mot",
@@ -3662,6 +6085,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -3706,7 +6132,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -3745,6 +6177,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -3789,6 +6224,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
@@ -3801,6 +6239,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                           "v": "sans_confirmation"
                         }
                       }
+                    },
+                    "signalement": {
+                      "t": "null"
                     },
                     "state": {
                       "t": "mot",
@@ -3838,6 +6279,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -3882,6 +6326,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
@@ -3894,6 +6341,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                           "v": "sans_confirmation"
                         }
                       }
+                    },
+                    "signalement": {
+                      "t": "null"
                     },
                     "state": {
                       "t": "mot",
@@ -3931,6 +6381,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -3974,6 +6427,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -3984,6 +6440,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "payment_failed"
@@ -4020,6 +6479,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -4050,7 +6512,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -4089,6 +6557,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -4119,7 +6590,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -4158,6 +6635,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -4188,7 +6668,13 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
                       "t": "null"
                     },
                     "state": {
@@ -4227,6 +6713,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "null"
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -4256,6 +6745,467 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "bloque"
+                        },
+                        "raison": {
+                          "t": "mot",
+                          "v": "sans_confirmation"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "objet",
+                      "cles": {
+                        "coupees": {
+                          "t": "number"
+                        },
+                        "elements": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "classe": {
+                                  "t": "string"
+                                },
+                                "le": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "rien"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "objet",
+                      "cles": {
+                        "coupees": {
+                          "t": "number"
+                        },
+                        "elements": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "classe": {
+                                  "t": "string"
+                                },
+                                "le": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "objet",
+                      "cles": {
+                        "coupees": {
+                          "t": "number"
+                        },
+                        "elements": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "classe": {
+                                  "t": "string"
+                                },
+                                "le": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "objet",
+                      "cles": {
+                        "coupees": {
+                          "t": "number"
+                        },
+                        "elements": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "classe": {
+                                  "t": "string"
+                                },
+                                "le": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "null"
+                    },
+                    "signalement": {
+                      "t": "null"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "payment_pending"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "objet",
+                      "cles": {
+                        "coupees": {
+                          "t": "number"
+                        },
+                        "elements": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "classe": {
+                                  "t": "string"
+                                },
+                                "le": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -4270,84 +7220,8 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
-                    "state": {
-                      "t": "mot",
-                      "v": "confirmed"
-                    },
-                    "zoneTo": {
-                      "t": "string"
-                    }
-                  }
-                },
-                {
-                  "t": "objet",
-                  "cles": {
-                    "aVerifier": {
-                      "t": "objet",
-                      "cles": {
-                        "coupees": {
-                          "t": "number"
-                        },
-                        "elements": {
-                          "t": "liste",
-                          "de": [
-                            {
-                              "t": "objet",
-                              "cles": {
-                                "classe": {
-                                  "t": "string"
-                                },
-                                "le": {
-                                  "t": "string"
-                                }
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    },
-                    "contact": {
-                      "t": "objet",
-                      "cles": {
-                        "phone": {
-                          "t": "string"
-                        },
-                        "quartier": {
-                          "t": "string"
-                        },
-                        "repere": {
-                          "t": "string"
-                        }
-                      }
-                    },
-                    "createdAt": {
-                      "t": "string"
-                    },
-                    "exists": {
-                      "t": "boolean"
-                    },
-                    "ok": {
-                      "t": "mot",
-                      "v": true
-                    },
-                    "orderId": {
-                      "t": "string"
-                    },
-                    "productVersionId": {
-                      "t": "string"
-                    },
-                    "remboursement": {
-                      "t": "objet",
-                      "cles": {
-                        "etat": {
-                          "t": "mot",
-                          "v": "bloque"
-                        },
-                        "raison": {
-                          "t": "mot",
-                          "v": "sans_confirmation"
-                        }
-                      }
+                    "signalement": {
+                      "t": "null"
                     },
                     "state": {
                       "t": "mot",
@@ -4385,6 +7259,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -4415,6 +7305,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
@@ -4427,6 +7320,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                           "v": "sans_confirmation"
                         }
                       }
+                    },
+                    "signalement": {
+                      "t": "null"
                     },
                     "state": {
                       "t": "mot",
@@ -4464,6 +7360,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -4493,6 +7405,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     },
                     "productVersionId": {
                       "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
                     },
                     "remboursement": {
                       "t": "objet",
@@ -4503,6 +7418,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "signalement": {
+                      "t": "null"
+                    },
                     "state": {
                       "t": "mot",
                       "v": "refunded"
@@ -4539,6 +7457,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                         }
                       }
                     },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "orderIds": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "string"
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
                     "contact": {
                       "t": "objet",
                       "cles": {
@@ -4569,6 +7503,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                     "productVersionId": {
                       "t": "string"
                     },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
                     "remboursement": {
                       "t": "objet",
                       "cles": {
@@ -4577,6 +7514,9 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                           "v": "rien"
                         }
                       }
+                    },
+                    "signalement": {
+                      "t": "null"
                     },
                     "state": {
                       "t": "mot",
@@ -4807,6 +7747,47 @@ export const ENREGISTREMENTS: readonly Porte[] = [
         }
       },
       {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "escalated": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "record": {
+              "t": "objet",
+              "cles": {
+                "buyerRefusalCount": {
+                  "t": "number"
+                },
+                "buyerRiskState": {
+                  "t": "string"
+                },
+                "reason": {
+                  "t": "mot",
+                  "v": "insufficient_balance"
+                },
+                "requiredDeposit": {
+                  "t": "number"
+                },
+                "state": {
+                  "t": "mot",
+                  "v": "allowed"
+                }
+              }
+            },
+            "rung": {
+              "t": "mot",
+              "v": "first_fault_recorded"
+            }
+          }
+        }
+      },
+      {
         "statut": 400,
         "corps": {
           "t": "objet",
@@ -4899,6 +7880,29 @@ export const ENREGISTREMENTS: readonly Porte[] = [
               "t": "mot",
               "v": false
             },
+            "orderId": {
+              "t": "string"
+            },
+            "reason": {
+              "t": "mot",
+              "v": "already_recorded_for_package"
+            },
+            "recorded": {
+              "t": "mot",
+              "v": "change_of_mind"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
             "reason": {
               "t": "mot",
               "v": "already_recorded"
@@ -4922,6 +7926,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "reason": {
               "t": "mot",
               "v": "no_contact_on_order"
+            }
+          }
+        }
+      },
+      {
+        "statut": 422,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_refused_by_buyer"
             }
           }
         }
@@ -12703,6 +15723,30 @@ export const ENREGISTREMENTS: readonly Porte[] = [
               "t": "mot",
               "v": false
             },
+            "orderIds": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "string"
+                }
+              ]
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_excluded_for_supplier"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
             "reason": {
               "t": "mot",
               "v": "eligibility_not_attested"
@@ -12931,6 +15975,458 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "reason": {
               "t": "mot",
               "v": "custody_unverifiable"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/ops/riders",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "phoneAlias": {
+                  "t": "string"
+                },
+                "riderId": {
+                  "t": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "already_registered"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_id_retired"
+            }
+          }
+        }
+      },
+      {
+        "statut": 500,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "persist_failed"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "GET",
+    "chemin": "/ops/riders/exclusions",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "exclusions": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "at": {
+                      "t": "string"
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "supplierId": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/ops/riders/exclusions",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "at": {
+              "t": "string"
+            },
+            "duplicate": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "riderId": {
+              "t": "string"
+            },
+            "status": {
+              "t": "mot",
+              "v": "exclu"
+            },
+            "supplierId": {
+              "t": "string"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "riderId": {
+              "t": "string"
+            },
+            "status": {
+              "t": "mot",
+              "v": "retire"
+            },
+            "supplierId": {
+              "t": "string"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 404,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "unknown_rider"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "shop-plus",
+    "methode": "POST",
+    "chemin": "/checkout/dispatch/:orderId/refusal/cancel",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "cancelled": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "record": {
+              "t": "objet",
+              "cles": {
+                "buyerRefusalCount": {
+                  "t": "number"
+                },
+                "buyerRiskState": {
+                  "t": "string"
+                },
+                "reason": {
+                  "t": "mot",
+                  "v": "change_of_mind"
+                },
+                "requiredDeposit": {
+                  "t": "number"
+                },
+                "state": {
+                  "t": "mot",
+                  "v": "allowed"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "cancelled": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "record": {
+              "t": "objet",
+              "cles": {
+                "buyerRefusalCount": {
+                  "t": "number"
+                },
+                "buyerRiskState": {
+                  "t": "string"
+                },
+                "requiredDeposit": {
+                  "t": "number"
+                },
+                "state": {
+                  "t": "mot",
+                  "v": "allowed"
+                }
+              }
+            },
+            "replay": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "cancelled": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "record": {
+              "t": "objet",
+              "cles": {
+                "buyerRefusalCount": {
+                  "t": "number"
+                },
+                "buyerRiskState": {
+                  "t": "string"
+                },
+                "requiredDeposit": {
+                  "t": "number"
+                },
+                "state": {
+                  "t": "mot",
+                  "v": "allowed"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "field": {
+              "t": "mot",
+              "v": "reason"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "unknown_field"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 404,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_found"
+            }
+          }
+        }
+      },
+      {
+        "statut": 404,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "nothing_recorded"
             }
           }
         }
