@@ -26025,6 +26025,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             },
             "reason": {
               "t": "mot",
+              "v": "course_non_acceptee"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
               "v": "no_active_course"
             }
           }
@@ -26226,6 +26242,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "error": {
               "t": "mot",
               "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "course_non_acceptee"
             }
           }
         }
