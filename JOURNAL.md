@@ -3,6 +3,27 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-08 · canon 3.37.0 — batch 22: a written rollback floor per service, and one shared « looks like a phone number » check (`dc12dcb`, `ef6ae72`, `4410edc`) · coordinator · on the designated branch, NOT merged
+
+**Founder.** « go » to build batch 22 (2026-12-08 01:01 UTC), on his choice 11 of 2026-12-07 (a written « never roll back before this » floor per service, checked before the rollback runs; an empty version refused; stored records change in two releases, the reader first) and his cards of 02:57 UTC (the floors raised; the new words).
+
+**What changed.**
+- *Rule book (Execution Contract §7.1).* Each service has a written rollback floor: the oldest release that reads everything the service may have stored without misreading it; a record that release does not know is left untouched until the service moves forward again. The rollback checks the floor before it runs, refuses a version below it and an empty or unknown version (« unknown »: not in the list of versions the platform returns); raising a floor is the founder's decision. `4410edc` replaced `ef6ae72`'s first wording (« knows every record ») with « without misreading »; the apps pin `4410edc`. `ef6ae72` is not a release of its own.
+- *`looksLikeContactNumber` (contracts).* One check, shared by Shop+'s supply reader and Boutik+'s supplier warning, that a free-text value holds a Burkina phone number. Its pattern is byte for byte the one Shop+ already used, so what Shop+ refuses does not change.
+- Version 3.37.0 across the packages, the lock file, the public-surface snapshot (two new exports) and the docs manifest.
+
+**The ONE verifier pass (fresh context, given the founder's choice, the diff and this definition of done).** Verdict: no blocker, no major, one minor, six notes; every part of the definition of done met (the pattern agrees with Shop+'s on 65 chosen cases and 200 000 random strings; all 12 manifest hashes recomputed and matching; the tests fail under each pattern change tried). Handled once, nothing re-inspected (NO-LOOP), and all kept for the next canon release rather than moving three app pins now, since none changes behaviour:
+- The check's comment states its limits more narrowly than they are (some ordinary product names, such as a season « 2025-2026 » or a size run, also read as a phone number). Same behaviour as before this release; the comment, a bound test and the test title are corrected in the next release; whether to change the pattern is the founder's call.
+- A behaviour test for a number starting with 6 is added then.
+- The rule book will say, in words the founder approves, that a release which first writes a new stored form ships with the floor raised to its reader release (this batch did so for the photo service), and the credit on the floor sentence will name his choice and the coordinator's definition separately.
+- Boutik+'s photo-frame text keeps its own older phone pattern (out of this slice).
+
+**Evidence.** Coordinator, before the verifier: build and typecheck green; tests 507; `ALL GATES GREEN`; docs manifest regenerated. Verifier's own runs: the contact-number test 6/6, the shape-freeze test 3/3. Séra, Shop+ and Boutik+ on their batch 22 branches pin `4410edc`, and their copied Execution Contract hashes to the canon's.
+
+**Merge note.** A merge commit keeps `4410edc` (the pinned commit) on main, as batch 21 did.
+
+---
+
 ## 2026-12-07 · canon 3.36.0 — MERGED
 
 **Founder.** « go » (2026-12-07 23:31 UTC), on batch 21: open the pull requests, merge and release in the report's order, the rule book first.
