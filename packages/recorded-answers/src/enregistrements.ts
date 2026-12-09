@@ -45019,6 +45019,31 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "chainValid": {
               "t": "boolean"
             },
+            "duplicate": {
+              "t": "boolean"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "refused"
+            },
+            "ledgerSeq": {
+              "t": "number"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "chainValid": {
+              "t": "boolean"
+            },
             "kind": {
               "t": "mot",
               "v": "accepted"
@@ -46007,6 +46032,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             }
           }
         }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_directory_unavailable"
+            }
+          }
+        }
       }
     ]
   },
@@ -46352,6 +46393,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "reason": {
               "t": "mot",
               "v": "return_in_progress"
+            }
+          }
+        }
+      },
+      {
+        "statut": 429,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "too_many_requests"
             }
           }
         }
@@ -46943,6 +47000,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             }
           }
         }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_directory_unavailable"
+            }
+          }
+        }
       }
     ]
   },
@@ -47026,6 +47099,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "reason": {
               "t": "mot",
               "v": "rider_not_assigned"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "door_already_paid"
             }
           }
         }
@@ -47645,6 +47734,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "reason": {
               "t": "mot",
               "v": "colis_declare_perdu"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "door_already_paid"
             }
           }
         }
