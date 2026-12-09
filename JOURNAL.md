@@ -3,6 +3,36 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-09 · canon 3.39.0 — batch 24: the rule book's lines for SOS places, the founder's rescue buttons on his Boutik+ desk and a parcel cancelled after the seal; the buyer site's first-visit count; Séra's and Shop+'s founder doors recorded (`dc756f4`…`c8266b8`, verifier fixes `6088103`) · coordinator · on the designated branch, NOT merged
+
+**Founder.** « in the meantime you can start the next batch » (2026-12-08 18:11 UTC) = build batch 24. His choices of 2026-12-07 on SOS places (9) and the rescue buttons (12). His card « Yes, refuse the hand-over » (18:31 UTC) and his card « Yes, all of them » (19:12 UTC): the batch 24 words and choices 1 to 4 (among them: the buyer site's icons are saved the first time a phone asks for them, not at install; a parcel whose order is cancelled after the seal is not handed over, no door payment is asked, and it goes back to the seller). Floors kept: new records wait after a rollback.
+
+**What changed.**
+- *Rule book (Séra).* SOS places: an SOS without a rider's name takes one of 20 places, at most 3 open at once from one internet address (an IPv6 address counts by its first 48 bits); the founder's « Fausse alerte » closes one and frees its place. The four rescue buttons and Séra's three « locked » alarms are on the founder's Boutik+ riders desk and alerts card, calling Séra's own doors with his key; nothing is removed from Séra's console. An order cancelled after the seal: no hand-over, no door payment asked, the parcel goes back to the seller; in this release the usual way (the rider records the buyer absent, then « Renvoyer au vendeur »), directly from the next.
+- *Performance budgets.* The buyer site's first-visit count covers the site's own files, the offline helper and what it saves at install included; the app icons are saved the first time a phone asks for them.
+- *Recorded answers.* Séra's doors behind the founder's desks (24 doors, then two more answers for a course not yet accepted), recorded by Séra's own workerd suite; Shop+'s founder doors (« Signaler » when the refusal ladder cannot be read, the take-back's reason, the dispatch rows with a refund beside a standing fault), recorded by Shop+'s own suites. Every change is an addition: no recorded form was lost or altered.
+- Version 3.39.0 across the packages, the lock file, the public-surface snapshot (version only) and both docs manifests.
+
+**The ONE verifier pass (fresh context, given the founder's rulings, the diff 5921c6f..c8266b8, the definition of done and the Séra and Shop+ code to check against).** Verdict: no blocker, one major, one minor, four notes; every recorded change additive by the package's own comparer, each recording commit additive by itself; version consistent everywhere; the package's own test 19/19. Handled once, never re-inspected:
+- Major: the cancelled-after-seal line said the founder's « Renvoyer au vendeur » already takes such a parcel; in this release Séra only reads the new send-home entry (the writer comes next release), and the button refuses a first passage with no reschedule. Fixed in `6088103`: the line says how the parcel goes home in this release and that the button takes it directly from the next. The commit `1ed7ce6`'s own message says the earlier wording; this entry and `6088103` correct the record.
+- Minor: « everything a first visit downloads » read wider than the gate Shop+ runs (the site's own files, not product photos or server answers). Fixed in `6088103`.
+- Note: 3.39.0 names several commits (as 3.38.0 did); every app pins the final commit `6088103`.
+- Note: Séra's code comments date choice 9 one day later than this line; kept for Séra's next entry.
+- Note: two real answers of the rescue doors are not recorded yet, so Boutik+'s walks cannot serve them (stricter, never kinder); kept in the private batch record.
+- Note: the Boutik+ half of the rescue-buttons line was checked by Boutik+'s own verifier, not this one.
+
+**Evidence.** Each recording came from a green run of the producer's own suite: Séra logistics 92 files / 714 tests, then 93 / 717 at its final code; Shop+ 109 files / 1 182 tests. Each fusion was checked by the round-trip and by a door-by-door comparison: only additions. Board (coordinator, CI=true, nothing cached) at `c8266b8` and again at `6088103`: build 10 of 10, tests 14 of 14 tasks (508 tests: contracts 324, i18n 111, certification 25, recorded answers 19, ui tokens 19, kernel types 6, taxonomy 4), `ALL GATES GREEN`, every negative fixture failing as required.
+
+---
+
+## 2026-12-08 · canon 3.38.0 — MERGED
+
+**Founder.** His card « Yes, release batch 23 » (2026-12-08 16:53 UTC).
+
+**Merge.** PR #17 merged as a merge commit at 16:57 UTC: main `5921c6f`, with `f7b7bea` (the commit the apps pin) kept on main. On main: ci 207 and 208 green. Nothing here deploys.
+
+---
+
 ## 2026-12-08 · canon 3.38.0 — batch 23: the rule book's lines for the lost parcel, the never-carries list and one fault per doorstep; the phone-shape check widened (`0a0c746`…`040cd0c`, verifier fixes `f7b7bea`) · coordinator · on the designated branch, NOT merged
 
 **Founder.** « After the merge you can start the next batch, I will do the taps later » (2026-12-08 10:30 UTC) = go to build batch 23. His card « Yes, all of them » (11:13 UTC): the new words, « En attente de paiement », the Shop+ floor, and the sentence « When a release starts saving something new, its rollback floor goes up in that same release, to the first release that can read it ». His card « No, keep rollback possible » (15:18 UTC): Séra's floors stay where they are and batch 23's own new records simply wait after a rollback.
