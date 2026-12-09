@@ -3,6 +3,14 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-09 · canon 3.39.0 — MERGED
+
+**Founder.** His card « Yes, release batch 24 » (2026-12-09 13:49 UTC).
+
+**Merge.** PR #18 merged as a merge commit at 13:54 UTC: main `7f344a7`, with `6088103` (the commit the apps pin) kept on main. On main: ci 210 green. Nothing here deploys. Séra, Boutik+ and Shop+ went live on 3.39.0 the same day (each service's provenance check names canon 3.39.0).
+
+---
+
 ## 2026-12-09 · canon 3.39.0 — batch 24: the rule book's lines for SOS places, the founder's rescue buttons on his Boutik+ desk and a parcel cancelled after the seal; the buyer site's first-visit count; Séra's and Shop+'s founder doors recorded (`dc756f4`…`c8266b8`, verifier fixes `6088103`) · coordinator · on the designated branch, NOT merged
 
 **Founder.** « in the meantime you can start the next batch » (2026-12-08 18:11 UTC) = build batch 24. His choices of 2026-12-07 on SOS places (9) and the rescue buttons (12). His card « Yes, refuse the hand-over » (18:31 UTC) and his card « Yes, all of them » (19:12 UTC): the batch 24 words and choices 1 to 4 (among them: the buyer site's icons are saved the first time a phone asks for them, not at install; a parcel whose order is cancelled after the seal is not handed over, no door payment is asked, and it goes back to the seller). Floors kept: new records wait after a rollback.
