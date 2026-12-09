@@ -1169,6 +1169,150 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                       "cles": {
                         "etat": {
                           "t": "mot",
+                          "v": "en_cours"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "objet",
+                      "cles": {
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reason": {
+                          "t": "mot",
+                          "v": "honest_absence"
+                        }
+                      }
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "en_cours"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "objet",
+                      "cles": {
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reason": {
+                          "t": "mot",
+                          "v": "insufficient_balance"
+                        }
+                      }
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
                           "v": "rien"
                         }
                       }
@@ -4927,6 +5071,150 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                       "cles": {
                         "etat": {
                           "t": "mot",
+                          "v": "en_cours"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "objet",
+                      "cles": {
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reason": {
+                          "t": "mot",
+                          "v": "honest_absence"
+                        }
+                      }
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
+                          "v": "en_cours"
+                        }
+                      }
+                    },
+                    "signalement": {
+                      "t": "objet",
+                      "cles": {
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "reason": {
+                          "t": "mot",
+                          "v": "insufficient_balance"
+                        }
+                      }
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "confirmed"
+                    },
+                    "zoneTo": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "aVerifier": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "contact": {
+                      "t": "objet",
+                      "cles": {
+                        "phone": {
+                          "t": "string"
+                        },
+                        "quartier": {
+                          "t": "string"
+                        },
+                        "repere": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "createdAt": {
+                      "t": "string"
+                    },
+                    "exists": {
+                      "t": "boolean"
+                    },
+                    "ok": {
+                      "t": "mot",
+                      "v": true
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "productVersionId": {
+                      "t": "string"
+                    },
+                    "refusParAcheteuse": {
+                      "t": "boolean"
+                    },
+                    "remboursement": {
+                      "t": "objet",
+                      "cles": {
+                        "etat": {
+                          "t": "mot",
                           "v": "rien"
                         }
                       }
@@ -7942,6 +8230,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "reason": {
               "t": "mot",
               "v": "not_refused_by_buyer"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "ladder_unavailable"
             }
           }
         }
@@ -26557,9 +26861,92 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                 "buyerRiskState": {
                   "t": "string"
                 },
+                "prepayOnlyUntil": {
+                  "t": "string"
+                },
+                "reason": {
+                  "t": "mot",
+                  "v": "insufficient_balance"
+                },
+                "requiredDeposit": {
+                  "t": "number"
+                },
+                "state": {
+                  "t": "mot",
+                  "v": "allowed"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "cancelled": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "record": {
+              "t": "objet",
+              "cles": {
+                "buyerRefusalCount": {
+                  "t": "number"
+                },
+                "buyerRiskState": {
+                  "t": "string"
+                },
                 "reason": {
                   "t": "mot",
                   "v": "change_of_mind"
+                },
+                "requiredDeposit": {
+                  "t": "number"
+                },
+                "state": {
+                  "t": "mot",
+                  "v": "allowed"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "cancelled": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "record": {
+              "t": "objet",
+              "cles": {
+                "buyerRefusalCount": {
+                  "t": "number"
+                },
+                "buyerRiskState": {
+                  "t": "string"
+                },
+                "reason": {
+                  "t": "mot",
+                  "v": "honest_absence"
                 },
                 "requiredDeposit": {
                   "t": "number"
@@ -26708,6 +27095,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "reason": {
               "t": "mot",
               "v": "nothing_recorded"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "ladder_unavailable"
             }
           }
         }
