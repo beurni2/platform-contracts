@@ -3,6 +3,29 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-09 · canon 3.40.0 — batch 25: the rule book's lines for the founder's send-home of a cancelled order, a parcel held with no course and the daily ceiling on new reseller accounts; Séra's rider doors, readiness door and send-home recorded; Shop+'s fulfilment progress door recorded (`4414e59`…`cfcad9b`, verifier fix `e40f3a9`, last recordings `49b4d4b`) · coordinator · on the designated branch, NOT merged
+
+**Founder.** His card « Yes, start batch 25 » (2026-12-09 16:21 UTC) = build batch 25. His card « Yes, all of them » (18:02 UTC): the six batch 25 choices and the nine lines of words, among them: « Renvoyer au vendeur » takes a cancelled order's sealed parcel home directly; a parcel a rider holds with no course goes to the Séra base or to another rider; at most 100 new reseller accounts a day, and one never admitted is erased 30 days after its sign-up or its last code. Build only: nothing merges before his word on the batch report.
+
+**What changed.**
+- *Rule book (Séra).* The founder's « Renvoyer au vendeur » takes a parcel home directly, with no door payment and no fee, when every parcel of that course still undecided (not delivered, not lost, not already on its way home) is cancelled; a parcel held with no course is handed to the Séra base or to another rider, and is not sent home from there.
+- *Rule book (Shop+).* SP1 « New accounts »: the daily ceiling and the 30-day erase of a never-admitted sign-up; history kept.
+- *Recorded answers.* Séra: the eighteen doors the rider app calls, the readiness door Boutik+ calls and the door logistics uses to open a cancelled order's return are recorded for the first time; four doors already recorded gain the forms the new run gave (« Renvoyer au vendeur » with no outcome, alone and for a bag; the alert history in pages; the custody refusal and unlinked-custody answers on the rescue buttons; three more forms on the lost-parcel door, which `e3ad641`'s own message does not name). `49b4d4b` adds six forms to the rider doors (a refused pickup check sent again, the drop past the door's ceiling, the door's inspection and the delivery evidence while logistics cannot say who holds the course, both door acts after the buyer paid inside the window). Shop+: the fulfilment progress door. Every change is an addition: no recorded form was lost or altered (checked door by door).
+- Version 3.40.0 across the packages, the lock file, the public-surface snapshot (version only) and both docs manifests.
+
+**The ONE verifier pass (fresh context, at `cfcad9b`: the founder's choices, the diff from main, the definition of done, the Séra and Shop+ code to check against).** Verdict: no blocker, no major, three minor, three notes; the data, version and messages clean (old doors kept, merged doors equal the old forms joined with the run's, the new doors from the two runs only; the package's own test 19/19; the snapshot differs only in its version). Handled once, never re-inspected:
+- Minor: Séra's console line for a parcel with no course still offered « un retour au vendeur »; changed in Séra to the approved line (the Séra base or another rider).
+- Minor: the rider who holds a parcel with no course can be given a new course on it; the rule line follows the founder's choice; said in the batch report.
+- Minor: Shop+'s 30-day erase ran only when the next sign-up came; Shop+ now erases on a timer.
+- Note: a bag with one article on its way home and one cancelled takes the direct road; the line now counts only the parcels of the course still undecided (`e40f3a9`, docs and both manifests regenerated).
+- Note: `e3ad641`'s message leaves out three lost-parcel forms (named above).
+- Note: a commit trailer only.
+`49b4d4b` came after the pass (six more recorded forms, additions only): not re-inspected, by the 2026-08-08 law.
+
+**Evidence.** Each recording came from a green run of the producer's own suites: Séra logistics 99 files / 730 tests and custody 53 / 510, then 53 / 514 for `49b4d4b`; Shop+ storefront. Each fusion checked door by door (old 56, new 56, problems 0 for `49b4d4b`). Board (coordinator, CI=true, nothing cached) at `49b4d4b`: build 10 of 10, tests 14 of 14 tasks (contracts 324, i18n 111, certification 25, recorded answers 19, ui tokens 19, kernel types 6, taxonomy 4), `ALL GATES GREEN`, every negative fixture failing as required. Séra, Boutik+ and Shop+ pin `49b4d4b`.
+
+---
+
 ## 2026-12-09 · canon 3.39.0 — MERGED
 
 **Founder.** His card « Yes, release batch 24 » (2026-12-09 13:49 UTC).
