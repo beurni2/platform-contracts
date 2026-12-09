@@ -1,9 +1,10 @@
 import type { Porte } from './portes.js';
 
 /**
- * THE RECORDINGS — the doors of Shop+ and Séra that Boutik+'s screen walks
- * stand in for, each with the forms its real door gave in its producer's own
- * workerd suites. The forms are written by the producer's record run
+ * THE RECORDINGS — the doors of Shop+ and Séra that a screen walk or a
+ * stand-in in another app (or in the producer's own rider app) answers for,
+ * each with the forms its real door gave in its producer's own workerd
+ * suites. The forms are written by the producer's record run
  * (`scripts/certifier-reponses.mjs --enregistrer` in shop-plus and sera),
  * never by hand. A door with no form refuses every stand-in answer.
  */
@@ -24985,6 +24986,29 @@ export const ENREGISTREMENTS: readonly Porte[] = [
                 {
                   "t": "objet",
                   "cles": {
+                    "acknowledgedAt": {
+                      "t": "string"
+                    },
+                    "acknowledgedBy": {
+                      "t": "string"
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "scenario": {
+                      "t": "string"
+                    },
+                    "since": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
                     "detail": {
                       "t": "string"
                     },
@@ -25098,6 +25122,334 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "ok": {
               "t": "mot",
               "v": true
+            },
+            "suite": {
+              "t": "null"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "alertes": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "acknowledgedAt": {
+                      "t": "string"
+                    },
+                    "acknowledgedBy": {
+                      "t": "string"
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "scenario": {
+                      "t": "string"
+                    },
+                    "since": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "detail": {
+                      "t": "string"
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "packageId": {
+                      "t": "string"
+                    },
+                    "scenario": {
+                      "t": "string"
+                    },
+                    "since": {
+                      "t": "string"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "id": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "scenario": {
+                      "t": "string"
+                    },
+                    "since": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "orderIds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "packageId": {
+                      "t": "string"
+                    },
+                    "scenario": {
+                      "t": "string"
+                    },
+                    "since": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "scenario": {
+                      "t": "string"
+                    },
+                    "since": {
+                      "t": "string"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "scenario": {
+                      "t": "string"
+                    },
+                    "since": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "suite": {
+              "t": "string"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "alertes": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "acknowledgedAt": {
+                      "t": "string"
+                    },
+                    "acknowledgedBy": {
+                      "t": "string"
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "scenario": {
+                      "t": "string"
+                    },
+                    "since": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "detail": {
+                      "t": "string"
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "packageId": {
+                      "t": "string"
+                    },
+                    "scenario": {
+                      "t": "string"
+                    },
+                    "since": {
+                      "t": "string"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "id": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "scenario": {
+                      "t": "string"
+                    },
+                    "since": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "orderIds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "packageId": {
+                      "t": "string"
+                    },
+                    "scenario": {
+                      "t": "string"
+                    },
+                    "since": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "scenario": {
+                      "t": "string"
+                    },
+                    "since": {
+                      "t": "string"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "scenario": {
+                      "t": "string"
+                    },
+                    "since": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "field": {
+              "t": "mot",
+              "v": "apres"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
             }
           }
         }
@@ -25968,6 +26320,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
         }
       },
       {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_id_required"
+            }
+          }
+        }
+      },
+      {
         "statut": 401,
         "corps": {
           "t": "objet",
@@ -25975,6 +26343,25 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "error": {
               "t": "mot",
               "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "detail": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_refused"
             }
           }
         }
@@ -26030,7 +26417,55 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             },
             "reason": {
               "t": "mot",
+              "v": "order_not_open"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
               "v": "pas_chez_le_livreur"
+            }
+          }
+        }
+      },
+      {
+        "statut": 422,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "at_in_future"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_non_relie"
             }
           }
         }
@@ -26139,6 +26574,25 @@ export const ENREGISTREMENTS: readonly Porte[] = [
         "corps": {
           "t": "objet",
           "cles": {
+            "detail": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_refused"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
             "ok": {
               "t": "mot",
               "v": false
@@ -26146,6 +26600,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "reason": {
               "t": "mot",
               "v": "no_active_course"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_non_relie"
             }
           }
         }
@@ -26386,6 +26856,74 @@ export const ENREGISTREMENTS: readonly Porte[] = [
               "v": true
             },
             "outcome": {
+              "t": "null"
+            },
+            "renvoyes": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "string"
+                }
+              ]
+            },
+            "status": {
+              "t": "mot",
+              "v": "retour_decide"
+            },
+            "termines": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fin": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "decideAt": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "outcome": {
+              "t": "null"
+            },
+            "status": {
+              "t": "mot",
+              "v": "retour_decide"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "decideAt": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "outcome": {
               "t": "objet",
               "cles": {
                 "attempt": {
@@ -26555,6 +27093,25 @@ export const ENREGISTREMENTS: readonly Porte[] = [
         "corps": {
           "t": "objet",
           "cles": {
+            "detail": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_refused"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
             "ok": {
               "t": "mot",
               "v": false
@@ -26610,6 +27167,22 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "reason": {
               "t": "mot",
               "v": "retour_deja_ouvert"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_non_relie"
             }
           }
         }
@@ -27391,6 +27964,20329 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "reason": {
               "t": "mot",
               "v": "wrong_correlation"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "GET",
+    "chemin": "/rider/moi",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "null"
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "null"
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "null"
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "null"
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "closed"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "null"
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "null"
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "closed"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "status": {
+                      "t": "mot",
+                      "v": "off_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "null"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "null"
+                    },
+                    "codeScelleRetour": {
+                      "t": "null"
+                    },
+                    "codeVerification": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "null"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active_unacknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "null"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "null"
+                    },
+                    "codeScelleRetour": {
+                      "t": "null"
+                    },
+                    "codeVerification": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active_unacknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "null"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "null"
+                    },
+                    "codeScelleRetour": {
+                      "t": "null"
+                    },
+                    "codeVerification": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "null"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active_unacknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "null"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "null"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active_unacknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "null"
+                    },
+                    "codeScelleRetour": {
+                      "t": "null"
+                    },
+                    "codeVerification": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "pin": {
+                          "t": "objet",
+                          "cles": {
+                            "lat": {
+                              "t": "number"
+                            },
+                            "lng": {
+                              "t": "number"
+                            }
+                          }
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "null"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "null"
+                    },
+                    "codeScelleRetour": {
+                      "t": "null"
+                    },
+                    "codeVerification": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "pin": {
+                          "t": "objet",
+                          "cles": {
+                            "lat": {
+                              "t": "number"
+                            },
+                            "lng": {
+                              "t": "number"
+                            }
+                          }
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "null"
+                    },
+                    "repereAudioRef": {
+                      "t": "string"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "null"
+                    },
+                    "codeScelleRetour": {
+                      "t": "null"
+                    },
+                    "codeVerification": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "null"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "null"
+                    },
+                    "codeScelleRetour": {
+                      "t": "null"
+                    },
+                    "codeVerification": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "null"
+                    },
+                    "repereAudioRef": {
+                      "t": "string"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "null"
+                    },
+                    "codeScelleRetour": {
+                      "t": "null"
+                    },
+                    "codeVerification": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "null"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "null"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "livraison"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "pin": {
+                          "t": "objet",
+                          "cles": {
+                            "lat": {
+                              "t": "number"
+                            },
+                            "lng": {
+                              "t": "number"
+                            }
+                          }
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "string"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "livraison"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "livraison"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "status": {
+                      "t": "mot",
+                      "v": "off_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "string"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "livraison"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "string"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "string"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "livraison"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "null"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "null"
+                    },
+                    "codeScelleRetour": {
+                      "t": "null"
+                    },
+                    "codeVerification": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "null"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "string"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "string"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "string"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "string"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "livraison"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "null"
+                    },
+                    "retourDecideAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "null"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "string"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "string"
+                    },
+                    "codeScelle": {
+                      "t": "null"
+                    },
+                    "codeScelleRetour": {
+                      "t": "null"
+                    },
+                    "codeVerification": {
+                      "t": "null"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "null"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "string"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "string"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "string"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "ramassage"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "string"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "string"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "string"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "string"
+                    },
+                    "retourDecideAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "string"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "null"
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "string"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "string"
+                    },
+                    "retourDecideAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "string"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "string"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "livraison"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "string"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "string"
+                    },
+                    "retourDecideAt": {
+                      "t": "null"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "rider": {
+              "t": "objet",
+              "cles": {
+                "assignment": {
+                  "t": "objet",
+                  "cles": {
+                    "ackDeadline": {
+                      "t": "string"
+                    },
+                    "assignmentId": {
+                      "t": "string"
+                    },
+                    "chaine": {
+                      "t": "objet",
+                      "cles": {
+                        "packageId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "codeRamassage": {
+                      "t": "string"
+                    },
+                    "codeRetour": {
+                      "t": "string"
+                    },
+                    "codeRetourFournisseur": {
+                      "t": "string"
+                    },
+                    "codeScelle": {
+                      "t": "string"
+                    },
+                    "codeScelleRetour": {
+                      "t": "string"
+                    },
+                    "codeVerification": {
+                      "t": "string"
+                    },
+                    "colis": {
+                      "t": "objet",
+                      "cles": {
+                        "articles": {
+                          "t": "liste",
+                          "de": [
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_cours"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "en_retour"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "null"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "livree"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "non_enlevee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            },
+                            {
+                              "t": "objet",
+                              "cles": {
+                                "chaine": {
+                                  "t": "objet",
+                                  "cles": {
+                                    "packageId": {
+                                      "t": "string"
+                                    },
+                                    "taskId": {
+                                      "t": "string"
+                                    }
+                                  }
+                                },
+                                "etat": {
+                                  "t": "mot",
+                                  "v": "retournee"
+                                },
+                                "libelle": {
+                                  "t": "string"
+                                },
+                                "orderId": {
+                                  "t": "string"
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        "packageId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "location": {
+                      "t": "objet",
+                      "cles": {
+                        "directions": {
+                          "t": "string"
+                        },
+                        "landmark": {
+                          "t": "string"
+                        },
+                        "maskedRelay": {
+                          "t": "string"
+                        },
+                        "zone": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "passage": {
+                      "t": "number"
+                    },
+                    "paymentMode": {
+                      "t": "string"
+                    },
+                    "preuvePhotoRefs": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "ramassageConfirmeAt": {
+                      "t": "string"
+                    },
+                    "repereAudioRef": {
+                      "t": "null"
+                    },
+                    "retourConfirmeAt": {
+                      "t": "string"
+                    },
+                    "retourDecideAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "acknowledged"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    },
+                    "window": {
+                      "t": "objet",
+                      "cles": {
+                        "end": {
+                          "t": "string"
+                        },
+                        "start": {
+                          "t": "string"
+                        }
+                      }
+                    }
+                  }
+                },
+                "certified": {
+                  "t": "boolean"
+                },
+                "displayName": {
+                  "t": "string"
+                },
+                "finDeServiceAutorisee": {
+                  "t": "boolean"
+                },
+                "manifest": {
+                  "t": "objet",
+                  "cles": {
+                    "currentStop": {
+                      "t": "objet",
+                      "cles": {
+                        "assignmentId": {
+                          "t": "string"
+                        },
+                        "kind": {
+                          "t": "mot",
+                          "v": "retour"
+                        },
+                        "orderId": {
+                          "t": "string"
+                        },
+                        "stopId": {
+                          "t": "string"
+                        },
+                        "taskId": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "custodyInventory": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "custodyReadings": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "null"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "asOf": {
+                              "t": "string"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "reading": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "id": {
+                      "t": "string"
+                    },
+                    "orderedStops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "riderId": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "active"
+                    },
+                    "stops": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "livraison"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "ramassage"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        },
+                        {
+                          "t": "objet",
+                          "cles": {
+                            "assignmentId": {
+                              "t": "string"
+                            },
+                            "kind": {
+                              "t": "mot",
+                              "v": "retour"
+                            },
+                            "orderId": {
+                              "t": "string"
+                            },
+                            "stopId": {
+                              "t": "string"
+                            },
+                            "taskId": {
+                              "t": "string"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "version": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "noticeVersion": {
+                  "t": "string"
+                },
+                "privacyAckOk": {
+                  "t": "boolean"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "shift": {
+                  "t": "objet",
+                  "cles": {
+                    "confirmedBy": {
+                      "t": "string"
+                    },
+                    "startedAt": {
+                      "t": "string"
+                    },
+                    "status": {
+                      "t": "mot",
+                      "v": "on_shift"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 429,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "too_many_requests"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/ack-privacy",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "noticeVersion": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 429,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "too_many_requests"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/shift/start",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "pending": {
+              "t": "boolean"
+            },
+            "state": {
+              "t": "objet",
+              "cles": {
+                "confirmedBy": {
+                  "t": "string"
+                },
+                "startedAt": {
+                  "t": "string"
+                },
+                "status": {
+                  "t": "mot",
+                  "v": "on_shift"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "already_on_shift"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_certified"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "privacy_notice_not_acknowledged"
+            }
+          }
+        }
+      },
+      {
+        "statut": 429,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "too_many_requests"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/shift/end",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "pending": {
+              "t": "boolean"
+            },
+            "state": {
+              "t": "objet",
+              "cles": {
+                "status": {
+                  "t": "mot",
+                  "v": "off_shift"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "course_en_cours"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_would_be_orphaned"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_on_shift"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_unverifiable"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/assignment/ack",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "anchored": {
+              "t": "boolean"
+            },
+            "duplicate": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "pending": {
+              "t": "boolean"
+            },
+            "status": {
+              "t": "mot",
+              "v": "acknowledged"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "anchored": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "pending": {
+              "t": "boolean"
+            },
+            "status": {
+              "t": "mot",
+              "v": "acknowledged"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 404,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "unknown_assignment"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "anchored": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_active"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_not_assignable"
+            }
+          }
+        }
+      },
+      {
+        "statut": 429,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "too_many_requests"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/sos",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "event": {
+              "t": "string"
+            },
+            "incident": {
+              "t": "objet",
+              "cles": {
+                "acknowledgedAt": {
+                  "t": "null"
+                },
+                "acknowledgedBy": {
+                  "t": "null"
+                },
+                "activeCourseId": {
+                  "t": "null"
+                },
+                "commandId": {
+                  "t": "string"
+                },
+                "hours": {
+                  "t": "string"
+                },
+                "onShift": {
+                  "t": "boolean"
+                },
+                "raisedAt": {
+                  "t": "string"
+                },
+                "receivedAt": {
+                  "t": "string"
+                },
+                "riderId": {
+                  "t": "null"
+                },
+                "state": {
+                  "t": "mot",
+                  "v": "open"
+                },
+                "unnamed": {
+                  "t": "boolean"
+                }
+              }
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "event": {
+              "t": "string"
+            },
+            "incident": {
+              "t": "objet",
+              "cles": {
+                "acknowledgedAt": {
+                  "t": "null"
+                },
+                "acknowledgedBy": {
+                  "t": "null"
+                },
+                "activeCourseId": {
+                  "t": "null"
+                },
+                "commandId": {
+                  "t": "string"
+                },
+                "hours": {
+                  "t": "string"
+                },
+                "onShift": {
+                  "t": "boolean"
+                },
+                "raisedAt": {
+                  "t": "string"
+                },
+                "receivedAt": {
+                  "t": "string"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "state": {
+                  "t": "mot",
+                  "v": "open"
+                }
+              }
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "event": {
+              "t": "string"
+            },
+            "incident": {
+              "t": "objet",
+              "cles": {
+                "acknowledgedAt": {
+                  "t": "null"
+                },
+                "acknowledgedBy": {
+                  "t": "null"
+                },
+                "activeCourseId": {
+                  "t": "string"
+                },
+                "commandId": {
+                  "t": "string"
+                },
+                "hours": {
+                  "t": "string"
+                },
+                "onShift": {
+                  "t": "boolean"
+                },
+                "raisedAt": {
+                  "t": "string"
+                },
+                "receivedAt": {
+                  "t": "string"
+                },
+                "riderId": {
+                  "t": "string"
+                },
+                "state": {
+                  "t": "mot",
+                  "v": "open"
+                }
+              }
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 413,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "body_too_large"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/sos/inconnu",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 413,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "body_too_large"
+            }
+          }
+        }
+      },
+      {
+        "statut": 429,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "complet"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/verification",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "chainValid": {
+              "t": "boolean"
+            },
+            "duplicate": {
+              "t": "boolean"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "accepted"
+            },
+            "ledgerSeq": {
+              "t": "number"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "chainValid": {
+              "t": "boolean"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "accepted"
+            },
+            "ledgerSeq": {
+              "t": "number"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "chainValid": {
+              "t": "boolean"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "refused"
+            },
+            "ledgerSeq": {
+              "t": "number"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_id_required"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 403,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_excluded_for_supplier"
+            }
+          }
+        }
+      },
+      {
+        "statut": 403,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_not_assigned"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "detail": {
+              "t": "string"
+            },
+            "duplicate": {
+              "t": "boolean"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "invalid"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "pickup_code_not_yet"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "detail": {
+              "t": "string"
+            },
+            "duplicate": {
+              "t": "boolean"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "invalid"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "pickup_code_refused"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "detail": {
+              "t": "string"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "invalid"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "check_not_in_policy"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "detail": {
+              "t": "string"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "invalid"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "pickup_code_not_yet"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "detail": {
+              "t": "string"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "invalid"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "pickup_code_refused"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "kind": {
+              "t": "mot",
+              "v": "invalid"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "pickup_check_locked"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "command_id_reused_with_other_content"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_not_open"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "pickup_check_locked"
+            }
+          }
+        }
+      },
+      {
+        "statut": 500,
+        "corps": {
+          "t": "string"
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_directory_unavailable"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/custody/begin",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "chain": {
+              "t": "objet",
+              "cles": {
+                "package_id": {
+                  "t": "string"
+                },
+                "task_id": {
+                  "t": "string"
+                }
+              }
+            },
+            "duplicate": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "riderId": {
+              "t": "string"
+            },
+            "status": {
+              "t": "mot",
+              "v": "custody_with_courier"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "chain": {
+              "t": "objet",
+              "cles": {
+                "package_id": {
+                  "t": "string"
+                },
+                "task_id": {
+                  "t": "string"
+                }
+              }
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "riderId": {
+              "t": "string"
+            },
+            "status": {
+              "t": "mot",
+              "v": "custody_with_courier"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_id_required"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 403,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_excluded_for_supplier"
+            }
+          }
+        }
+      },
+      {
+        "statut": 403,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_not_assigned"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "command_id_reused_with_other_content"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_not_open"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "seal_already_used"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "verification_not_accepted"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_directory_unavailable"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/transit/depart",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "at": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "deja"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "at": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "departed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_id_required"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 403,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_not_assigned"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_not_with_courier"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_the_custodian"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_not_open"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/transit/arrive",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "at": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "arrived"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "at": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "deja"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_id_required"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 403,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_not_assigned"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_departed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_the_custodian"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_not_open"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/delivery/evidence",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "evidence_recorded"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "evidence_recorded"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_id_required"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 403,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_not_assigned"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "command_id_reused_with_other_content"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "evidence_already_submitted"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "evidence_seal_mismatch"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_arrived"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_the_custodian"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_not_open"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "return_in_progress"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/delivery/drop",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "custody_with_customer"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "custody_with_customer"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "deja_livree"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_id_required"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_id_not_usable"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 403,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_not_assigned"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "drop_code_not_yet"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "drop_code_refused"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "command_id_reused_with_other_content"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_not_with_courier"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "door_payment_not_confirmed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "drop_code_locked"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "drop_code_not_yet"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "drop_code_refused"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "inspection_not_accepted"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_the_custodian"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_validated"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_cancelled"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_not_open"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "return_in_progress"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_directory_unavailable"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/door/inspection",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "faultClass": {
+              "t": "string"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "valid_rejection"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "accepted"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "invalid_rejection"
+            },
+            "ladder": {
+              "t": "objet",
+              "cles": {
+                "ok": {
+                  "t": "mot",
+                  "v": false
+                },
+                "reason": {
+                  "t": "mot",
+                  "v": "ladder_already_open"
+                }
+              }
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "invalid_rejection"
+            },
+            "ladder": {
+              "t": "objet",
+              "cles": {
+                "ok": {
+                  "t": "mot",
+                  "v": true
+                },
+                "outcome": {
+                  "t": "objet",
+                  "cles": {
+                    "attempt": {
+                      "t": "objet",
+                      "cles": {
+                        "at": {
+                          "t": "string"
+                        },
+                        "number": {
+                          "t": "number"
+                        },
+                        "windowExpiresAt": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "family": {
+                      "t": "string"
+                    },
+                    "faultClass": {
+                      "t": "string"
+                    },
+                    "humanReasonRef": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "reasonCode": {
+                      "t": "string"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    }
+                  }
+                }
+              }
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "faultClass": {
+              "t": "string"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "valid_rejection"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "kind": {
+              "t": "mot",
+              "v": "accepted"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "kind": {
+              "t": "mot",
+              "v": "invalid_rejection"
+            },
+            "ladder": {
+              "t": "objet",
+              "cles": {
+                "ok": {
+                  "t": "mot",
+                  "v": true
+                },
+                "outcome": {
+                  "t": "objet",
+                  "cles": {
+                    "attempt": {
+                      "t": "objet",
+                      "cles": {
+                        "at": {
+                          "t": "string"
+                        },
+                        "number": {
+                          "t": "number"
+                        },
+                        "windowExpiresAt": {
+                          "t": "string"
+                        }
+                      }
+                    },
+                    "family": {
+                      "t": "string"
+                    },
+                    "faultClass": {
+                      "t": "string"
+                    },
+                    "humanReasonRef": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "reasonCode": {
+                      "t": "string"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    }
+                  }
+                }
+              }
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "kind": {
+              "t": "mot",
+              "v": "invalid_rejection"
+            },
+            "ladder": {
+              "t": "objet",
+              "cles": {
+                "ok": {
+                  "t": "mot",
+                  "v": true
+                },
+                "outcome": {
+                  "t": "objet",
+                  "cles": {
+                    "attempt": {
+                      "t": "objet",
+                      "cles": {
+                        "at": {
+                          "t": "string"
+                        },
+                        "number": {
+                          "t": "number"
+                        }
+                      }
+                    },
+                    "family": {
+                      "t": "string"
+                    },
+                    "faultClass": {
+                      "t": "string"
+                    },
+                    "humanReasonRef": {
+                      "t": "string"
+                    },
+                    "orderId": {
+                      "t": "string"
+                    },
+                    "reasonCode": {
+                      "t": "string"
+                    },
+                    "taskId": {
+                      "t": "string"
+                    }
+                  }
+                }
+              }
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_id_required"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 403,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_not_assigned"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "inspection_already_recorded"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "change_of_mind_not_in_package"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "change_of_mind_recorded"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "command_id_reused_with_other_content"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "inspection_already_accepted"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "inspection_already_recorded"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "inspection_already_refused_buyer_risk"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "inspection_already_refused_valid"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_arrived"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_the_custodian"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_cancelled"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_not_open"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "return_in_progress"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/return/open",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "return_opened"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "kind": {
+              "t": "mot",
+              "v": "return_opened"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_id_required"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 403,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_not_assigned"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "no_valid_rejection"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_arrived"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_the_custodian"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_not_open"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "return_in_progress"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/door/refusal",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "window_opened"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "outcome": {
+              "t": "objet",
+              "cles": {
+                "attempt": {
+                  "t": "objet",
+                  "cles": {
+                    "at": {
+                      "t": "string"
+                    },
+                    "number": {
+                      "t": "number"
+                    },
+                    "windowExpiresAt": {
+                      "t": "string"
+                    }
+                  }
+                },
+                "family": {
+                  "t": "string"
+                },
+                "faultClass": {
+                  "t": "string"
+                },
+                "humanReasonRef": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "reasonCode": {
+                  "t": "string"
+                },
+                "taskId": {
+                  "t": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "kind": {
+              "t": "mot",
+              "v": "window_opened"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "outcome": {
+              "t": "objet",
+              "cles": {
+                "attempt": {
+                  "t": "objet",
+                  "cles": {
+                    "at": {
+                      "t": "string"
+                    },
+                    "number": {
+                      "t": "number"
+                    },
+                    "windowExpiresAt": {
+                      "t": "string"
+                    }
+                  }
+                },
+                "family": {
+                  "t": "string"
+                },
+                "faultClass": {
+                  "t": "string"
+                },
+                "humanReasonRef": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "reasonCode": {
+                  "t": "string"
+                },
+                "taskId": {
+                  "t": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_id_required"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 403,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_not_assigned"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "buyer_was_present"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "door_already_paid"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "inspection_not_accepted"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "ladder_already_open"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_arrived"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_the_custodian"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "nothing_due_at_door"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_already_delivered"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_not_open"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "reason_not_in_taxonomy"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "refusal_before_custody"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "return_in_progress"
+            }
+          }
+        }
+      },
+      {
+        "statut": 429,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "too_many_requests"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_directory_unavailable"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/door/expire",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "window_expired"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "outcome": {
+              "t": "objet",
+              "cles": {
+                "attempt": {
+                  "t": "objet",
+                  "cles": {
+                    "at": {
+                      "t": "string"
+                    },
+                    "number": {
+                      "t": "number"
+                    }
+                  }
+                },
+                "family": {
+                  "t": "string"
+                },
+                "faultClass": {
+                  "t": "string"
+                },
+                "humanReasonRef": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "reasonCode": {
+                  "t": "string"
+                },
+                "taskId": {
+                  "t": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_id_required"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 403,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_not_assigned"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "attempt_out_of_sequence"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "attempt_out_of_sequence"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "colis_declare_perdu"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_arrived"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_the_custodian"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_already_delivered"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_not_open"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "return_in_progress"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "window_not_expired"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/rider/return/handover",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "returned_to_supplier"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "kind": {
+              "t": "mot",
+              "v": "returned_to_supplier"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_id_required"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 403,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_not_assigned"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "return_not_open"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_not_with_courier"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_the_custodian"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_not_open"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "return_handover_locked"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "return_not_open"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "return_two_key_refused"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "rider_directory_unavailable"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/intake/readiness",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "applied": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "reason": {
+              "t": "mot",
+              "v": "older_fact_ignored"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "applied": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "field": {
+              "t": "mot",
+              "v": "couleur"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "field": {
+              "t": "mot",
+              "v": "photoRef"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "field": {
+              "t": "mot",
+              "v": "ready"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "field": {
+              "t": "mot",
+              "v": "stale"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "field": {
+              "t": "mot",
+              "v": "supplierRef"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 422,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "as_of_in_future"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
+    "chemin": "/produce/return/annulee",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "duplicate": {
+              "t": "boolean"
+            },
+            "kind": {
+              "t": "mot",
+              "v": "return_opened"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "kind": {
+              "t": "mot",
+              "v": "return_opened"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "deja_ouvert"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "kind": {
+              "t": "mot",
+              "v": "return_opened"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_id_required"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "colis_declare_perdu"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "custody_not_with_courier"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "order_not_open"
             }
           }
         }
