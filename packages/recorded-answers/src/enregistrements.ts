@@ -27116,5 +27116,285 @@ export const ENREGISTREMENTS: readonly Porte[] = [
         }
       }
     ]
+  },
+  {
+    "producteur": "shop-plus",
+    "methode": "POST",
+    "chemin": "/fulfillment/progress",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "at": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "already_recorded"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "at": {
+              "t": "string"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "recorded"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "obligations": {
+              "t": "number"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "recorded"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "duplicate"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "status": {
+              "t": "mot",
+              "v": "recorded"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "field": {
+              "t": "mot",
+              "v": "payload.champ_en_trop"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "event_not_canonical"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "field": {
+              "t": "mot",
+              "v": "payload.quoi"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "event_not_canonical"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "field": {
+              "t": "mot",
+              "v": "payload.task_id"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "event_not_canonical"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "event_not_canonical"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 403,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "wrong_writer"
+            }
+          }
+        }
+      },
+      {
+        "statut": 404,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "unknown_order"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "eligibility_after_refund"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "eligibility_before_funded_legs"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "out_of_order"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "wrong_correlation"
+            }
+          }
+        }
+      }
+    ]
   }
 ];
