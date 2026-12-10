@@ -3,6 +3,14 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-10 · canon 3.40.0 — MERGED
+
+**Founder.** His card « Yes, release batch 25 » (2026-12-10 02:03 UTC).
+
+**Merge.** PR #19 merged as a merge commit at 02:09 UTC: main `13c859d`, with `49b4d4b` (the commit the apps pin) kept on main. On main: ci 213 green. Nothing here deploys. Séra, Boutik+ and Shop+ went live on 3.40.0 on 2026-12-10 (each service's provenance check names canon 3.40.0).
+
+---
+
 ## 2026-12-09 · canon 3.40.0 — batch 25: the rule book's lines for the founder's send-home of a cancelled order, a parcel held with no course and the daily ceiling on new reseller accounts; Séra's rider doors, readiness door and send-home recorded; Shop+'s fulfilment progress door recorded (`4414e59`…`cfcad9b`, verifier fix `e40f3a9`, last recordings `49b4d4b`) · coordinator · on the designated branch, NOT merged
 
 **Founder.** His card « Yes, start batch 25 » (2026-12-09 16:21 UTC) = build batch 25. His card « Yes, all of them » (18:02 UTC): the six batch 25 choices and the nine lines of words, among them: « Renvoyer au vendeur » takes a cancelled order's sealed parcel home directly; a parcel a rider holds with no course goes to the Séra base or to another rider; at most 100 new reseller accounts a day, and one never admitted is erased 30 days after its sign-up or its last code. Build only: nothing merges before his word on the batch report.
