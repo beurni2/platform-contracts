@@ -10,7 +10,11 @@ import { boutikR2Colour, boutikR2Layout, boutikR2Meta } from '../src/boutik-r2/i
 
 describe('Shop+ R4 Modern Indigo — the founder chose it for Shop+ (2026-12-13)', () => {
   it('carries the pack primary and its pressed tone', () => {
-    expect(shopR4Meta.revision).toBe('R4');
+    // The *Meta provenance is structural (no gate deep-equals it), so it is pinned here.
+    expect(shopR4Meta).toEqual({
+      status: 'R3 approved global identity preserved; R4 presentation specifications',
+      revision: 'R4',
+    });
     expect(shopR4Colour.primary).toBe('#3730A3');
     expect(shopR4Colour.primaryPressed).toBe('#312E81');
   });
@@ -26,7 +30,7 @@ describe('Shop+ R4 Modern Indigo — the founder chose it for Shop+ (2026-12-13)
 
 describe('Boutik+ R2 — the founder chose the pack colours for Boutik+ (2026-12-13)', () => {
   it('carries the pack brand and its 48 px floor', () => {
-    expect(boutikR2Meta.version).toBe('2.0.0');
+    expect(boutikR2Meta).toEqual({ version: '2.0.0', status: 'recommended_design' });
     expect(boutikR2Colour.brand).toBe('#164B38');
     expect(boutikR2Layout.minTarget).toBe(48);
   });

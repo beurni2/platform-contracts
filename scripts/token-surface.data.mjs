@@ -1,5 +1,6 @@
 // WO-5.7 / WO-FP-0 — single source of truth for WHICH GATE OWNS WHICH ui-tokens
-// export, now across TWO built surfaces:
+// export, now across FOUR built surfaces (shop-r4 and boutik-r2 added in
+// canon 3.41.0, each its own entry and its own pack tokens.json):
 //   • faso-premium — the v1.0.0 visual layer, entry `dist/index.js`
 //                    (docs/design/tokens.json)
 //   • grand-teint  — v1, frozen & byte-preserved under ./legacy for one
