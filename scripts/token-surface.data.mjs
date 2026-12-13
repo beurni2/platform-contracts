@@ -1,5 +1,6 @@
 // WO-5.7 / WO-FP-0 — single source of truth for WHICH GATE OWNS WHICH ui-tokens
-// export, now across TWO built surfaces:
+// export, now across FOUR built surfaces (shop-r4 and boutik-r2 added in
+// canon 3.41.0, each its own entry and its own pack tokens.json):
 //   • faso-premium — the v1.0.0 visual layer, entry `dist/index.js`
 //                    (docs/design/tokens.json)
 //   • grand-teint  — v1, frozen & byte-preserved under ./legacy for one
@@ -96,5 +97,56 @@ const GRAND_TEINT = {
   STRUCTURAL_EXPORTS: ['grandTeintMeta', 'boutikPlusTheme', 'shopPlusTheme', 'seraTheme', 'themes'],
 };
 
+/** Shop+ R4 « Modern Indigo » (founder's Shop+ refinement pack R4, chosen
+ *  2026-12-13). Its own entry `dist/shop-r4/index.js`, every group verbatim
+ *  from docs/design/tokens.shop-r4.json; nothing derived. */
+const SHOP_R4 = {
+  name: 'shop-r4',
+  tokensJson: ['docs', 'design', 'tokens.shop-r4.json'],
+  entry: ['packages', 'ui-tokens', 'dist', 'shop-r4', 'index.js'],
+  srcDir: ['packages', 'ui-tokens', 'src', 'shop-r4'],
+  srcFiles: ['index.ts'],
+  FIDELITY_MAP: {
+    colors: 'shopR4Colour',
+    spacing: 'shopR4Spacing',
+    touchTarget: 'shopR4TouchTarget',
+    radius: 'shopR4Radius',
+    referenceViewport: 'shopR4ReferenceViewport',
+    scope: 'shopR4Scope',
+    fonts: 'shopR4Fonts',
+    typography: 'shopR4Typography',
+    layout: 'shopR4Layout',
+    motion: 'shopR4Motion',
+  },
+  SUPERSET_OK: [],
+  DERIVED: [],
+  OWNED_GROUPS: [],
+  STRUCTURAL_EXPORTS: ['shopR4Meta'],
+};
+
+/** Boutik+ R2 (founder's Boutik+ refinement pack R2, chosen 2026-12-13). Its
+ *  own entry `dist/boutik-r2/index.js`, every group verbatim from
+ *  docs/design/tokens.boutik-r2.json; nothing derived. */
+const BOUTIK_R2 = {
+  name: 'boutik-r2',
+  tokensJson: ['docs', 'design', 'tokens.boutik-r2.json'],
+  entry: ['packages', 'ui-tokens', 'dist', 'boutik-r2', 'index.js'],
+  srcDir: ['packages', 'ui-tokens', 'src', 'boutik-r2'],
+  srcFiles: ['index.ts'],
+  FIDELITY_MAP: {
+    color: 'boutikR2Colour',
+    spacing: 'boutikR2Spacing',
+    radius: 'boutikR2Radius',
+    type: 'boutikR2Type',
+    layout: 'boutikR2Layout',
+    motion: 'boutikR2Motion',
+    focus: 'boutikR2Focus',
+  },
+  SUPERSET_OK: [],
+  DERIVED: [],
+  OWNED_GROUPS: [],
+  STRUCTURAL_EXPORTS: ['boutikR2Meta'],
+};
+
 /** Every built surface a gate must sweep. */
-export const SURFACES = [FASO_PREMIUM, GRAND_TEINT];
+export const SURFACES = [FASO_PREMIUM, GRAND_TEINT, SHOP_R4, BOUTIK_R2];

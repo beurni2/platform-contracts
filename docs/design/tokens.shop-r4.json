@@ -1,0 +1,98 @@
+{
+  "status": "R3 approved global identity preserved; R4 presentation specifications",
+  "colors": {
+    "canvas": "#F8F9FC",
+    "surface": "#FFFFFF",
+    "primary": "#3730A3",
+    "primaryPressed": "#312E81",
+    "accent": "#6366F1",
+    "soft": "#EEF2FF",
+    "ink": "#111827",
+    "muted": "#64748B",
+    "border": "#E2E8F0",
+    "success": "#047857",
+    "warning": "#B45309",
+    "danger": "#B91C1C",
+    "commerceCanvas": "#FFFFFF",
+    "commerceNeutral": "#F1F5F9",
+    "mutedOnSoft": "#475569",
+    "controlBorder": "#64748B",
+    "focus": "#3730A3",
+    "successBg": "#ECFDF5",
+    "warningBg": "#FFF7E8",
+    "warningText": "#92400E",
+    "dangerBg": "#FEF2F2",
+    "infoText": "#1E40AF",
+    "infoBg": "#EFF6FF"
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    32,
+    40
+  ],
+  "touchTarget": 48,
+  "radius": [
+    10,
+    12,
+    16
+  ],
+  "referenceViewport": [
+    360,
+    800
+  ],
+  "revision": "R4",
+  "scope": {
+    "global": "Shop+ reseller and generic buyer/system chrome",
+    "boutique": "Preserve all eight existing palettes and 29 headers; theme-bound commerce uses selected palette",
+    "wishlist": "Existing wishlist only; shared generic chrome may inherit global tokens. No dedicated redesign, collection or export.",
+    "otherApps": "No change"
+  },
+  "fonts": {
+    "use": "existing approved repository loader",
+    "reference_fallback": "system-ui, sans-serif"
+  },
+  "typography": {
+    "page": {
+      "size": 26,
+      "line": 32
+    },
+    "section": {
+      "size": 18,
+      "line": 25
+    },
+    "body": {
+      "size": 16,
+      "line": 24
+    },
+    "label": {
+      "size": 14,
+      "line": 20
+    },
+    "meta": {
+      "size": 13,
+      "line": 19
+    },
+    "amount": {
+      "size": 30,
+      "line": 36
+    }
+  },
+  "layout": {
+    "phoneGutter": 16,
+    "narrowGutter": 12,
+    "headerMin": 56,
+    "dock": 64,
+    "buyerShopMax": 960,
+    "buyerFormMax": 560,
+    "buyerWideAt": 768
+  },
+  "motion": {
+    "durationMs": 180,
+    "reduced": "no essential translation or delayed outcome"
+  }
+}

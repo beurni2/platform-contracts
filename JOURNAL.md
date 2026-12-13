@@ -3,6 +3,27 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-13 · canon 3.41.0 — the Shop+ R4 « Modern Indigo » tokens and the Boutik+ R2 tokens, each at its own entry beside Faso Premium (`fc7c324`, verifier handling in the next commit) · Shop+ redesign thread (canon writer for both redesign threads) · on the designated branch, NOT merged
+
+**Founder.** 2026-12-13 21:07 UTC: « now i want to change the whole ui/ux of boutik+ and shop+ », with the two refinement packs. His cards (21:10 UTC): « Yes, Modern Indigo » for Shop+, and the pack colours for Boutik+ (on the Boutik+ thread). One canon change carries both, so the two threads never collide on the token files or the version.
+
+**What changed.**
+- `docs/design/tokens.shop-r4.json` and `tokens.boutik-r2.json`: each pack's `design/tokens.json`, byte for byte.
+- `@platform/ui-tokens/shop-r4` and `@platform/ui-tokens/boutik-r2`: new entries transcribing them verbatim (data only, no imports). Two new surfaces in `scripts/token-surface.data.mjs`, so the fidelity and coverage gates deep-equal every group and own every export.
+- Faso Premium (root) and Grand Teint (`./legacy`) byte-unchanged: no app moves until its own slice moves it.
+- Version 3.41.0 across the packages, the lock file, the snapshot (version only) and both docs manifests.
+
+**The ONE verifier pass (fresh context, at `fc7c324`: the founder's choice, the diff, the definition of done, the two pack files).** Verdict: no blocker, no major, one minor, four notes; both pack copies byte-identical, every value verbatim, root and legacy unchanged, version consistent, the gates catch a tamper on the new surfaces (checked in memory: a colour, a nested weight, the touch floor, spacing order, an extra key, a stray export). Handled once, not re-inspected:
+- Minor: the `*Meta` provenance (pack `status`/`revision`/`version`) is structural, so no gate compares it (as `fasoPremiumMeta` today). Both objects are now pinned whole in `test/app-packs.test.ts`.
+- Note: the surface-list header still said « TWO surfaces »; corrected.
+- Note: the negative fixtures in `run-gates.sh` still tamper Faso Premium only; the gates loop over every surface (shown in memory above). Not changed.
+- Note: the RN-safe scanner walks root entries only, as for `./legacy`; the new files have no imports. Not changed.
+- Note: journal entry arrives in its own commit, as for 3.40.0.
+
+**Evidence.** Frozen install clean; build 7/7; typecheck clean; tests 14/14 tasks (contracts 324, i18n 111, certification 25, ui-tokens 24, recorded answers 19, kernel types 6, taxonomy 4); `run-gates.sh` ALL GATES GREEN. Mutations on the built new entries (Shop+ primary #3730A3→#3730A4, Boutik+ brand #164B38→#164B39, anchors matched, restored): token-fidelity exit 1 both times.
+
+---
+
 ## 2026-12-09 · canon 3.40.0 — batch 25: the rule book's lines for the founder's send-home of a cancelled order, a parcel held with no course and the daily ceiling on new reseller accounts; Séra's rider doors, readiness door and send-home recorded; Shop+'s fulfilment progress door recorded (`4414e59`…`cfcad9b`, verifier fix `e40f3a9`, last recordings `49b4d4b`) · coordinator · on the designated branch, NOT merged
 
 **Founder.** His card « Yes, start batch 25 » (2026-12-09 16:21 UTC) = build batch 25. His card « Yes, all of them » (18:02 UTC): the six batch 25 choices and the nine lines of words, among them: « Renvoyer au vendeur » takes a cancelled order's sealed parcel home directly; a parcel a rider holds with no course goes to the Séra base or to another rider; at most 100 new reseller accounts a day, and one never admitted is erased 30 days after its sign-up or its last code. Build only: nothing merges before his word on the batch report.
