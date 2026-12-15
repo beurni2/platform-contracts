@@ -3,6 +3,20 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-15 · rule book PERF-BUDGETS Amendment 1.2 — the buyer site's first visit may weigh 340 KB, its script 160 KB (no version change; docs manifests regenerated) · Shop
+
+**Founder.** His card 2026-12-15 02:04:40 UTC, « Raise it to 340 KB », on the question « Raise the buyer site's size limit so the new account pages fit? ». The other two options were « Keep 320, drop a font weight » and « Keep 320, cut old code first ».
+
+**What changed.**
+- `docs/PERF-BUDGETS.md` version 1.2: the Amendment 1.2 paragraph; the payload row reads « < 340 KB compressed » with its history; the buyer-page JS row reads « ≤ 160 KB » inside the 340 KB total. Every other value stands.
+- Both docs manifests regenerated (package version unchanged, 3.41.0, as for the 2026-12-09 rule-book lines at `6088103`).
+
+**Why.** On shop-plus the 320 KB line stood at 327 168 B of 327 680 B after phase 6b; phase 7a measured 330 400 B and 7b 332 433 B (JS 149 499 B of 153 600 B), with checkout and delivery still to come.
+
+**Evidence.** A rule-book line that records the founder's card word for word; no code. Shop-plus pins this commit with its own gate constants in the same change (REDESIGN-R4 phase 7a). No separate verifier pass: there is nothing to verify beyond the transcription, which the consumer's drift check proves byte for byte.
+
+---
+
 ## 2026-12-13 · canon 3.41.0 — the Shop+ R4 « Modern Indigo » tokens and the Boutik+ R2 tokens, each at its own entry beside Faso Premium (`fc7c324`, verifier handling in the next commit) · Shop+ redesign thread (canon writer for both redesign threads) · on the designated branch, NOT merged
 
 **Founder.** 2026-12-13 21:07 UTC: « now i want to change the whole ui/ux of boutik+ and shop+ », with the two refinement packs. His cards (21:10 UTC): « Yes, Modern Indigo » for Shop+, and the pack colours for Boutik+ (on the Boutik+ thread). One canon change carries both, so the two threads never collide on the token files or the version.
