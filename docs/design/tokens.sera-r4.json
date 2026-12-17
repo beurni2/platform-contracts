@@ -1,0 +1,73 @@
+{
+  "name": "Séra R4 — Slate & Cobalt",
+  "scope": "Courier only. Removed unused R3 desktop admin geometry; no standalone Séra dispatch UI.",
+  "colors": {
+    "primary": "#1D4ED8",
+    "pressed": "#1E40AF",
+    "accent": "#2563EB",
+    "ink": "#0F172A",
+    "secondary": "#475569",
+    "canvas": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "soft": "#EFF6FF",
+    "border": "#E2E8F0",
+    "controlBorder": "#64748B",
+    "success": "#047857",
+    "successSoft": "#E7F4ED",
+    "warning": "#92400E",
+    "warningSoft": "#FFF4DD",
+    "danger": "#B91C1C",
+    "dangerSoft": "#FDECEC",
+    "disabledBg": "#E2E8F0",
+    "disabledFg": "#475569"
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    32
+  ],
+  "radius": {
+    "button": 8,
+    "card": 12
+  },
+  "rider": {
+    "primaryMinHeight": 56,
+    "touchMin": 48,
+    "referenceWidth": 360,
+    "referenceHeight": 800
+  },
+  "fonts": {
+    "text": "Instrument Sans",
+    "display": "Bricolage Grotesque",
+    "prototype": "system sans"
+  },
+  "typography": {
+    "bodySp": 16,
+    "supportMinSp": 14,
+    "titleSp": [
+      24,
+      28
+    ],
+    "buttonSp": [
+      14,
+      16
+    ],
+    "brand": "Bricolage Grotesque if existing licensed asset",
+    "body": "Instrument Sans if existing licensed asset",
+    "fallback": "system sans, measured on device"
+  },
+  "courierLayout": {
+    "outerInsetDp": 16,
+    "contentMaxDp": 480,
+    "headerMinDp": 56,
+    "primaryMinDp": 56,
+    "interactiveMinDp": 48,
+    "safetyRegionMinWidthDp": 64,
+    "safeArea": "OS insets, not fixed values",
+    "reflow": "single column; no fixed content height; in-flow action fallback with text/keyboard"
+  }
+}
