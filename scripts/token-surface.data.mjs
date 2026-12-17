@@ -1,6 +1,7 @@
 // WO-5.7 / WO-FP-0 — single source of truth for WHICH GATE OWNS WHICH ui-tokens
-// export, now across FOUR built surfaces (shop-r4 and boutik-r2 added in
-// canon 3.41.0, each its own entry and its own pack tokens.json):
+// export, now across FIVE built surfaces (shop-r4 and boutik-r2 added in
+// canon 3.41.0, sera-r4 in 3.42.0, each its own entry and its own pack
+// tokens.json):
 //   • faso-premium — the v1.0.0 visual layer, entry `dist/index.js`
 //                    (docs/design/tokens.json)
 //   • grand-teint  — v1, frozen & byte-preserved under ./legacy for one
@@ -148,5 +149,29 @@ const BOUTIK_R2 = {
   STRUCTURAL_EXPORTS: ['boutikR2Meta'],
 };
 
+/** Séra R4 « Slate & Cobalt » (founder's Séra refinement pack R4,
+ *  2026-12-17, courier app only). Its own entry `dist/sera-r4/index.js`,
+ *  every group verbatim from docs/design/tokens.sera-r4.json; nothing derived. */
+const SERA_R4 = {
+  name: 'sera-r4',
+  tokensJson: ['docs', 'design', 'tokens.sera-r4.json'],
+  entry: ['packages', 'ui-tokens', 'dist', 'sera-r4', 'index.js'],
+  srcDir: ['packages', 'ui-tokens', 'src', 'sera-r4'],
+  srcFiles: ['index.ts'],
+  FIDELITY_MAP: {
+    colors: 'seraR4Colour',
+    spacing: 'seraR4Spacing',
+    radius: 'seraR4Radius',
+    rider: 'seraR4Rider',
+    fonts: 'seraR4Fonts',
+    typography: 'seraR4Typography',
+    courierLayout: 'seraR4CourierLayout',
+  },
+  SUPERSET_OK: [],
+  DERIVED: [],
+  OWNED_GROUPS: [],
+  STRUCTURAL_EXPORTS: ['seraR4Meta'],
+};
+
 /** Every built surface a gate must sweep. */
-export const SURFACES = [FASO_PREMIUM, GRAND_TEINT, SHOP_R4, BOUTIK_R2];
+export const SURFACES = [FASO_PREMIUM, GRAND_TEINT, SHOP_R4, BOUTIK_R2, SERA_R4];

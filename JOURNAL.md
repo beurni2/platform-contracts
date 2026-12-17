@@ -3,6 +3,19 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-17 · canon 3.42.0 — the Séra R4 « Slate & Cobalt » tokens at their own entry beside Faso Premium · Séra
+
+**Why.** The founder sent the Séra UI/UX refinement pack R4 (2026-12-17 18:08 UTC) and asked for the Séra redesign lane. Its rider screens build on the pack's tokens; the colour itself is on his card (recommended: cobalt as in the pack).
+
+**What changed.**
+- The pack's `design/tokens.json` committed verbatim as `docs/design/tokens.sera-r4.json`, transcribed into `@platform/ui-tokens/sera-r4` (`seraR4Colour`, `Spacing`, `Radius`, `Rider`, `Fonts`, `Typography`, `CourierLayout`; `seraR4Meta` carries the pack's name and scope).
+- A fifth surface in `scripts/token-surface.data.mjs`, so fidelity and coverage sweep it. Faso Premium (`seraColour`, amber) is unchanged: no screen moves before its own slice.
+- Every package moves to 3.42.0 together (lock specifiers, the snapshot's version, both docs manifests).
+
+**Evidence.** Build, typecheck, 14/14 test tasks (`app-packs` 7 tests) and the gate board green: token-fidelity 51 groups across 5 surfaces, token-coverage 60 exports. Mutation: primary #1D4ED8 to #1D4ED9 in the built entry is caught by token-fidelity; restored.
+
+---
+
 ## 2026-12-15 · rule book PERF-BUDGETS Amendment 1.2 — the buyer site's first visit may weigh 340 KB, its script 160 KB (no version change; docs manifests regenerated) · Shop
 
 **Founder.** His card 2026-12-15 02:04:40 UTC, « Raise it to 340 KB », on the question « Raise the buyer site's size limit so the new account pages fit? ». The other two options were « Keep 320, drop a font weight » and « Keep 320, cut old code first ».

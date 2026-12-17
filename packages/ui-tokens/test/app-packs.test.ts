@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { boutikColour, shopColour } from '../src/faso-premium.js';
+import { boutikColour, seraColour, shopColour } from '../src/faso-premium.js';
 import { shopR4Colour, shopR4Meta, shopR4TouchTarget } from '../src/shop-r4/index.js';
 import { boutikR2Colour, boutikR2Layout, boutikR2Meta } from '../src/boutik-r2/index.js';
+import { seraR4Colour, seraR4CourierLayout, seraR4Meta } from '../src/sera-r4/index.js';
 
 // The values themselves are deep-equalled against docs/design/tokens.shop-r4.json
 // and tokens.boutik-r2.json by scripts/check-token-fidelity.mjs. These tests pin
@@ -37,5 +38,20 @@ describe('Boutik+ R2 — the founder chose the pack colours for Boutik+ (2026-12
 
   it('leaves the Faso Premium Boutik+ accent untouched until Boutik+ moves', () => {
     expect(boutikColour.primary).toBe('#0B5B47');
+  });
+});
+
+describe("Séra R4 Slate & Cobalt — the founder's Séra pack (2026-12-17), courier app only", () => {
+  it('carries the pack primary, its pressed tone and the courier floors', () => {
+    expect(seraR4Meta.name).toBe('Séra R4 — Slate & Cobalt');
+    expect(seraR4Colour.primary).toBe('#1D4ED8');
+    expect(seraR4Colour.pressed).toBe('#1E40AF');
+    expect(seraR4CourierLayout.primaryMinDp).toBe(56);
+    expect(seraR4CourierLayout.interactiveMinDp).toBe(48);
+    expect(seraR4CourierLayout.safetyRegionMinWidthDp).toBe(64);
+  });
+
+  it('leaves the Faso Premium Séra accent untouched until the rider app moves', () => {
+    expect(seraColour.primary).toBe('#D9A441');
   });
 });
