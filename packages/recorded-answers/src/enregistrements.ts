@@ -48215,6 +48215,162 @@ export const ENREGISTREMENTS: readonly Porte[] = [
   {
     "producteur": "sera",
     "methode": "POST",
+    "chemin": "/rider/photo",
+    "formes": [
+      {
+        "statut": 201,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "byteLength": {
+              "t": "number"
+            },
+            "contentType": {
+              "t": "string"
+            },
+            "height": {
+              "t": "number"
+            },
+            "ref": {
+              "t": "string"
+            },
+            "thumbToken": {
+              "t": "string"
+            },
+            "width": {
+              "t": "number"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "rejected"
+            },
+            "reason": {
+              "t": "mot",
+              "v": "bad_dimensions"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "rejected"
+            },
+            "reason": {
+              "t": "mot",
+              "v": "empty"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "rejected"
+            },
+            "reason": {
+              "t": "mot",
+              "v": "metadata_present"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "rejected"
+            },
+            "reason": {
+              "t": "mot",
+              "v": "too_large"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "rejected"
+            },
+            "reason": {
+              "t": "mot",
+              "v": "unsupported_type"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 502,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "media_indisponible"
+            }
+          }
+        }
+      },
+      {
+        "statut": 503,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "reason": {
+              "t": "mot",
+              "v": "storage_unbound"
+            },
+            "service": {
+              "t": "string"
+            },
+            "status": {
+              "t": "mot",
+              "v": "unavailable"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
     "chemin": "/intake/readiness",
     "formes": [
       {
