@@ -44698,6 +44698,149 @@ export const ENREGISTREMENTS: readonly Porte[] = [
   {
     "producteur": "sera",
     "methode": "POST",
+    "chemin": "/rider/assignment/decline",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "event": {
+              "t": "objet",
+              "cles": {
+                "envelope": {
+                  "t": "objet",
+                  "cles": {
+                    "actor": {
+                      "t": "string"
+                    },
+                    "aggregateVersion": {
+                      "t": "number"
+                    },
+                    "command_id": {
+                      "t": "string"
+                    },
+                    "correlation_id": {
+                      "t": "string"
+                    },
+                    "serverTime": {
+                      "t": "string"
+                    },
+                    "version": {
+                      "t": "string"
+                    }
+                  }
+                },
+                "name": {
+                  "t": "string"
+                },
+                "payload": {
+                  "t": "objet",
+                  "cles": {
+                    "assignment_id": {
+                      "t": "string"
+                    },
+                    "delivery_task_id": {
+                      "t": "string"
+                    },
+                    "order_id": {
+                      "t": "string"
+                    },
+                    "requeued": {
+                      "t": "boolean"
+                    },
+                    "rider_id": {
+                      "t": "string"
+                    }
+                  }
+                }
+              }
+            },
+            "leaseReleased": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "pending": {
+              "t": "boolean"
+            },
+            "status": {
+              "t": "mot",
+              "v": "returned_to_queue"
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 404,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "unknown_assignment"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "leaseReleased": {
+              "t": "boolean"
+            },
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_active"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "sera",
+    "methode": "POST",
     "chemin": "/rider/sos",
     "formes": [
       {
