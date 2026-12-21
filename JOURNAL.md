@@ -3,15 +3,16 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
-## 2026-12-21 · canon 3.43.0 — Séra's rider decline door recorded · Séra
+## 2026-12-21 · canon 3.43.0 — Séra's rider decline door recorded; message 11, Boutik+ asks whether a pickup code was accepted · Séra, Boutik+
 
-**Why.** The founder chose (2026-12-21 00:12:59 UTC) to give the rider a quiet « Je ne peux pas » under « Accepter » on a course offer, the course going back in the queue at once. The rider app's own walks may only answer a Séra door with forms recorded here, so the door they will stand in for is recorded first.
+**Why.** The founder chose (2026-12-21 00:12:59 UTC) to give the rider a quiet « Je ne peux pas » under « Accepter » on a course offer, the course going back in the queue at once. The rider app's own walks may only answer a Séra door with forms recorded here, so the door they will stand in for is recorded first. The same night (00:13 UTC, decision card « Yes, add it ») he chose one shared question from Boutik+ to Séra: « was the rider's pickup code for this order accepted? » One canon release carries both.
 
 **What changed.**
 - `@platform/recorded-answers`: POST /rider/assignment/decline, five forms (200 back in the queue, 400 malformed, 401, 404 unknown_assignment, 409 not_active), recorded by Séra's `scripts/certifier-reponses.mjs --enregistrer` from one green run of both services' workerd suites (logistics 100 files / 734 tests, custody 58 / 526), never by hand. Placed after the accept door; every other door unchanged.
-- Every package moves to 3.43.0 together (lock specifiers, the snapshot's version, both docs manifests). No shape, rule or token change.
+- `@platform/contracts`: message 11, `PickupStateAskV1Schema` — Boutik+ → Séra (`/intake/ramassage/etat`), `{ orderId }` and nothing else, strict. Séra answers with `CodeCheckAnswerV1`, unchanged; an order Séra holds nothing for is the door's own refusal, not a verdict. The export snapshot gains that one shape and nothing else.
+- Every package moves to 3.43.0 together (lock specifiers, the snapshot's version, both docs manifests). One new shape (message 11); no existing shape, rule or token changes.
 
-**Evidence.** Frozen install clean; build 7/7, typecheck 10/10, 14/14 test tasks (recorded-answers 19 tests) and the gate board green.
+**Evidence.** Frozen install clean; build 7/7, typecheck 10/10, 14/14 test tasks (recorded-answers 19 tests) and the gate board green. Message 11's tests written first and seen red (6 failing before the shape existed), then green: the real ask parses; an extra field, an empty order id, a code, a rider or a command id are refused, each refusal naming its field; contracts 328 tests; gate board green again.
 
 ---
 
