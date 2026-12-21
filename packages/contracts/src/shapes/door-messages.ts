@@ -8,7 +8,9 @@ import { OrderPackageSchema } from './package.js';
  * ═══════════════════════════════════════════════════════════════════════════
  * MESSAGES-PARTAGES-1 (canon v3.30.0) — the nine DOOR MESSAGES between the
  * apps, each with one strict, versioned shape. A tenth since v3.31.0: the
- * return check's own answer (message 10, at the end of this file).
+ * return check's own answer (message 10). An eleventh since v3.43.0: Boutik+
+ * asking whether the pickup code was accepted (message 11, at the end of this
+ * file).
  * ═══════════════════════════════════════════════════════════════════════════
  *
  * Founder-approved 2026-11-28 (decision card « Shape them as they are »): the
@@ -237,3 +239,22 @@ export const ReturnCheckAnswerV1Schema = z.discriminatedUnion('verdict', [
     .strict(),
 ]);
 export type ReturnCheckAnswerV1 = z.infer<typeof ReturnCheckAnswerV1Schema>;
+
+/**
+ * 11 · Boutik+ → Séra (`/intake/ramassage/etat`), canon v3.43.0.
+ * Founder-approved 2026-12-21 (decision card « Yes, add it »): « was the
+ * rider's pickup code for this order accepted? » Boutik+ asks it when its own
+ * record of the pickup check cannot tell. The ask names the order only — no
+ * code, no rider, no command: it reads, it changes nothing.
+ *
+ * Séra answers with `CodeCheckAnswerV1`, unchanged: `confirme` when a pickup
+ * code was accepted for this order, `non_confirme` when Séra knows the order
+ * and none was. An order Séra holds nothing for is the door's own refusal,
+ * not a verdict.
+ */
+export const PickupStateAskV1Schema = z
+  .object({
+    orderId: IdSchema,
+  })
+  .strict();
+export type PickupStateAskV1 = z.infer<typeof PickupStateAskV1Schema>;

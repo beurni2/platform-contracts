@@ -5,7 +5,8 @@ import type { z } from 'zod';
 /**
  * MESSAGES-PARTAGES-1 (canon v3.30.0) — the nine door messages and Séra's two
  * delivery events, each with one strict shape; since v3.31.0 a tenth message,
- * the return check's answer. Every positive below is the
+ * the return check's answer; since v3.43.0 an eleventh, Boutik+'s ask of
+ * whether the pickup code was accepted. Every positive below is the
  * message EXACTLY as its sender composes it today (the composer named beside
  * it); the app repositories prove the same from their real code.
  */
@@ -81,6 +82,12 @@ const DOOR_MESSAGES: Case[] = [
     name: 'ReturnCheckAnswerV1',
     schema: publicApi.ReturnCheckAnswerV1Schema,
     real: { ok: true, verdict: 'confirme', orderIds: [ORDER, `${ORDER}-2`] },
+  },
+  // Boutik+ offer Worker, asking Séra whether the rider's pickup code was accepted for an order.
+  {
+    name: 'PickupStateAskV1',
+    schema: publicApi.PickupStateAskV1Schema,
+    real: { orderId: ORDER },
   },
 ];
 
@@ -198,6 +205,26 @@ describe('the door messages — exactly the fields they carry', () => {
     expect(S.safeParse({ ok: true, verdict: 'peut-etre' }).success).toBe(false);
     // The pickup check's answer is unchanged: it never carries a list.
     expect(publicApi.CodeCheckAnswerV1Schema.safeParse({ ok: true, verdict: 'confirme', orderIds: [ORDER] }).success).toBe(false);
+  });
+
+  it('the pickup-state ask names the order only: no code, no rider, no command; Séra answers it with the pickup check’s own verdict', () => {
+    const S = publicApi.PickupStateAskV1Schema;
+    expect(S.safeParse({ orderId: '' }).success).toBe(false);
+    for (const extra of [
+      { code: 'K7Q-4MZ' },
+      { pickupVerificationCode: '9911' },
+      { buyerDropCode: '4821' },
+      { command_id: `cmd-boutik-etat-${ORDER}` },
+      { riderId: 'rider-0001' },
+      { custodian: 'rider-0001' },
+    ]) {
+      const r = S.safeParse({ orderId: ORDER, ...extra });
+      expect(r.success, Object.keys(extra)[0]).toBe(false);
+      expect(JSON.stringify(r.error?.issues), 'the refusal names the field').toContain(Object.keys(extra)[0]!);
+    }
+    // The answer is CodeCheckAnswerV1, unchanged: a verdict, nothing about the rider or the parcel.
+    expect(publicApi.CodeCheckAnswerV1Schema.safeParse({ ok: true, verdict: 'non_confirme' }).success).toBe(true);
+    expect(publicApi.CodeCheckAnswerV1Schema.safeParse({ ok: true, verdict: 'confirme', riderId: 'rider-0001' }).success).toBe(false);
   });
 
   it('the transit stages are the two Séra sends', () => {
