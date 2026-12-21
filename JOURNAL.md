@@ -3,6 +3,18 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-21 · canon 3.43.0 — Séra's rider decline door recorded · Séra
+
+**Why.** The founder chose (2026-12-21 00:12:59 UTC) to give the rider a quiet « Je ne peux pas » under « Accepter » on a course offer, the course going back in the queue at once. The rider app's own walks may only answer a Séra door with forms recorded here, so the door they will stand in for is recorded first.
+
+**What changed.**
+- `@platform/recorded-answers`: POST /rider/assignment/decline, five forms (200 back in the queue, 400 malformed, 401, 404 unknown_assignment, 409 not_active), recorded by Séra's `scripts/certifier-reponses.mjs --enregistrer` from one green run of both services' workerd suites (logistics 100 files / 734 tests, custody 58 / 526), never by hand. Placed after the accept door; every other door unchanged.
+- Every package moves to 3.43.0 together (lock specifiers, the snapshot's version, both docs manifests). No shape, rule or token change.
+
+**Evidence.** Frozen install clean; build 7/7, typecheck 10/10, 14/14 test tasks (recorded-answers 19 tests) and the gate board green.
+
+---
+
 ## 2026-12-17 · canon 3.42.0 — the Séra R4 « Slate & Cobalt » tokens at their own entry beside Faso Premium · Séra
 
 **Why.** The founder sent the Séra UI/UX refinement pack R4 (2026-12-17 18:08 UTC) and asked for the Séra redesign lane. Its rider screens build on the pack's tokens; the colour itself is on his card (recommended: cobalt as in the pack).
