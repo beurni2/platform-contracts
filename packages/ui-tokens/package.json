@@ -1,6 +1,6 @@
 {
   "name": "@platform/ui-tokens",
-  "version": "3.44.0",
+  "version": "3.45.0",
   "description": "Design tokens — color, type scale, radius, geometry, motion. Faso Premium (v2, four app accents) at the root; Grand Teint (v1) preserved at ./legacy for the transition window; the Shop+ R4 Modern Indigo set at ./shop-r4 the Boutik+ R2 set at ./boutik-r2 and the Séra R4 Slate & Cobalt set at ./sera-r4. Tokens only; no components.",
   "license": "UNLICENSED",
   "type": "module",
