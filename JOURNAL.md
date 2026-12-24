@@ -3,6 +3,26 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-24 · canon 3.44.0 — Séra's answers recorded again: the supplier's shop on the rider's course, and the pickup-state door · Séra, Boutik+
+
+**Why.** The founder's card (2026-12-24 09:36:05 UTC): « Show the rider where the supplier's shop is? » → « Yes, before the first customer ». Boutik+ will send the shop's place with the course, Séra will show it to the rider. The rider app's own walks may only answer a Séra door with forms recorded here, so the forms with the shop's place are recorded first. The door Boutik+ asks since 3.43.0 (« was the rider's pickup code for this order accepted? ») was served without its recording; this release adds it, so Boutik+'s own tests can stand on it.
+
+**What changed.**
+- `@platform/recorded-answers` only, recorded by Séra's `scripts/certifier-reponses.mjs --enregistrer` from one green run of both services' workerd suites (delivery service 106 files / 759 tests, custody 58 / 526), never by hand:
+  - GET /rider/moi: the assignment gains `ramassage` in every form — null when the course carries no shop place, the area alone on an offer, the whole place and the shop's phone once the rider accepted.
+  - POST /ops/task: one more refusal, 400 `ramassage_malformed`.
+  - POST /intake/ramassage/etat, new: nine forms (200 `confirme` or `non_confirme`, four 400 for a malformed ask, 401, 404 an order Séra does not hold, 503 custody cannot be read). Placed after the readiness door.
+  - Three refusals of doors already recorded, given by the same run and not listed before: 500 `persist_failed` on POST /ops/assignment/take-back, 413 `body_too_large` on POST /rider/delivery/evidence, 400 `command_id_reserved` on POST /rider/delivery/drop. Every other door unchanged.
+- Every package moves to 3.44.0 together (lock specifiers, the snapshot's version, both docs manifests). No shape, event, money rule, text or token changes: the shop's place travels between the two apps' own servers, on the door that already carries the buyer's.
+
+**Evidence.** Build, typecheck, every test task and the gate board green (`ALL GATES GREEN`). The file's writer reads the current file back byte for byte before changing it, and names every form that leaves: only the 41 GET /rider/moi forms with a course, each without the new key, none elsewhere. Séra's rider app walks, run on this recording before the commit: 112 files / 1069 tests green; the harness still refuses an invented key.
+
+**Merged (3.43.0).** Pull request 23, main 169588e (2026-12-21); live in Séra's two services the same day.
+
+**Owed.** The rule book does not yet name the shop's place among what the rider sees; one line, with the next rule-book release, on the founder's word.
+
+---
+
 ## 2026-12-21 · canon 3.43.0 — Séra's rider decline and photo doors recorded; message 11, Boutik+ asks whether a pickup code was accepted · Séra, Boutik+
 
 **Why.** The founder chose (2026-12-21 00:12:59 UTC) to give the rider a quiet « Je ne peux pas » under « Accepter » on a course offer, the course going back in the queue at once. The rider app's own walks may only answer a Séra door with forms recorded here, so the door they will stand in for is recorded first. The same night (00:13 UTC, decision card « Yes, add it ») he chose one shared question from Boutik+ to Séra: « was the rider's pickup code for this order accepted? » On his second card that night (« Yes, in this batch ») the rider app's pickup photo goes through Séra on the rider's own code, Séra passing it to the media Worker; the rider walks that stand in for that door need its forms recorded here too. One canon release carries all three.
