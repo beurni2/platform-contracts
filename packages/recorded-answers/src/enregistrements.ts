@@ -7859,6 +7859,15697 @@ export const ENREGISTREMENTS: readonly Porte[] = [
   },
   {
     "producteur": "shop-plus",
+    "methode": "GET",
+    "chemin": "/checkout/dispatch/:orderId/histoire",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "null"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "null"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "null"
+                }
+              }
+            },
+            "colis": {
+              "t": "null"
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "confirmed"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "null"
+            },
+            "porte": {
+              "t": "mot",
+              "v": "due"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "null"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "null"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "null"
+                }
+              }
+            },
+            "colis": {
+              "t": "null"
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "confirmed"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "null"
+            },
+            "porte": {
+              "t": "mot",
+              "v": "none"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "null"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "null"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "null"
+                }
+              }
+            },
+            "colis": {
+              "t": "null"
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "payment_failed"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "null"
+            },
+            "porte": {
+              "t": "mot",
+              "v": "none"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "null"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "null"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "null"
+                }
+              }
+            },
+            "colis": {
+              "t": "null"
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "payment_pending"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "null"
+            },
+            "porte": {
+              "t": "mot",
+              "v": "none"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "null"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "null"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "null"
+                }
+              }
+            },
+            "colis": {
+              "t": "null"
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "refunded"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "null"
+            },
+            "porte": {
+              "t": "mot",
+              "v": "none"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "null"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "string"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "null"
+                }
+              }
+            },
+            "colis": {
+              "t": "objet",
+              "cles": {
+                "orderIds": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "packageId": {
+                  "t": "string"
+                }
+              }
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "confirmed"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "objet",
+              "cles": {
+                "groupId": {
+                  "t": "string"
+                },
+                "montant": {
+                  "t": "number"
+                },
+                "orderIds": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                }
+              }
+            },
+            "porte": {
+              "t": "mot",
+              "v": "none"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "null"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "string"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "null"
+                }
+              }
+            },
+            "colis": {
+              "t": "objet",
+              "cles": {
+                "orderIds": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "packageId": {
+                  "t": "string"
+                }
+              }
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "confirmed"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "objet",
+              "cles": {
+                "groupId": {
+                  "t": "string"
+                },
+                "montant": {
+                  "t": "number"
+                },
+                "orderIds": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                }
+              }
+            },
+            "porte": {
+              "t": "mot",
+              "v": "paid"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "null"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "string"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "null"
+                }
+              }
+            },
+            "colis": {
+              "t": "objet",
+              "cles": {
+                "orderIds": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "packageId": {
+                  "t": "string"
+                }
+              }
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "payment_failed"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "objet",
+              "cles": {
+                "groupId": {
+                  "t": "string"
+                },
+                "montant": {
+                  "t": "number"
+                },
+                "orderIds": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                }
+              }
+            },
+            "porte": {
+              "t": "mot",
+              "v": "none"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "string"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "null"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "null"
+                }
+              }
+            },
+            "colis": {
+              "t": "null"
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "confirmed"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "null"
+            },
+            "porte": {
+              "t": "mot",
+              "v": "due"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "string"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "null"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "null"
+                }
+              }
+            },
+            "colis": {
+              "t": "null"
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "confirmed"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "null"
+            },
+            "porte": {
+              "t": "mot",
+              "v": "none"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "string"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "null"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "null"
+                }
+              }
+            },
+            "colis": {
+              "t": "null"
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "confirmed"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "null"
+            },
+            "porte": {
+              "t": "mot",
+              "v": "paid"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "string"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "null"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "null"
+                }
+              }
+            },
+            "colis": {
+              "t": "null"
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "refunded"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "null"
+            },
+            "porte": {
+              "t": "mot",
+              "v": "none"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "string"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "null"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "string"
+                }
+              }
+            },
+            "colis": {
+              "t": "null"
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "confirmed"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "null"
+            },
+            "porte": {
+              "t": "mot",
+              "v": "none"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "string"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "null"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "string"
+                }
+              }
+            },
+            "colis": {
+              "t": "null"
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "confirmed"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "null"
+            },
+            "porte": {
+              "t": "mot",
+              "v": "paid"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "aVerifierCoupees": {
+              "t": "number"
+            },
+            "chaine": {
+              "t": "objet",
+              "cles": {
+                "correlation_id": {
+                  "t": "string"
+                },
+                "delivery_task_id": {
+                  "t": "string"
+                },
+                "order_id": {
+                  "t": "string"
+                },
+                "package_id": {
+                  "t": "string"
+                },
+                "payment_attempt_id": {
+                  "t": "string"
+                },
+                "prior_payment_attempt_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "provider_payout_id": {
+                  "t": "null"
+                },
+                "quote_id": {
+                  "t": "string"
+                },
+                "reservation_id": {
+                  "t": "string"
+                },
+                "settlement_obligation_ids": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "validation_id": {
+                  "t": "null"
+                }
+              }
+            },
+            "colis": {
+              "t": "objet",
+              "cles": {
+                "orderIds": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                },
+                "packageId": {
+                  "t": "string"
+                }
+              }
+            },
+            "dus": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "etat": {
+                      "t": "mot",
+                      "v": "Held"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "pour": {
+                      "t": "string"
+                    },
+                    "retenues": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "etat": {
+              "t": "mot",
+              "v": "confirmed"
+            },
+            "faits": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "conflicting_provider_confirmation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "genuine_webhook_after_local_failure"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "provider_amount_contradicts_quote"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refusal_fact_unreadable"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_paiement_echoue"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "a_verifier"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "stuck_remboursement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "colis_pret"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_confirmee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "commande_creee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "coordonnees_effacees"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "enlevement_refuse"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_accepte"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "fournisseur_refuse"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_conteste"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "auto_void"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_decide"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "clear"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "lien_proche_tranche"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "violation"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "buyer"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "faute": {
+                      "t": "mot",
+                      "v": "seller"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_refusee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livraison_validee"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_arrive"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "livreur_parti"
+                    },
+                    "le": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_demande"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "charge_timeout"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "liste_deja_offert"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "out_of_stock"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_echoue"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "webhook_never_arrived"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "accepted"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_demande"
+                    },
+                    "issue": {
+                      "t": "mot",
+                      "v": "timeout"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_recu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_porte_ferme_rendu"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "paiement_recu_apres_echec"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_confirme"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "colis_perdu"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "paiement_apres_echec"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_acheteur"
+                    },
+                    "retenu": {
+                      "t": "number"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_enlevement"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_fournisseur"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_illisible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "fait": {
+                      "t": "mot",
+                      "v": "remboursement_ouvert"
+                    },
+                    "le": {
+                      "t": "string"
+                    },
+                    "montant": {
+                      "t": "number"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "refus_justifie"
+                    }
+                  }
+                }
+              ]
+            },
+            "messages": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "abandoned"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "course_refusee"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "reponse": {
+                      "t": "mot",
+                      "v": "accepted"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "delivered"
+                    },
+                    "livreLe": {
+                      "t": "string"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    },
+                    "raison": {
+                      "t": "mot",
+                      "v": "payment_failed"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "essais": {
+                      "t": "number"
+                    },
+                    "etat": {
+                      "t": "mot",
+                      "v": "pending"
+                    },
+                    "message": {
+                      "t": "string"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "payeeAvec": {
+              "t": "objet",
+              "cles": {
+                "groupId": {
+                  "t": "string"
+                },
+                "montant": {
+                  "t": "number"
+                },
+                "orderIds": {
+                  "t": "liste",
+                  "de": [
+                    {
+                      "t": "string"
+                    }
+                  ]
+                }
+              }
+            },
+            "porte": {
+              "t": "mot",
+              "v": "due"
+            },
+            "porteNonLue": {
+              "t": "boolean"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 404,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "not_found"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "shop-plus",
     "methode": "POST",
     "chemin": "/checkout/dispatch/:orderId/refusal",
     "formes": [
@@ -9878,6 +25569,891 @@ export const ENREGISTREMENTS: readonly Porte[] = [
             "reason": {
               "t": "mot",
               "v": "nothing_delivered"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "shop-plus",
+    "methode": "GET",
+    "chemin": "/orders/:orderId/related-party",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "appeal": {
+              "t": "null"
+            },
+            "decision": {
+              "t": "null"
+            },
+            "obligations": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Held"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "resolution": {
+              "t": "null"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "appeal": {
+              "t": "null"
+            },
+            "decision": {
+              "t": "objet",
+              "cles": {
+                "decidedAt": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                },
+                "policyVersion": {
+                  "t": "string"
+                },
+                "signals": {
+                  "t": "objet",
+                  "cles": {
+                    "circumstantial": {
+                      "t": "liste",
+                      "de": []
+                    },
+                    "identity": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "obligations": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Held"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "resolution": {
+              "t": "null"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "appeal": {
+              "t": "null"
+            },
+            "decision": {
+              "t": "objet",
+              "cles": {
+                "decidedAt": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                },
+                "policyVersion": {
+                  "t": "string"
+                },
+                "signals": {
+                  "t": "objet",
+                  "cles": {
+                    "circumstantial": {
+                      "t": "liste",
+                      "de": []
+                    },
+                    "identity": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "obligations": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Held"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "resolution": {
+              "t": "objet",
+              "cles": {
+                "at": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "appeal": {
+              "t": "objet",
+              "cles": {
+                "at": {
+                  "t": "string"
+                },
+                "texte": {
+                  "t": "string"
+                }
+              }
+            },
+            "decision": {
+              "t": "objet",
+              "cles": {
+                "decidedAt": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                },
+                "policyVersion": {
+                  "t": "string"
+                },
+                "signals": {
+                  "t": "objet",
+                  "cles": {
+                    "circumstantial": {
+                      "t": "liste",
+                      "de": []
+                    },
+                    "identity": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "obligations": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Held"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "resolution": {
+              "t": "null"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "appeal": {
+              "t": "objet",
+              "cles": {
+                "at": {
+                  "t": "string"
+                },
+                "texte": {
+                  "t": "string"
+                }
+              }
+            },
+            "decision": {
+              "t": "objet",
+              "cles": {
+                "decidedAt": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                },
+                "policyVersion": {
+                  "t": "string"
+                },
+                "signals": {
+                  "t": "objet",
+                  "cles": {
+                    "circumstantial": {
+                      "t": "liste",
+                      "de": []
+                    },
+                    "identity": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "obligations": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Held"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "resolution": {
+              "t": "objet",
+              "cles": {
+                "at": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 404,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "unknown_order"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "shop-plus",
+    "methode": "POST",
+    "chemin": "/orders/:orderId/related-party/resolve",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "appeal": {
+              "t": "null"
+            },
+            "decision": {
+              "t": "objet",
+              "cles": {
+                "decidedAt": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                },
+                "policyVersion": {
+                  "t": "string"
+                },
+                "signals": {
+                  "t": "objet",
+                  "cles": {
+                    "circumstantial": {
+                      "t": "liste",
+                      "de": []
+                    },
+                    "identity": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "obligations": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Held"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "resolution": {
+              "t": "objet",
+              "cles": {
+                "at": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "appeal": {
+              "t": "objet",
+              "cles": {
+                "at": {
+                  "t": "string"
+                },
+                "texte": {
+                  "t": "string"
+                }
+              }
+            },
+            "decision": {
+              "t": "objet",
+              "cles": {
+                "decidedAt": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                },
+                "policyVersion": {
+                  "t": "string"
+                },
+                "signals": {
+                  "t": "objet",
+                  "cles": {
+                    "circumstantial": {
+                      "t": "liste",
+                      "de": []
+                    },
+                    "identity": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "obligations": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Held"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "resolution": {
+              "t": "objet",
+              "cles": {
+                "at": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 404,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "unknown_order"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "already_resolved"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "nothing_to_resolve"
             }
           }
         }

@@ -43,6 +43,8 @@ export const VOCABULAIRE: ReadonlySet<string> = new Set([
   'ok', 'reason', 'error', 'status', 'state', 'etat', 'verdict', 'kind',
   // the words a refund, a refusal ladder and a field refusal are named by
   'raison', 'rung', 'recorded', 'field',
+  // the words one order's story is told in (Shop+ `histoire-mots.ts`)
+  'porte', 'fait', 'issue', 'faute', 'reponse',
 ]);
 
 /**

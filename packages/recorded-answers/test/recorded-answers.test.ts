@@ -45,6 +45,16 @@ describe('the form of an answer', () => {
     expect(correspond({ t: 'objet', cles: { reason: { t: 'string' } } }, { reason: 'anything' })).toBe(false);
   });
 
+  it('one order’s story: what happened, how a payment was answered, whose fault, what a message was answered and where the door payment stands are words of the form; the name of a message is not', () => {
+    const recit = (p = 'due', f = 'livraison_refusee', i = 'accepted', w = 'buyer', r = 'refused', m = 'sera_code') =>
+      ({ porte: p, faits: [{ fait: f, issue: i, faute: w }], messages: [{ message: m, reponse: r }] });
+    const s = squeletteDe(recit());
+    expect(correspond(s, recit(undefined, undefined, undefined, undefined, undefined, 'boutik_commande'))).toBe(true);
+    for (const autre of [recit('paid'), recit('due', 'colis_perdu'), recit('due', 'livraison_refusee', 'timeout'), recit('due', 'livraison_refusee', 'accepted', 'seller'), recit('due', 'livraison_refusee', 'accepted', 'buyer', 'accepted')]) {
+      expect(correspond(s, autre), JSON.stringify(autre)).toBe(false);
+    }
+  });
+
   it('lists: every element must be one of the recorded element forms; an empty list fits any', () => {
     const s = squeletteDe({ rows: [{ kind: 'a' }, { kind: 'b' }] });
     expect(correspond(s, { rows: [{ kind: 'b' }, { kind: 'a' }, { kind: 'a' }] })).toBe(true);

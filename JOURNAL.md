@@ -3,6 +3,38 @@ Continuity ledger per CTO charter §6/§6bis. Every entry is evidence-grounded.
 
 Format per entry:
 
+## 2026-12-25 · canon 3.46.0 — Shop+'s two founder doors on a held commission recorded, for the console · Shop+, Boutik+
+
+**Why.** Shop+ Build Spec §6.5: « During investigation commission is **held**, not returned; appeal path; […] on clear → paid. » Shop+ has served the founder's two doors for that ruling since its RELATED-PARTY-1 slice of 2026-09-17 (read one order's decision, give the ruling), and Boutik+'s console will show them. The console's own walks may only answer a Shop+ door with forms recorded here, so both are recorded first.
+
+**What changed.**
+- `@platform/recorded-answers`: two doors, seven forms each. GET /orders/:orderId/related-party: 200 (nothing decided; held; held and contested; ruled, with and without a contest), 401, 404 `unknown_order`. POST /orders/:orderId/related-party/resolve: 200 (ruled, with and without a contest), 400 `malformed`, 401, 404 `unknown_order`, 409 `already_resolved`, 409 `nothing_to_resolve`. Written by Shop+'s `scripts/certifier-reponses.mjs --enregistrer` from the real service's own suites around these doors (62 answers), never by hand. Placed after Shop+'s other founder doors; every other door unchanged.
+- `outcome` stays a free string: it is already a key of answers recorded for Séra's doors, where it carries an object or nothing. Which ruling an answer holds is therefore the consumer's own test to state, not the recording's.
+- Every package moves to 3.46.0 together (lock specifiers, the snapshot's version, both docs manifests). No shape, event, money rule, text or token changes.
+
+**Evidence.** Frozen install clean; the data's own test (no door twice, no form twice, every form stored merged) green over the 62 doors; the gate board green (`ALL GATES GREEN`).
+
+**Its bound.** §6.5's « manual-review flag » (same device, household, landmark or network) is a decision no suite has made the real door give: it is not in the recording, and no stand-in may say it until one has.
+
+---
+
+## 2026-12-24 · canon 3.45.0 — Shop+'s story of one order recorded, for the founder's console · Shop+, Boutik+
+
+**Why.** Execution Contract §8, item 8: « A support agent can reconstruct any transaction from the correlation chain. » Shop+ answers one order's whole story to the founder's key, and Boutik+'s console will show it. The console's own walks may only answer a Shop+ door with forms recorded here, so the door is recorded first.
+
+**What changed.**
+- `@platform/recorded-answers`: GET /checkout/dispatch/:orderId/histoire, seventeen forms: fifteen 200 (waiting for the first payment, that payment failed, confirmed, on the road, delivered, refunded; with nothing, something or everything paid at the door; alone, or in one parcel paid with others), the 401, and 404 `not_found`. Written by Shop+'s `scripts/certifier-reponses.mjs --enregistrer` from one green run of the seven workerd suites around this door (70 tests, 72 of its answers), never by hand; the same run on an overloaded machine gives the same forms and the same rows. Placed after GET /checkout/dispatch; every other door unchanged.
+- Five more fields whose WORDS are part of a form: `porte`, `fait`, `issue`, `faute`, `reponse`. The story is told in closed words (Shop+ `services/storefront-service/src/histoire-mots.ts`), and a stand-in may only say one the real door was seen to say. None of the five is a key of an answer recorded before, so no other form changes. The name of a message stays free text: Séra's alert doors carry a sentence under that same key.
+- Every package moves to 3.45.0 together (lock specifiers, the snapshot's version, both docs manifests). No shape, event, money rule, text or token changes.
+
+**Evidence.** The test of the five fields seen red on the old list (1 of 20), then green. Frozen install clean, typecheck 10/10, 14/14 test tasks (recorded-answers 20 tests), the gate board green (`ALL GATES GREEN`).
+
+**Its bound.** The closed list holds words no suite has made the real door say yet (a commission held for review, most of the « à vérifier » kinds): they are not in the recording, and no stand-in may say them until one has.
+
+**Merged (3.44.0).** Pull request 24, main 49b87a1 (2026-12-24).
+
+---
+
 ## 2026-12-24 · canon 3.44.0 — Séra's answers recorded again: the supplier's shop on the rider's course, and the pickup-state door · Séra, Boutik+
 
 **Why.** The founder's card (2026-12-24 09:36:05 UTC): « Show the rider where the supplier's shop is? » → « Yes, before the first customer ». Boutik+ will send the shop's place with the course, Séra will show it to the rider. The rider app's own walks may only answer a Séra door with forms recorded here, so the forms with the shop's place are recorded first. The door Boutik+ asks since 3.43.0 (« was the rider's pickup code for this order accepted? ») was served without its recording; this release adds it, so Boutik+'s own tests can stand on it.
