@@ -25576,6 +25576,891 @@ export const ENREGISTREMENTS: readonly Porte[] = [
     ]
   },
   {
+    "producteur": "shop-plus",
+    "methode": "GET",
+    "chemin": "/orders/:orderId/related-party",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "appeal": {
+              "t": "null"
+            },
+            "decision": {
+              "t": "null"
+            },
+            "obligations": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Held"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "resolution": {
+              "t": "null"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "appeal": {
+              "t": "null"
+            },
+            "decision": {
+              "t": "objet",
+              "cles": {
+                "decidedAt": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                },
+                "policyVersion": {
+                  "t": "string"
+                },
+                "signals": {
+                  "t": "objet",
+                  "cles": {
+                    "circumstantial": {
+                      "t": "liste",
+                      "de": []
+                    },
+                    "identity": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "obligations": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Held"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "resolution": {
+              "t": "null"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "appeal": {
+              "t": "null"
+            },
+            "decision": {
+              "t": "objet",
+              "cles": {
+                "decidedAt": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                },
+                "policyVersion": {
+                  "t": "string"
+                },
+                "signals": {
+                  "t": "objet",
+                  "cles": {
+                    "circumstantial": {
+                      "t": "liste",
+                      "de": []
+                    },
+                    "identity": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "obligations": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Held"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "resolution": {
+              "t": "objet",
+              "cles": {
+                "at": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "appeal": {
+              "t": "objet",
+              "cles": {
+                "at": {
+                  "t": "string"
+                },
+                "texte": {
+                  "t": "string"
+                }
+              }
+            },
+            "decision": {
+              "t": "objet",
+              "cles": {
+                "decidedAt": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                },
+                "policyVersion": {
+                  "t": "string"
+                },
+                "signals": {
+                  "t": "objet",
+                  "cles": {
+                    "circumstantial": {
+                      "t": "liste",
+                      "de": []
+                    },
+                    "identity": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "obligations": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Held"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "resolution": {
+              "t": "null"
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "appeal": {
+              "t": "objet",
+              "cles": {
+                "at": {
+                  "t": "string"
+                },
+                "texte": {
+                  "t": "string"
+                }
+              }
+            },
+            "decision": {
+              "t": "objet",
+              "cles": {
+                "decidedAt": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                },
+                "policyVersion": {
+                  "t": "string"
+                },
+                "signals": {
+                  "t": "objet",
+                  "cles": {
+                    "circumstantial": {
+                      "t": "liste",
+                      "de": []
+                    },
+                    "identity": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "obligations": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Held"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "resolution": {
+              "t": "objet",
+              "cles": {
+                "at": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 404,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "unknown_order"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "producteur": "shop-plus",
+    "methode": "POST",
+    "chemin": "/orders/:orderId/related-party/resolve",
+    "formes": [
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "appeal": {
+              "t": "null"
+            },
+            "decision": {
+              "t": "objet",
+              "cles": {
+                "decidedAt": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                },
+                "policyVersion": {
+                  "t": "string"
+                },
+                "signals": {
+                  "t": "objet",
+                  "cles": {
+                    "circumstantial": {
+                      "t": "liste",
+                      "de": []
+                    },
+                    "identity": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "obligations": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Held"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "resolution": {
+              "t": "objet",
+              "cles": {
+                "at": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 200,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "appeal": {
+              "t": "objet",
+              "cles": {
+                "at": {
+                  "t": "string"
+                },
+                "texte": {
+                  "t": "string"
+                }
+              }
+            },
+            "decision": {
+              "t": "objet",
+              "cles": {
+                "decidedAt": {
+                  "t": "string"
+                },
+                "orderId": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                },
+                "policyVersion": {
+                  "t": "string"
+                },
+                "signals": {
+                  "t": "objet",
+                  "cles": {
+                    "circumstantial": {
+                      "t": "liste",
+                      "de": []
+                    },
+                    "identity": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "obligations": {
+              "t": "liste",
+              "de": [
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Eligible"
+                    }
+                  }
+                },
+                {
+                  "t": "objet",
+                  "cles": {
+                    "amount": {
+                      "t": "number"
+                    },
+                    "holds": {
+                      "t": "liste",
+                      "de": [
+                        {
+                          "t": "string"
+                        }
+                      ]
+                    },
+                    "party": {
+                      "t": "string"
+                    },
+                    "state": {
+                      "t": "mot",
+                      "v": "Held"
+                    }
+                  }
+                }
+              ]
+            },
+            "ok": {
+              "t": "mot",
+              "v": true
+            },
+            "orderId": {
+              "t": "string"
+            },
+            "resolution": {
+              "t": "objet",
+              "cles": {
+                "at": {
+                  "t": "string"
+                },
+                "outcome": {
+                  "t": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "statut": 400,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "malformed"
+            }
+          }
+        }
+      },
+      {
+        "statut": 401,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "error": {
+              "t": "mot",
+              "v": "unauthorized"
+            }
+          }
+        }
+      },
+      {
+        "statut": 404,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "unknown_order"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "already_resolved"
+            }
+          }
+        }
+      },
+      {
+        "statut": 409,
+        "corps": {
+          "t": "objet",
+          "cles": {
+            "ok": {
+              "t": "mot",
+              "v": false
+            },
+            "reason": {
+              "t": "mot",
+              "v": "nothing_to_resolve"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
     "producteur": "sera",
     "methode": "GET",
     "chemin": "/ops/board",
